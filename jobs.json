@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T11:20:48+00:00",
+  "generated_at": "2026-12-03T11:35:49+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
@@ -6591,6 +6591,20 @@
    "url": "https://unvacancies.org/jobs/e-t-consultant-latin-america-and-the-caribbean-legal-department-cled-mexico-WB-39689"
   },
   {
+   "id": "unvacancies-educator-OM-24368",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Educator",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/educator-OM-24368"
+  },
+  {
    "id": "unvacancies-evaluation-consultant-for-the-terminal-evaluation-of-the-unep-project-seed-capital-assistance-facili-P-289428",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6605,20 +6619,6 @@
    "url": "https://unvacancies.org/jobs/evaluation-consultant-for-the-terminal-evaluation-of-the-unep-project-seed-capital-assistance-facili-P-289428"
   },
   {
-   "id": "unvacancies-evidence-synthesis-specialist--2602451",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Evidence Synthesis Specialist – FAO",
-   "organization": "FAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/evidence-synthesis-specialist--2602451"
-  },
-  {
    "id": "unvacancies-external-relations-resource-mobilization-exr-officer--2605235",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6631,20 +6631,6 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/external-relations-resource-mobilization-exr-officer--2605235"
-  },
-  {
-   "id": "unvacancies-field-agent-t-289637",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Field Agent – UN-Habitat",
-   "organization": "UN-Habitat",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/field-agent-t-289637"
   },
   {
    "id": "unvacancies-finance-senior-analyst-planning-and-budgeting-OPS-5404",
@@ -6673,6 +6659,34 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/gender-and-management-support-to-resislands-initiative-A-289526"
+  },
+  {
+   "id": "unvacancies-grants-management-associate-OM-24332",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Grants Management Associate",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/grants-management-associate-OM-24332"
+  },
+  {
+   "id": "unvacancies-head-of-programme-development-support-unit-pdsu-and-support-office-p-OM-23278",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Head of Programme Development Support Unit (PDSU) and Support Office (P)",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/head-of-programme-development-support-unit-pdsu-and-support-office-p-OM-23278"
   },
   {
    "id": "unvacancies-human-resources-associate-OM-24396",
@@ -7065,20 +7079,6 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/technical-officer-institutional-water-sanitation-and-hygiene--2604785"
-  },
-  {
-   "id": "unvacancies-technicien-electricite-79108257",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Technicien (électricité) – UNESCO",
-   "organization": "UNESCO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/technicien-electricite-79108257"
   },
   {
    "id": "unvacancies-undp-ic-2026-277-technical-specialist-projects-IC-52334",
