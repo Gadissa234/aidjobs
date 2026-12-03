@@ -1,0 +1,17 @@
+{
+  "un_careers": {
+    "enabled": true,
+    "feed_url": "https://careers.un.org/jobfeed"
+  },
+  "unvacancies": {
+    "enabled": true,
+    "feed_url": "https://unvacancies.org/feed.xml"
+  },
+  "reliefweb": {
+    "enabled": true,
+    "appname_env": "RELIEFWEB_APPNAME",
+    "page_size": 1000,
+    "max_pages": 5,
+    "only_sources": []
+  }
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UN Jobs</title>
+<style>
+  :root{--bg:#f6f8fb;--card:#fff;--ink:#14202e;--muted:#5d6b7c;--line:#e1e7ef;--brand:#009edb;--warn:#b45309;--bad:#b42318}
+  @media (prefers-color-scheme:dark){:root{--bg:#0e141b;--card:#161e28;--ink:#e8eef5;--muted:#93a1b2;--line:#263241;--brand:#4cc3f0;--warn:#f0b35a;--bad:#ff8a80}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  header{padding:20px 16px 8px;max-width:900px;margin:auto}
+  h1{margin:0;font-size:1.5rem}
+  .sub{color:var(--muted);font-size:.875rem;margin-top:2px}
+  main{max-width:900px;margin:auto;padding:0 16px 40px}
+  .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+  .filters input,.filters select{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+  .filters .wide{grid-column:1/-1}
+  label.chk{display:flex;gap:6px;align-items:center;font-size:.875rem;color:var(--muted)}
+  .banner{padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:.875rem;margin:8px 0}
+  .banner.warn{border-color:var(--warn);color:var(--warn)}
+  .count{color:var(--muted);font-size:.875rem;margin:8px 0}
+  .job{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+  .job h2{font-size:1.05rem;margin:0 0 4px}
+  .job h2 a{color:var(--ink);text-decoration:none}
+  .job h2 a:hover{color:var(--brand)}
+  .meta{color:var(--muted);font-size:.875rem;display:flex;flex-wrap:wrap;gap:4px 12px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid var(--line);font-size:.75rem;color:var(--muted)}
+  .deadline{font-size:.875rem}
+  .deadline.soon{color:var(--warn);font-weight:600}
+  .deadline.past{color:var(--bad)}
+  a.apply{color:var(--brand);font-weight:600;text-decoration:none;font-size:.9rem}
+  footer{max-width:900px;margin:auto;padding:0 16px 30px;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>UN Jobs</h1>
+  <div class="sub" id="updated">Loading…</div>
+</header>
+<main>
+  <div id="banners"></div>
+  <div class="filters">
+    <input id="q" class="wide" type="search" placeholder="Search title, organization, location, category…" autocomplete="off">
+    <select id="typ"><option value="">UN system + NGOs</option></select>
+    <select id="org"><option value="">All organizations</option></select>
+    <select id="grp"><option value="">All levels</option></select>
+    <select id="src"><option value="">All sources</option></select>
+    <input id="loc" type="search" placeholder="Location">
+    <select id="sort">
+      <option value="deadline">Closing soonest</option>
+      <option value="posted">Newest posted</option>
+      <option value="title">Title A–Z</option>
+    </select>
+    <label class="chk"><input id="expired" type="checkbox"> Show expired</label>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</main>
+<footer>
+  Listings are collected automatically from public UN job feeds. Always apply through the
+  official link and verify the posting there. The UN does not charge fees at any stage of recruitment.
+</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let DATA = {jobs: [], meta: {}};
+
+const safeUrl = u => { try { const x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : "#"; } catch { return "#"; } };
+const todayISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset()*60000).toISOString().slice(0,10); };
+const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "text") e.textContent = v; else e.setAttribute(k, v);
+  }
+  kids.forEach(k => k && e.append(k));
+  return e;
+}
+
+function fillSelect(sel, values) {
+  [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b))
+    .forEach(v => sel.append(el("option", {value: v, text: v})));
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const typ = $("typ").value, org = $("org").value, grp = $("grp").value, src = $("src").value;
+  const loc = $("loc").value.trim().toLowerCase();
+  const showExpired = $("expired").checked;
+  const today = todayISO();
+
+  let jobs = DATA.jobs.filter(j => {
+    if (!showExpired && j.deadline && j.deadline < today) return false;
+    if (typ && j.org_type !== typ) return false;
+    if (org && j.organization !== org) return false;
+    if (grp && j.level_group !== grp) return false;
+    if (src && j.source !== src) return false;
+    if (loc && !(j.location || "").toLowerCase().includes(loc)) return false;
+    if (q) {
+      const hay = [j.title, j.organization, j.location, j.category, j.level].join(" ").toLowerCase();
+      if (!q.split(/\s+/).every(w => hay.includes(w))) return false;
+    }
+    return true;
+  });
+
+  const sort = $("sort").value;
+  jobs.sort((a, b) => {
+    if (sort === "title") return a.title.localeCompare(b.title);
+    if (sort === "posted") return (b.posted || "").localeCompare(a.posted || "");
+    return (a.deadline || "9999").localeCompare(b.deadline || "9999");
+  });
+
+  $("count").textContent = `${jobs.length} vacanc${jobs.length === 1 ? "y" : "ies"}`;
+  const list = $("list");
+  list.replaceChildren();
+  jobs.slice(0, 300).forEach(j => {
+    let dl = "No deadline listed", cls = "deadline";
+    if (j.deadline) {
+      const n = daysBetween(today, j.deadline);
+      if (n < 0) { dl = `Closed ${j.deadline}`; cls += " past"; }
+      else if (n === 0) { dl = "Closes today"; cls += " soon"; }
+      else { dl = `Closes ${j.deadline} (${n} day${n === 1 ? "" : "s"} left)`; if (n <= 3) cls += " soon"; }
+    }
+    const meta = el("div", {class: "meta"},
+      j.organization && el("span", {text: j.organization}),
+      j.location && el("span", {text: "📍 " + j.location}),
+      j.category && el("span", {text: j.category}));
+    const title = el("h2", {}, el("a", {href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", text: j.title}));
+    const badges = el("span", {},
+      j.level && el("span", {class: "badge", text: j.level}), " ",
+      el("span", {class: "badge", text: j.source}));
+    const row = el("div", {class: "row"}, badges, el("span", {class: cls, text: dl}),
+      el("a", {class: "apply", href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", text: "View & apply →"}));
+    list.append(el("article", {class: "job"}, title, meta, row));
+  });
+  if (jobs.length > 300) list.append(el("div", {class: "count", text: "Showing the first 300. Narrow your search to see more."}));
+}
+
+async function init() {
+  try {
+    const res = await fetch("jobs.json", {cache: "no-store"});
+    if (!res.ok) throw new Error(res.status);
+    DATA = await res.json();
+  } catch (e) {
+    $("updated").textContent = "Could not load jobs.json";
+    $("banners").append(el("div", {class: "banner warn", text: "jobs.json not found. Run `python fetch_jobs.py`, then serve this folder over http (for example `python -m http.server`), because browsers block file:// loading."}));
+    return;
+  }
+  const m = DATA.meta || {};
+  if (m.generated_at) {
+    const when = new Date(m.generated_at);
+    $("updated").textContent = "Last updated " + when.toLocaleString();
+    if (Date.now() - when.getTime() > 3 * 86400000)
+      $("banners").append(el("div", {class: "banner warn", text: "This data is more than 3 days old. The automatic update may have stopped."}));
+  }
+  Object.entries(m.sources || {}).forEach(([name, s]) => {
+    if (s.ok === false) $("banners").append(el("div", {class: "banner warn", text: `${name} could not be refreshed on the last run; showing its previous listings.`}));
+    else if (s.ok === null && s.note && s.note !== "disabled") $("banners").append(el("div", {class: "banner", text: `${name}: ${s.note}`}));
+  });
+  fillSelect($("typ"), DATA.jobs.map(j => j.org_type));
+  fillSelect($("org"), DATA.jobs.map(j => j.organization));
+  fillSelect($("grp"), DATA.jobs.map(j => j.level_group));
+  fillSelect($("src"), DATA.jobs.map(j => j.source));
+  ["q", "typ", "org", "grp", "src", "loc", "sort", "expired"].forEach(id => $(id).addEventListener("input", render));
+  render();
+}
+init();
+</script>
+</body>
+</html>
