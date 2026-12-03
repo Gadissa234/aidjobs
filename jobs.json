@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T11:35:49+00:00",
+  "generated_at": "2026-12-03T13:05:20+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
@@ -6409,32 +6409,18 @@
    "url": "https://careers.un.org/jobSearchDescription/191928?language=en"
   },
   {
-   "id": "unvacancies-administrative-clerk-common-back-office-1-vaga-office-based-open-to-tier-1-2-applicants-DP-38406",
+   "id": "unvacancies-associate-hr-officer-recruitment-fixed-term-fo-west-bank-for-internal-candidates-only-grade-A-289592",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Administrative Clerk, Common Back-Office – UNDP",
-   "organization": "UNDP",
+   "title": "Associate HR Officer (Recruitment)-Fixed Term - FO West Bank - For internal candidates only -Grade",
+   "organization": "UNRWA",
    "location": "",
    "level": "",
-   "level_group": "Other",
+   "level_group": "Internship",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/administrative-clerk-common-back-office-1-vaga-office-based-open-to-tier-1-2-applicants-DP-38406"
-  },
-  {
-   "id": "unvacancies-associate-legal-officer-N-289237",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Associate Legal Officer – UN",
-   "organization": "United Nations Secretariat",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/associate-legal-officer-N-289237"
+   "url": "https://unvacancies.org/jobs/associate-hr-officer-recruitment-fixed-term-fo-west-bank-for-internal-candidates-only-grade-A-289592"
   },
   {
    "id": "unvacancies-aviation-assistant-airport-operations-sc5-nairobi-47461223",
@@ -6465,20 +6451,6 @@
    "url": "https://unvacancies.org/jobs/aviation-assistant-flight-following-sc5-nairobi-80087252"
   },
   {
-   "id": "unvacancies-chief-of-section-economic-affairs-A-289117",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Chief of Section, Economic Affairs – ECA",
-   "organization": "ECA",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/chief-of-section-economic-affairs-A-289117"
-  },
-  {
    "id": "unvacancies-civil-engineer-OPS-5419",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6491,6 +6463,20 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/civil-engineer-OPS-5419"
+  },
+  {
+   "id": "unvacancies-cmcs-intern-training-A-288117",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "CMCS Intern (Training)",
+   "organization": "OCHA",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/cmcs-intern-training-A-288117"
   },
   {
    "id": "unvacancies-communication-associate-sc6-nairobi-68111504",
@@ -6507,62 +6493,6 @@
    "url": "https://unvacancies.org/jobs/communication-associate-sc6-nairobi-68111504"
   },
   {
-   "id": "unvacancies-consultant-juridique-national-evaluation-juridique-midas-comores-OM-24062",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultant juridique national– Évaluation juridique MIDAS Comores",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-juridique-national-evaluation-juridique-midas-comores-OM-24062"
-  },
-  {
-   "id": "unvacancies-coordinador-a-nacional-de-proyecto-noa-dc-LO-13861",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Coordinador/a Nacional de Proyecto – OIT",
-   "organization": "ILO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/coordinador-a-nacional-de-proyecto-noa-dc-LO-13861"
-  },
-  {
-   "id": "unvacancies-quality-assurance-for-course-modules-in-english-french-spanish-and-arabic-21274567",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Course Module Quality Assurance – UNV",
-   "organization": "UNV",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/quality-assurance-for-course-modules-in-english-french-spanish-and-arabic-21274567"
-  },
-  {
-   "id": "unvacancies-deputy-head-of-who-country-office--2605355",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Deputy Head of WHO Country Office – WHO",
-   "organization": "WHO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/deputy-head-of-who-country-office--2605355"
-  },
-  {
    "id": "unvacancies-deputy-representative-programme-p-4-lusaka-zambia-fixed-term-1258-F-597229",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6577,18 +6507,18 @@
    "url": "https://unvacancies.org/jobs/deputy-representative-programme-p-4-lusaka-zambia-fixed-term-1258-F-597229"
   },
   {
-   "id": "unvacancies-e-t-consultant-latin-america-and-the-caribbean-legal-department-cled-mexico-WB-39689",
+   "id": "unvacancies-dessinateur-N-289287",
    "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "E T Consultant, Latin America and the Caribbean Legal",
-   "organization": "World Bank",
+   "org_type": "UN system",
+   "title": "Dessinateur",
+   "organization": "United Nations Secretariat",
    "location": "",
    "level": "",
-   "level_group": "Consultant",
+   "level_group": "Other",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/e-t-consultant-latin-america-and-the-caribbean-legal-department-cled-mexico-WB-39689"
+   "url": "https://unvacancies.org/jobs/dessinateur-N-289287"
   },
   {
    "id": "unvacancies-educator-OM-24368",
@@ -6703,18 +6633,60 @@
    "url": "https://unvacancies.org/jobs/human-resources-associate-OM-24396"
   },
   {
-   "id": "unvacancies-intern-E-289230",
+   "id": "unvacancies-ic-for-guinea-bissau-peace-positive-sme-development-and-investment-study-IC-52350",
    "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Intern – ECE",
-   "organization": "ECE",
+   "org_type": "UN system",
+   "title": "IC for Guinea-Bissau Peace-Positive SME Development and Investment Study",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/ic-for-guinea-bissau-peace-positive-sme-development-and-investment-study-IC-52350"
+  },
+  {
+   "id": "unvacancies-interim-head-of-sustainable-supply-chains-OPS-5412",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Interim Head of Sustainable Supply Chains",
+   "organization": "UNOPS",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/interim-head-of-sustainable-supply-chains-OPS-5412"
+  },
+  {
+   "id": "unvacancies-intern-environmental-sustainability-A-289590",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Intern – Environmental Sustainability",
+   "organization": "UNRWA",
    "location": "",
    "level": "",
    "level_group": "Internship",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/intern-E-289230"
+   "url": "https://unvacancies.org/jobs/intern-environmental-sustainability-A-289590"
+  },
+  {
+   "id": "unvacancies-international-consultant-website-writer-and-editor-C-289663",
+   "source": "UNvacancies",
+   "org_type": "NGO / other",
+   "title": "International Consultant: Website Writer and Editor",
+   "organization": "ITC",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/international-consultant-website-writer-and-editor-C-289663"
   },
   {
    "id": "unvacancies-investment-officer-agribusiness-investments-south-asia-WB-39688",
@@ -6731,32 +6703,32 @@
    "url": "https://unvacancies.org/jobs/investment-officer-agribusiness-investments-south-asia-WB-39688"
   },
   {
-   "id": "unvacancies-un-women-management-specialist-organizational-performance-and-business-intelligence-ipsa-11-homebase-EN-38403",
+   "id": "unvacancies-marine-spatial-planning-coordination-expert-P-289405",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Management Specialist, Organizational Performance & BI",
-   "organization": "UN Women",
+   "title": "Marine Spatial Planning Coordination Expert",
+   "organization": "UNEP",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/un-women-management-specialist-organizational-performance-and-business-intelligence-ipsa-11-homebase-EN-38403"
+   "url": "https://unvacancies.org/jobs/marine-spatial-planning-coordination-expert-P-289405"
   },
   {
-   "id": "unvacancies-migration-health-nurse-assistant-OM-23636",
+   "id": "unvacancies-national-consultant-climate-fiscal-framework-update-guidelines-IC-52343",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Migration Health Nurse Assistant – IOM",
-   "organization": "IOM",
+   "title": "National Consultant - Climate Fiscal Framework Update & Guidelines",
+   "organization": "UNDP",
    "location": "",
    "level": "",
-   "level_group": "Other",
+   "level_group": "Consultant",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/migration-health-nurse-assistant-OM-23636"
+   "url": "https://unvacancies.org/jobs/national-consultant-climate-fiscal-framework-update-guidelines-IC-52343"
   },
   {
    "id": "unvacancies-undp-glof-pn-02-20-national-consultant-for-baseline-assessment-and-m-e-framework-IC-52329",
@@ -6815,18 +6787,60 @@
    "url": "https://unvacancies.org/jobs/national-programme-officer-hrr-OM-24149"
   },
   {
-   "id": "unvacancies-operations-manager-social-champions-7-21274376",
+   "id": "unvacancies-operateur-operatrice-d-engins-lourds-N-289396",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Operations Manager (Social Champions 7) – UNV",
-   "organization": "UNV",
+   "title": "Opérateur (Opératrice) d'engins lourds",
+   "organization": "United Nations Secretariat",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/operations-manager-social-champions-7-21274376"
+   "url": "https://unvacancies.org/jobs/operateur-operatrice-d-engins-lourds-N-289396"
+  },
+  {
+   "id": "unvacancies-operateur-operatrice-de-machines-industrielles-destinees-au-traitement-des-dechets-solides-N-289314",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Opérateur (Opératrice) de machines industrielles destinées au traitement des déchets solides",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/operateur-operatrice-de-machines-industrielles-destinees-au-traitement-des-dechets-solides-N-289314"
+  },
+  {
+   "id": "unvacancies-operateur-operatrice-de-machines-industrielles-destinees-au-traitement-des-eaux-usees-N-289373",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Opérateur (Opératrice) de machines industrielles destinées au traitement des eaux usées",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/operateur-operatrice-de-machines-industrielles-destinees-au-traitement-des-eaux-usees-N-289373"
+  },
+  {
+   "id": "unvacancies-partnerships-and-outreach-specialist-P-289509",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Partnerships and Outreach Specialist",
+   "organization": "UNEP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/partnerships-and-outreach-specialist-P-289509"
   },
   {
    "id": "unvacancies-payroll-assistant-OPS-5372",
@@ -6841,20 +6855,6 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/payroll-assistant-OPS-5372"
-  },
-  {
-   "id": "unvacancies-policy-and-partnership-building-intern-P-288854",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Policy and Partnership Building Intern – UNEP",
-   "organization": "UNEP",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/policy-and-partnership-building-intern-P-288854"
   },
   {
    "id": "unvacancies-portfolio-analyst-mas-WB-39687",
@@ -6899,6 +6899,20 @@
    "url": "https://unvacancies.org/jobs/programme-associate-engineer-ssa6-18025234"
   },
   {
+   "id": "unvacancies-programme-management-officer-human-settlements-fixed-term-limited-t-288154",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Management Officer, Human Settlements (Fixed Term Limited)",
+   "organization": "UN-Habitat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/programme-management-officer-human-settlements-fixed-term-limited-t-288154"
+  },
+  {
    "id": "unvacancies-project-associate-programme-ssps-programme-ii-2-positions-DP-38408",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6911,48 +6925,6 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/project-associate-programme-ssps-programme-ii-2-positions-DP-38408"
-  },
-  {
-   "id": "unvacancies-protection-officer-humanitarian-response-and-recovery-p-OM-24273",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Protection Officer (Humanitarian Response and Recovery)",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/protection-officer-humanitarian-response-and-recovery-p-OM-24273"
-  },
-  {
-   "id": "unvacancies-public-information-intern-N-289246",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Public Information Intern – UN",
-   "organization": "United Nations Secretariat",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/public-information-intern-N-289246"
-  },
-  {
-   "id": "unvacancies-public-information-intern-news-and-social-media-N-288590",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Public Information Intern: News and Social Media – UN",
-   "organization": "United Nations Secretariat",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-03",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/public-information-intern-news-and-social-media-N-288590"
   },
   {
    "id": "unvacancies-qu26-03281-mfa-national-consultant-on-gender-mainstreaming-IC-52336",
@@ -6969,20 +6941,6 @@
    "url": "https://unvacancies.org/jobs/qu26-03281-mfa-national-consultant-on-gender-mainstreaming-IC-52336"
   },
   {
-   "id": "unvacancies-routine-epi-and-campaign-online-microplan-reporting-consultant-national-health-dhaka-bangladesh-12-m-F-597314",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Routine EPI Microplanning & Reporting Consultant – UNICEF",
-   "organization": "UNICEF",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/routine-epi-and-campaign-online-microplan-reporting-consultant-national-health-dhaka-bangladesh-12-m-F-597314"
-  },
-  {
    "id": "unvacancies-senior-executive-assistant-to-regional-director-WB-39679",
    "source": "UNvacancies",
    "org_type": "NGO / other",
@@ -6997,18 +6955,18 @@
    "url": "https://unvacancies.org/jobs/senior-executive-assistant-to-regional-director-WB-39679"
   },
   {
-   "id": "unvacancies-senior-manager-diagnostics-OPS-5291",
+   "id": "unvacancies-solution-designer-finance-specialist-OPS-5317",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Senior Manager, Diagnostics – UNOPS",
+   "title": "Solution Designer, Finance Specialist",
    "organization": "UNOPS",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-manager-diagnostics-OPS-5291"
+   "url": "https://unvacancies.org/jobs/solution-designer-finance-specialist-OPS-5317"
   },
   {
    "id": "unvacancies-strategic-data-advisor-OPS-5274",
@@ -7053,20 +7011,6 @@
    "url": "https://unvacancies.org/jobs/supply-chain-associate-OM-23625"
   },
   {
-   "id": "unvacancies-support-and-applications-administrator-spec6-U-289236",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Support and Applications Administrator – UPU",
-   "organization": "UPU",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/support-and-applications-administrator-spec6-U-289236"
-  },
-  {
    "id": "unvacancies-technical-officer-institutional-water-sanitation-and-hygiene--2604785",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7079,6 +7023,62 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/technical-officer-institutional-water-sanitation-and-hygiene--2604785"
+  },
+  {
+   "id": "unvacancies-technicien-d-usine-de-traitement-de-l-eau-N-289422",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technicien d'usine de traitement de l'eau",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technicien-d-usine-de-traitement-de-l-eau-N-289422"
+  },
+  {
+   "id": "unvacancies-technicien-en-groupes-electrogenes-N-289305",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technicien en groupes électrogènes",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technicien-en-groupes-electrogenes-N-289305"
+  },
+  {
+   "id": "unvacancies-technicien-en-ventilation-et-climatisation-N-289429",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technicien en ventilation et climatisation",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technicien-en-ventilation-et-climatisation-N-289429"
+  },
+  {
+   "id": "unvacancies-technicien-en-electricite-N-289296",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technicien en électricité",
+   "organization": "United Nations Secretariat",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technicien-en-electricite-N-289296"
   },
   {
    "id": "unvacancies-undp-ic-2026-277-technical-specialist-projects-IC-52334",
