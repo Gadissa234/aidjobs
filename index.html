@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AidJobs</title>
+<meta name="description" content="AidJobs collects UN and NGO vacancies from public sources in one searchable list, with links to the official postings.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a6ea6'/%3E%3Cpath d='M9 23 16 8l7 15M12 19h8' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"></rect><path d="M9 23 16 8l7 15M12 19h8"></path></svg>
+    <div>
+      <h1>AidJobs</h1>
+      <div class="tag">UN and NGO vacancies in one place</div>
+    </div>
+  </div>
+  <div class="sub" id="updated">Loading…</div>
+</header>
+<main>
+  <div id="banners"></div>
+  <input id="q" class="search" type="search" placeholder="Search title, organization, location, category…" autocomplete="off">
+  <details class="fbox" id="fbox">
+    <summary id="fsum">Filters</summary>
+    <div class="filters">
+      <select id="typ"><option value="">All types</option></select>
+      <select id="org"><option value="">All organizations</option></select>
+      <select id="grp"><option value="">All levels</option></select>
+      <select id="src"><option value="">All sources</option></select>
+      <input id="loc" type="search" placeholder="Location">
+      <select id="sort">
+        <option value="deadline">Closing soonest</option>
+        <option value="posted">Newest posted</option>
+        <option value="title">Title A–Z</option>
+      </select>
+      <label class="chk"><input id="expired" type="checkbox"> Show expired</label>
+    </div>
+  </details>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</main>
+<footer>
+  <p>Listings are collected automatically from public sources:
+    <a href="https://careers.un.org" target="_blank" rel="noopener noreferrer">UN Careers</a>,
+    <a href="https://reliefweb.int" target="_blank" rel="noopener noreferrer">ReliefWeb</a> and
+    <a href="https://unvacancies.org" target="_blank" rel="noopener noreferrer">UNvacancies</a>.
+    Each card says which source it came from and links to the original posting.</p>
+  <p>Deadlines are shown by date. Check the official posting for the exact closing time and timezone.
+    Always apply through the official link and verify the posting there. The UN does not charge fees at any stage of recruitment.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
