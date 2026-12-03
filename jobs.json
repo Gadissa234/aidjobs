@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T10:09:58+00:00",
+  "generated_at": "2026-12-03T10:28:49+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
@@ -5731,20 +5731,6 @@
    "url": "https://careers.un.org/jobSearchDescription/191928?language=en"
   },
   {
-   "id": "unvacancies-accident-investigation-and-safety-management-implementation-support-AO-38385",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Accident Investigation and Safety Management Support – ICAO",
-   "organization": "ICAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/accident-investigation-and-safety-management-implementation-support-AO-38385"
-  },
-  {
    "id": "unvacancies-administrative-clerk-common-back-office-1-vaga-office-based-open-to-tier-1-2-applicants-DP-38406",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -5799,20 +5785,6 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/aviation-assistant-flight-following-sc5-nairobi-80087252"
-  },
-  {
-   "id": "unvacancies-business-support-assistant-aviation-sc4-kinshasa-dr-congo-54551695",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Business Support Assistant (Aviation) – WFP",
-   "organization": "WFP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/business-support-assistant-aviation-sc4-kinshasa-dr-congo-54551695"
   },
   {
    "id": "unvacancies-chief-of-section-economic-affairs-A-289117",
@@ -5969,6 +5941,20 @@
    "url": "https://unvacancies.org/jobs/evidence-synthesis-specialist--2602451"
   },
   {
+   "id": "unvacancies-external-relations-resource-mobilization-exr-officer--2605235",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "External Relations/Resource Mobilization (EXR) Officer",
+   "organization": "WHO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/external-relations-resource-mobilization-exr-officer--2605235"
+  },
+  {
    "id": "unvacancies-field-agent-t-289637",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6053,20 +6039,6 @@
    "url": "https://unvacancies.org/jobs/investment-officer-agribusiness-investments-south-asia-WB-39688"
   },
   {
-   "id": "unvacancies-lead-economist-PO-26338",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Lead Economist – WIPO",
-   "organization": "WIPO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-02",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/lead-economist-PO-26338"
-  },
-  {
    "id": "unvacancies-un-women-management-specialist-organizational-performance-and-business-intelligence-ipsa-11-homebase-EN-38403",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6121,6 +6093,20 @@
    "posted": "2026-12-03",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/undp-glof-pn-01-2026-national-consultant-supporting-glof-training-and-surveys-IC-52332"
+  },
+  {
+   "id": "unvacancies-national-consultant-software-engineer-to-operating-maintaining-training-and-further-development-79157457",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "National Consultant: Software Engineer to \"Operating, Maintaining, Training and further Development",
+   "organization": "UNESCO",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/national-consultant-software-engineer-to-operating-maintaining-training-and-further-development-79157457"
   },
   {
    "id": "unvacancies-national-programme-officer-hrr-OM-24149",
@@ -6207,6 +6193,20 @@
    "url": "https://unvacancies.org/jobs/professional-interpreter-OM-24382"
   },
   {
+   "id": "unvacancies-programme-associate-engineer-ssa6-18025234",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Associate (Engineer) SSA6",
+   "organization": "WFP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/programme-associate-engineer-ssa6-18025234"
+  },
+  {
    "id": "unvacancies-project-associate-programme-ssps-programme-ii-2-positions-DP-38408",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6263,18 +6263,18 @@
    "url": "https://unvacancies.org/jobs/public-information-intern-news-and-social-media-N-288590"
   },
   {
-   "id": "unvacancies-paho-consultant-domain-2-respiratory-virus-surveillance-consultant-eq-06196",
+   "id": "unvacancies-qu26-03281-mfa-national-consultant-on-gender-mainstreaming-IC-52336",
    "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Respiratory Virus Surveillance Consultant – PAHO",
-   "organization": "PAHO",
+   "org_type": "UN system",
+   "title": "Qu26/03281: MFA/National Consultant on Gender Mainstreaming",
+   "organization": "UNDP",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/paho-consultant-domain-2-respiratory-virus-surveillance-consultant-eq-06196"
+   "url": "https://unvacancies.org/jobs/qu26-03281-mfa-national-consultant-on-gender-mainstreaming-IC-52336"
   },
   {
    "id": "unvacancies-routine-epi-and-campaign-online-microplan-reporting-consultant-national-health-dhaka-bangladesh-12-m-F-597314",
