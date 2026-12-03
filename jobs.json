@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T10:38:14+00:00",
+  "generated_at": "2026-12-03T11:20:48+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 445
+    "count": 463
    },
    "ReliefWeb": {
     "ok": null,
@@ -15,7 +15,7 @@
     "count": 50
    }
   },
-  "total": 458
+  "total": 476
  },
  "jobs": [
   {
@@ -30,21 +30,8 @@
    "category": "Human Resources",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288981?language=en"
-  },
-  {
-   "id": "un-careers-289166",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "ASSOCIATE LIAISON OFFICER",
-   "organization": "United Nations Verification Mission in Colombia",
-   "location": "Apartado",
-   "level": "NO-B",
-   "level_group": "National Officer",
-   "category": "Political Affairs",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-03",
-   "url": "https://careers.un.org/jobSearchDescription/289166?language=en"
   },
   {
    "id": "un-careers-285629",
@@ -58,6 +45,7 @@
    "category": "Programme Management",
    "posted": "2026-11-03",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285629?language=en"
   },
   {
@@ -72,6 +60,7 @@
    "category": "Administration",
    "posted": "2026-11-18",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286650?language=en"
   },
   {
@@ -86,6 +75,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288575?language=en"
   },
   {
@@ -100,6 +90,7 @@
    "category": "Public Information",
    "posted": "2026-10-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285343?language=en"
   },
   {
@@ -114,6 +105,7 @@
    "category": "Public Information",
    "posted": "2026-11-18",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288460?language=en"
   },
   {
@@ -128,6 +120,7 @@
    "category": "Programme Management",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289076?language=en"
   },
   {
@@ -142,6 +135,7 @@
    "category": "Property and Asset Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289122?language=en"
   },
   {
@@ -156,6 +150,7 @@
    "category": "Programme Management",
    "posted": "2026-11-23",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288744?language=en"
   },
   {
@@ -170,6 +165,7 @@
    "category": "Conference Services",
    "posted": "2026-11-18",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288696?language=en"
   },
   {
@@ -184,7 +180,23 @@
    "category": "Transportation",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289225?language=en"
+  },
+  {
+   "id": "un-careers-289159",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Field Agent",
+   "organization": "United Nations Human Settlements Programme",
+   "location": "Rio De Janeiro",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "HST",
+   "posted": "2026-11-25",
+   "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289159?language=en"
   },
   {
    "id": "un-careers-288847",
@@ -198,6 +210,7 @@
    "category": "Natural and Life Sciences",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288847?language=en"
   },
   {
@@ -212,6 +225,7 @@
    "category": "Natural and Life Sciences",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288840?language=en"
   },
   {
@@ -226,6 +240,7 @@
    "category": "Geospatial Information Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289115?language=en"
   },
   {
@@ -240,6 +255,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288144?language=en"
   },
   {
@@ -254,21 +270,8 @@
    "category": "Political Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289164?language=en"
-  },
-  {
-   "id": "un-careers-285238",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "HUMAN RIGHTS OFFICER (Statistical Data) (TJO)",
-   "organization": "Office of the High Commissioner for Human Rights",
-   "location": "Geneva",
-   "level": "P-3",
-   "level_group": "Professional & Director",
-   "category": "Human Rights Affairs",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-03",
-   "url": "https://careers.un.org/jobSearchDescription/285238?language=en"
   },
   {
    "id": "un-careers-287911",
@@ -282,6 +285,7 @@
    "category": "Public Information",
    "posted": "2026-11-11",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287911?language=en"
   },
   {
@@ -296,6 +300,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/280317?language=en"
   },
   {
@@ -310,6 +315,7 @@
    "category": "HST",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289128?language=en"
   },
   {
@@ -324,21 +330,23 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-17",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288584?language=en"
   },
   {
-   "id": "un-careers-289162",
+   "id": "un-careers-289157",
    "source": "UN Careers",
    "org_type": "UN system",
    "title": "LIAISON OFFICER",
    "organization": "United Nations Verification Mission in Colombia",
-   "location": "Barrancabermeja",
-   "level": "P-4",
+   "location": "Apartado",
+   "level": "P-3",
    "level_group": "Professional & Director",
    "category": "Political Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
-   "url": "https://careers.un.org/jobSearchDescription/289162?language=en"
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289157?language=en"
   },
   {
    "id": "un-careers-289132",
@@ -352,6 +360,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289132?language=en"
   },
   {
@@ -366,6 +375,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289125?language=en"
   },
   {
@@ -380,6 +390,7 @@
    "category": "Social Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/280908?language=en"
   },
   {
@@ -394,6 +405,7 @@
    "category": "Inspection and Evaluation",
    "posted": "2026-11-12",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288233?language=en"
   },
   {
@@ -408,6 +420,7 @@
    "category": "Programme Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288494?language=en"
   },
   {
@@ -422,6 +435,7 @@
    "category": "Human Settlements",
    "posted": "2026-10-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285083?language=en"
   },
   {
@@ -436,6 +450,7 @@
    "category": "Social Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288988?language=en"
   },
   {
@@ -450,6 +465,7 @@
    "category": "Protocol",
    "posted": "2026-11-18",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288293?language=en"
   },
   {
@@ -464,6 +480,7 @@
    "category": "Procurement",
    "posted": "2026-11-18",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288243?language=en"
   },
   {
@@ -478,6 +495,7 @@
    "category": "Programme Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288118?language=en"
   },
   {
@@ -492,6 +510,7 @@
    "category": "Programme Management",
    "posted": "2026-10-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285793?language=en"
   },
   {
@@ -506,6 +525,7 @@
    "category": "Sustainable Development",
    "posted": "2026-10-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286505?language=en"
   },
   {
@@ -520,6 +540,7 @@
    "category": "Sustainable Development",
    "posted": "2026-10-19",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286727?language=en"
   },
   {
@@ -534,6 +555,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288711?language=en"
   },
   {
@@ -548,6 +570,7 @@
    "category": "HST",
    "posted": "2026-11-26",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289229?language=en"
   },
   {
@@ -562,6 +585,7 @@
    "category": "Administration",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289301?language=en"
   },
   {
@@ -576,6 +600,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-19",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288382?language=en"
   },
   {
@@ -590,6 +615,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-19",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288367?language=en"
   },
   {
@@ -604,6 +630,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289315?language=en"
   },
   {
@@ -618,6 +645,7 @@
    "category": "Programme Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289208?language=en"
   },
   {
@@ -632,6 +660,7 @@
    "category": "Administration",
    "posted": "2026-11-04",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287232?language=en"
   },
   {
@@ -646,6 +675,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-11-24",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288928?language=en"
   },
   {
@@ -660,6 +690,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289051?language=en"
   },
   {
@@ -674,6 +705,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-20",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288817?language=en"
   },
   {
@@ -688,6 +720,7 @@
    "category": "Data Analytics and Management",
    "posted": "2026-11-20",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288081?language=en"
   },
   {
@@ -702,6 +735,7 @@
    "category": "Programme Management",
    "posted": "2026-11-24",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288799?language=en"
   },
   {
@@ -716,6 +750,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-24",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287557?language=en"
   },
   {
@@ -730,6 +765,7 @@
    "category": "Language",
    "posted": "2026-11-26",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289029?language=en"
   },
   {
@@ -744,6 +780,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289285?language=en"
   },
   {
@@ -758,6 +795,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289207?language=en"
   },
   {
@@ -772,6 +810,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-11-24",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288943?language=en"
   },
   {
@@ -786,6 +825,7 @@
    "category": "Political Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288459?language=en"
   },
   {
@@ -800,6 +840,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-19",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288663?language=en"
   },
   {
@@ -814,6 +855,7 @@
    "category": "Public Administration",
    "posted": "2026-11-12",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288264?language=en"
   },
   {
@@ -828,6 +870,7 @@
    "category": "Political Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286314?language=en"
   },
   {
@@ -842,6 +885,7 @@
    "category": "",
    "posted": "2026-11-25",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288972?language=en"
   },
   {
@@ -856,6 +900,7 @@
    "category": "",
    "posted": "2026-11-25",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289105?language=en"
   },
   {
@@ -870,6 +915,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-27",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289149?language=en"
   },
   {
@@ -884,6 +930,7 @@
    "category": "Telecommunications Technology",
    "posted": "2026-11-20",
    "deadline": "2026-12-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288573?language=en"
   },
   {
@@ -898,6 +945,7 @@
    "category": "Administration",
    "posted": "2026-11-21",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288667?language=en"
   },
   {
@@ -912,6 +960,7 @@
    "category": "Security",
    "posted": "2026-11-20",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288714?language=en"
   },
   {
@@ -926,6 +975,7 @@
    "category": "",
    "posted": "2026-11-25",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289005?language=en"
   },
   {
@@ -940,6 +990,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283569?language=en"
   },
   {
@@ -954,6 +1005,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289079?language=en"
   },
   {
@@ -968,21 +1020,8 @@
    "category": "Transportation",
    "posted": "2026-11-05",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286654?language=en"
-  },
-  {
-   "id": "un-careers-288844",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Field Agent",
-   "organization": "United Nations Human Settlements Programme",
-   "location": "Rio De Janeiro",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "HST",
-   "posted": "2026-11-20",
-   "deadline": "2026-12-05",
-   "url": "https://careers.un.org/jobSearchDescription/288844?language=en"
   },
   {
    "id": "un-careers-288850",
@@ -996,6 +1035,7 @@
    "category": "HST",
    "posted": "2026-11-20",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288850?language=en"
   },
   {
@@ -1010,10 +1050,11 @@
    "category": "Programme Management",
    "posted": "2026-11-06",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287734?language=en"
   },
   {
-   "id": "un-careers-288841",
+   "id": "un-careers-289061",
    "source": "UN Careers",
    "org_type": "UN system",
    "title": "Local Mobiliser",
@@ -1022,9 +1063,10 @@
    "level": "CON",
    "level_group": "Consultant",
    "category": "HST",
-   "posted": "2026-11-20",
+   "posted": "2026-11-24",
    "deadline": "2026-12-05",
-   "url": "https://careers.un.org/jobSearchDescription/288841?language=en"
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289061?language=en"
   },
   {
    "id": "un-careers-288062",
@@ -1038,6 +1080,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288062?language=en"
   },
   {
@@ -1052,6 +1095,7 @@
    "category": "Programme Management",
    "posted": "2026-11-05",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287776?language=en"
   },
   {
@@ -1066,6 +1110,7 @@
    "category": "Protocol",
    "posted": "2026-11-29",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289227?language=en"
   },
   {
@@ -1080,6 +1125,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-29",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289300?language=en"
   },
   {
@@ -1094,6 +1140,7 @@
    "category": "Security",
    "posted": "2026-11-20",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288717?language=en"
   },
   {
@@ -1108,21 +1155,8 @@
    "category": "Finance",
    "posted": "2026-11-05",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286246?language=en"
-  },
-  {
-   "id": "un-careers-289344",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "SUPPLY ASSISTANT",
-   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Abyei",
-   "level": "G-3",
-   "level_group": "General Service",
-   "category": "Logistics and Supply Chain",
-   "posted": "2026-11-29",
-   "deadline": "2026-12-05",
-   "url": "https://careers.un.org/jobSearchDescription/289344?language=en"
   },
   {
    "id": "un-careers-287772",
@@ -1136,6 +1170,7 @@
    "category": "Programme Management",
    "posted": "2026-11-20",
    "deadline": "2026-12-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287772?language=en"
   },
   {
@@ -1150,6 +1185,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-06",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283986?language=en"
   },
   {
@@ -1164,6 +1200,7 @@
    "category": "Medical",
    "posted": "2026-11-11",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286509?language=en"
   },
   {
@@ -1178,6 +1215,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289196?language=en"
   },
   {
@@ -1192,6 +1230,7 @@
    "category": "Education",
    "posted": "2026-11-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288706?language=en"
   },
   {
@@ -1206,6 +1245,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288136?language=en"
   },
   {
@@ -1220,6 +1260,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288242?language=en"
   },
   {
@@ -1234,6 +1275,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289358?language=en"
   },
   {
@@ -1248,6 +1290,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289360?language=en"
   },
   {
@@ -1262,6 +1305,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289221?language=en"
   },
   {
@@ -1276,6 +1320,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289343?language=en"
   },
   {
@@ -1290,6 +1335,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289346?language=en"
   },
   {
@@ -1304,6 +1350,7 @@
    "category": "Public Information",
    "posted": "2026-11-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287548?language=en"
   },
   {
@@ -1318,6 +1365,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289323?language=en"
   },
   {
@@ -1332,6 +1380,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-10-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287081?language=en"
   },
   {
@@ -1346,6 +1395,7 @@
    "category": "Economic Affairs",
    "posted": "2026-10-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287027?language=en"
   },
   {
@@ -1360,6 +1410,7 @@
    "category": "Programme Management",
    "posted": "2026-11-19",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288614?language=en"
   },
   {
@@ -1374,6 +1425,7 @@
    "category": "Medical",
    "posted": "2026-11-11",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286595?language=en"
   },
   {
@@ -1388,6 +1440,7 @@
    "category": "",
    "posted": "2026-11-13",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288320?language=en"
   },
   {
@@ -1402,6 +1455,7 @@
    "category": "Programme Management",
    "posted": "2026-11-06",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287643?language=en"
   },
   {
@@ -1416,6 +1470,7 @@
    "category": "Statistics",
    "posted": "2026-11-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288665?language=en"
   },
   {
@@ -1430,6 +1485,7 @@
    "category": "",
    "posted": "2026-11-26",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287101?language=en"
   },
   {
@@ -1444,6 +1500,7 @@
    "category": "Engineering",
    "posted": "2026-11-22",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288729?language=en"
   },
   {
@@ -1458,6 +1515,7 @@
    "category": "Engineering",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289220?language=en"
   },
   {
@@ -1472,6 +1530,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-30",
    "deadline": "2026-12-06",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289356?language=en"
   },
   {
@@ -1486,6 +1545,7 @@
    "category": "Public Information",
    "posted": "2026-10-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286814?language=en"
   },
   {
@@ -1500,6 +1560,7 @@
    "category": "Data Analytics and Management",
    "posted": "2026-10-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286069?language=en"
   },
   {
@@ -1514,6 +1575,7 @@
    "category": "Public Administration",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289487?language=en"
   },
   {
@@ -1528,6 +1590,7 @@
    "category": "Public Administration",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289476?language=en"
   },
   {
@@ -1542,6 +1605,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289414?language=en"
   },
   {
@@ -1556,6 +1620,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-11-26",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287756?language=en"
   },
   {
@@ -1570,6 +1635,7 @@
    "category": "",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288811?language=en"
   },
   {
@@ -1584,6 +1650,7 @@
    "category": "Protocol",
    "posted": "2026-11-09",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287851?language=en"
   },
   {
@@ -1598,6 +1665,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288808?language=en"
   },
   {
@@ -1612,6 +1680,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288803?language=en"
   },
   {
@@ -1626,6 +1695,7 @@
    "category": "IAE",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285142?language=en"
   },
   {
@@ -1640,6 +1710,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289421?language=en"
   },
   {
@@ -1654,6 +1725,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289479?language=en"
   },
   {
@@ -1668,6 +1740,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288670?language=en"
   },
   {
@@ -1682,6 +1755,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288066?language=en"
   },
   {
@@ -1696,6 +1770,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288985?language=en"
   },
   {
@@ -1710,6 +1785,7 @@
    "category": "Investigation",
    "posted": "2026-10-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/269398?language=en"
   },
   {
@@ -1724,6 +1800,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289393?language=en"
   },
   {
@@ -1738,6 +1815,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289322?language=en"
   },
   {
@@ -1752,6 +1830,7 @@
    "category": "Political Affairs",
    "posted": "2026-10-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285841?language=en"
   },
   {
@@ -1766,7 +1845,23 @@
    "category": "HST",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286666?language=en"
+  },
+  {
+   "id": "un-careers-289033",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Programme Management Officer",
+   "organization": "Office of Counter-Terrorism",
+   "location": "Dakar",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Programme Management",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289033?language=en"
   },
   {
    "id": "un-careers-288203",
@@ -1780,6 +1875,7 @@
    "category": "Public Information",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288203?language=en"
   },
   {
@@ -1794,6 +1890,7 @@
    "category": "Social Affairs",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288883?language=en"
   },
   {
@@ -1808,6 +1905,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289394?language=en"
   },
   {
@@ -1822,7 +1920,23 @@
    "category": "Legal Affairs",
    "posted": "2026-10-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286164?language=en"
+  },
+  {
+   "id": "un-careers-289407",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "SUPPLY ASSISTANT",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "FS-4",
+   "level_group": "Field Service",
+   "category": "Logistics and Supply Chain",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289407?language=en"
   },
   {
    "id": "un-careers-289467",
@@ -1836,6 +1950,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289467?language=en"
   },
   {
@@ -1850,6 +1965,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289470?language=en"
   },
   {
@@ -1864,6 +1980,7 @@
    "category": "Human Resources",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289486?language=en"
   },
   {
@@ -1878,6 +1995,7 @@
    "category": "Telecommunications Technology",
    "posted": "2026-12-01",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289483?language=en"
   },
   {
@@ -1892,6 +2010,7 @@
    "category": "",
    "posted": "2026-11-23",
    "deadline": "2026-12-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288812?language=en"
   },
   {
@@ -1906,6 +2025,7 @@
    "category": "Administration",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288830?language=en"
   },
   {
@@ -1920,6 +2040,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288994?language=en"
   },
   {
@@ -1934,6 +2055,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289514?language=en"
   },
   {
@@ -1948,6 +2070,7 @@
    "category": "Public Administration",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288899?language=en"
   },
   {
@@ -1962,6 +2085,7 @@
    "category": "Administration",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288252?language=en"
   },
   {
@@ -1976,6 +2100,7 @@
    "category": "Safety",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288990?language=en"
   },
   {
@@ -1990,6 +2115,7 @@
    "category": "Safety",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288999?language=en"
   },
   {
@@ -2004,6 +2130,7 @@
    "category": "Political Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288316?language=en"
   },
   {
@@ -2018,6 +2145,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288123?language=en"
   },
   {
@@ -2032,6 +2160,7 @@
    "category": "IMA",
    "posted": "2026-11-27",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286745?language=en"
   },
   {
@@ -2046,6 +2175,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288936?language=en"
   },
   {
@@ -2060,6 +2190,7 @@
    "category": "Programme Management",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289482?language=en"
   },
   {
@@ -2074,7 +2205,23 @@
    "category": "HST",
    "posted": "2026-12-01",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289542?language=en"
+  },
+  {
+   "id": "un-careers-287957",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "DATA SPECIALIST",
+   "organization": "Resident Coordinator System",
+   "location": "Yangon",
+   "level": "NO-C",
+   "level_group": "National Officer",
+   "category": "Data Analytics and Management",
+   "posted": "2026-11-16",
+   "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/287957?language=en"
   },
   {
    "id": "un-careers-289247",
@@ -2088,6 +2235,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289247?language=en"
   },
   {
@@ -2102,6 +2250,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288642?language=en"
   },
   {
@@ -2116,6 +2265,7 @@
    "category": "Finance",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289495?language=en"
   },
   {
@@ -2130,6 +2280,7 @@
    "category": "Administration",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288139?language=en"
   },
   {
@@ -2144,6 +2295,7 @@
    "category": "Human Resources",
    "posted": "2026-11-07",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287993?language=en"
   },
   {
@@ -2158,6 +2310,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-28",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289191?language=en"
   },
   {
@@ -2172,6 +2325,7 @@
    "category": "",
    "posted": "2026-11-16",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288282?language=en"
   },
   {
@@ -2186,6 +2340,7 @@
    "category": "HST",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288488?language=en"
   },
   {
@@ -2200,6 +2355,7 @@
    "category": "Programme Management",
    "posted": "2026-11-20",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288542?language=en"
   },
   {
@@ -2214,21 +2370,23 @@
    "category": "Medical",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289137?language=en"
   },
   {
-   "id": "un-careers-289519",
+   "id": "un-careers-289523",
    "source": "UN Careers",
    "org_type": "UN system",
    "title": "MOVEMENT CONTROL ASSISTANT",
    "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Entebbe",
-   "level": "G-6",
+   "location": "Juba",
+   "level": "G-4",
    "level_group": "General Service",
    "category": "Transportation",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
-   "url": "https://careers.un.org/jobSearchDescription/289519?language=en"
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289523?language=en"
   },
   {
    "id": "un-careers-287339",
@@ -2242,6 +2400,7 @@
    "category": "",
    "posted": "2026-11-30",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287339?language=en"
   },
   {
@@ -2256,6 +2415,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289271?language=en"
   },
   {
@@ -2270,6 +2430,7 @@
    "category": "HST",
    "posted": "2026-12-01",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289547?language=en"
   },
   {
@@ -2284,6 +2445,7 @@
    "category": "HST",
    "posted": "2026-12-01",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289539?language=en"
   },
   {
@@ -2298,6 +2460,7 @@
    "category": "Sustainable Development",
    "posted": "2026-10-14",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286021?language=en"
   },
   {
@@ -2312,6 +2475,7 @@
    "category": "Property and Asset Management",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289591?language=en"
   },
   {
@@ -2326,6 +2490,7 @@
    "category": "Public Information",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288653?language=en"
   },
   {
@@ -2340,6 +2505,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289002?language=en"
   },
   {
@@ -2354,6 +2520,7 @@
    "category": "Audit",
    "posted": "2026-11-08",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287883?language=en"
   },
   {
@@ -2368,6 +2535,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289400?language=en"
   },
   {
@@ -2382,6 +2550,7 @@
    "category": "Programme Management",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288956?language=en"
   },
   {
@@ -2396,6 +2565,7 @@
    "category": "Administration",
    "posted": "2026-11-23",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288565?language=en"
   },
   {
@@ -2410,6 +2580,7 @@
    "category": "HST",
    "posted": "2026-11-30",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289120?language=en"
   },
   {
@@ -2424,6 +2595,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-10",
    "deadline": "2026-12-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287359?language=en"
   },
   {
@@ -2438,6 +2610,7 @@
    "category": "Administration",
    "posted": "2026-11-09",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287775?language=en"
   },
   {
@@ -2452,6 +2625,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289580?language=en"
   },
   {
@@ -2466,6 +2640,7 @@
    "category": "Programme Management",
    "posted": "2026-11-06",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287741?language=en"
   },
   {
@@ -2480,6 +2655,7 @@
    "category": "Administration",
    "posted": "2026-11-24",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288948?language=en"
   },
   {
@@ -2494,6 +2670,7 @@
    "category": "",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288838?language=en"
   },
   {
@@ -2508,6 +2685,7 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289277?language=en"
   },
   {
@@ -2522,6 +2700,7 @@
    "category": "Finance",
    "posted": "2026-11-19",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287968?language=en"
   },
   {
@@ -2536,6 +2715,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-24",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288768?language=en"
   },
   {
@@ -2550,6 +2730,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288774?language=en"
   },
   {
@@ -2564,6 +2745,7 @@
    "category": "MPA",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289577?language=en"
   },
   {
@@ -2578,7 +2760,23 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289124?language=en"
+  },
+  {
+   "id": "un-careers-289287",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Dessinateur",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289287?language=en"
   },
   {
    "id": "un-careers-289072",
@@ -2592,7 +2790,38 @@
    "category": "Engineering",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289072?language=en"
+  },
+  {
+   "id": "un-careers-289612",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "HUMAN RIGHTS ASSISTANT",
+   "organization": "United Nations Assistance Mission in Afghanistan",
+   "location": "Bamyan",
+   "level": "G-5",
+   "level_group": "General Service",
+   "category": "Human Rights Affairs",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289612?language=en"
+  },
+  {
+   "id": "un-careers-285238",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "HUMAN RIGHTS OFFICER (Statistical Data) (TJO)",
+   "organization": "Office of the High Commissioner for Human Rights",
+   "location": "Geneva",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Human Rights Affairs",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/285238?language=en"
   },
   {
    "id": "un-careers-288730",
@@ -2606,6 +2835,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288730?language=en"
   },
   {
@@ -2620,6 +2850,7 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289410?language=en"
   },
   {
@@ -2634,6 +2865,7 @@
    "category": "",
    "posted": "2026-10-26",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287173?language=en"
   },
   {
@@ -2648,6 +2880,7 @@
    "category": "Language",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288929?language=en"
   },
   {
@@ -2662,6 +2895,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-13",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286288?language=en"
   },
   {
@@ -2676,7 +2910,53 @@
    "category": "Economic Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289073?language=en"
+  },
+  {
+   "id": "un-careers-289396",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Opérateur (Opératrice) d'engins lourds",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289396?language=en"
+  },
+  {
+   "id": "un-careers-289314",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Opérateur (Opératrice) de machines industrielles destinées au traitement des déchets solides",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289314?language=en"
+  },
+  {
+   "id": "un-careers-289373",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Opérateur (Opératrice) de machines industrielles destinées au traitement des eaux usées",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289373?language=en"
   },
   {
    "id": "un-careers-289078",
@@ -2690,6 +2970,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289078?language=en"
   },
   {
@@ -2704,6 +2985,7 @@
    "category": "Programme Management",
    "posted": "2026-11-24",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288251?language=en"
   },
   {
@@ -2718,6 +3000,7 @@
    "category": "Public Information",
    "posted": "2026-11-24",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288740?language=en"
   },
   {
@@ -2732,6 +3015,7 @@
    "category": "Education",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288889?language=en"
   },
   {
@@ -2746,6 +3030,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288468?language=en"
   },
   {
@@ -2760,7 +3045,83 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283160?language=en"
+  },
+  {
+   "id": "un-careers-289422",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Technicien d'usine de traitement de l'eau",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289422?language=en"
+  },
+  {
+   "id": "un-careers-289305",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Technicien en groupes électrogènes",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289305?language=en"
+  },
+  {
+   "id": "un-careers-289429",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Technicien en ventilation et climatisation",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289429?language=en"
+  },
+  {
+   "id": "un-careers-289296",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Technicien en électricité",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289296?language=en"
+  },
+  {
+   "id": "un-careers-289430",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Technicien soudeur",
+   "organization": "United Nations Multidimensional Integrated Stabilization Mission in the Central African Republic",
+   "location": "Bangui",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Engineering",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289430?language=en"
   },
   {
    "id": "un-careers-289329",
@@ -2774,6 +3135,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289329?language=en"
   },
   {
@@ -2788,6 +3150,7 @@
    "category": "Investigation",
    "posted": "2026-12-02",
    "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289045?language=en"
   },
   {
@@ -2802,6 +3165,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289113?language=en"
   },
   {
@@ -2816,6 +3180,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289254?language=en"
   },
   {
@@ -2830,6 +3195,7 @@
    "category": "Procurement",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289055?language=en"
   },
   {
@@ -2844,6 +3210,7 @@
    "category": "Programme Management",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288856?language=en"
   },
   {
@@ -2858,6 +3225,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289058?language=en"
   },
   {
@@ -2872,6 +3240,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-26",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288695?language=en"
   },
   {
@@ -2886,6 +3255,7 @@
    "category": "Investigation",
    "posted": "2026-11-26",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289195?language=en"
   },
   {
@@ -2900,6 +3270,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288721?language=en"
   },
   {
@@ -2914,6 +3285,7 @@
    "category": "Political Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288946?language=en"
   },
   {
@@ -2928,6 +3300,7 @@
    "category": "Programme Management",
    "posted": "2026-11-10",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284583?language=en"
   },
   {
@@ -2942,6 +3315,7 @@
    "category": "Public Information",
    "posted": "2026-11-10",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288012?language=en"
   },
   {
@@ -2956,6 +3330,7 @@
    "category": "Social Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287803?language=en"
   },
   {
@@ -2970,6 +3345,7 @@
    "category": "Drug Control and Crime Prevention",
    "posted": "2026-12-01",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289016?language=en"
   },
   {
@@ -2984,7 +3360,23 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-30",
    "deadline": "2026-12-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289031?language=en"
+  },
+  {
+   "id": "un-careers-289174",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "ASSOCIATE LIAISON OFFICER",
+   "organization": "United Nations Verification Mission in Colombia",
+   "location": "Bogota",
+   "level": "NO-B",
+   "level_group": "National Officer",
+   "category": "Political Affairs",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289174?language=en"
   },
   {
    "id": "un-careers-285742",
@@ -2998,6 +3390,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-10-27",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285742?language=en"
   },
   {
@@ -3012,6 +3405,7 @@
    "category": "Finance",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288810?language=en"
   },
   {
@@ -3026,6 +3420,7 @@
    "category": "",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288910?language=en"
   },
   {
@@ -3040,6 +3435,7 @@
    "category": "Public Information",
    "posted": "2026-11-13",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287556?language=en"
   },
   {
@@ -3054,6 +3450,7 @@
    "category": "",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288890?language=en"
   },
   {
@@ -3068,6 +3465,7 @@
    "category": "Human Resources",
    "posted": "2026-11-27",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289215?language=en"
   },
   {
@@ -3082,6 +3480,7 @@
    "category": "Human Resources",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289204?language=en"
   },
   {
@@ -3096,6 +3495,7 @@
    "category": "Human Resources",
    "posted": "2026-11-27",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289010?language=en"
   },
   {
@@ -3110,6 +3510,7 @@
    "category": "Human Resources",
    "posted": "2026-11-27",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289004?language=en"
   },
   {
@@ -3124,6 +3525,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288860?language=en"
   },
   {
@@ -3138,6 +3540,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288458?language=en"
   },
   {
@@ -3152,6 +3555,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-20",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286490?language=en"
   },
   {
@@ -3166,6 +3570,7 @@
    "category": "Legal Affairs",
    "posted": "2026-10-08",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285451?language=en"
   },
   {
@@ -3180,6 +3585,7 @@
    "category": "",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288891?language=en"
   },
   {
@@ -3194,6 +3600,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288752?language=en"
   },
   {
@@ -3208,6 +3615,7 @@
    "category": "Programme Management",
    "posted": "2026-11-11",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283667?language=en"
   },
   {
@@ -3222,6 +3630,7 @@
    "category": "Programme Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288276?language=en"
   },
   {
@@ -3236,6 +3645,7 @@
    "category": "Administration",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288555?language=en"
   },
   {
@@ -3250,6 +3660,7 @@
    "category": "Programme Management",
    "posted": "2026-11-26",
    "deadline": "2026-12-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288277?language=en"
   },
   {
@@ -3264,6 +3675,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289054?language=en"
   },
   {
@@ -3278,6 +3690,7 @@
    "category": "Security",
    "posted": "2026-11-29",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288324?language=en"
   },
   {
@@ -3292,6 +3705,7 @@
    "category": "Facilities Management",
    "posted": "2026-11-27",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287812?language=en"
   },
   {
@@ -3306,6 +3720,7 @@
    "category": "Programme Management",
    "posted": "2026-10-28",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287349?language=en"
   },
   {
@@ -3320,6 +3735,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-12",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288129?language=en"
   },
   {
@@ -3334,6 +3750,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-27",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288712?language=en"
   },
   {
@@ -3348,6 +3765,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288770?language=en"
   },
   {
@@ -3362,6 +3780,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-20",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288561?language=en"
   },
   {
@@ -3376,6 +3795,7 @@
    "category": "Public Information",
    "posted": "2026-11-30",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285651?language=en"
   },
   {
@@ -3390,6 +3810,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289050?language=en"
   },
   {
@@ -3404,6 +3825,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286703?language=en"
   },
   {
@@ -3418,6 +3840,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-11",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288156?language=en"
   },
   {
@@ -3432,6 +3855,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-25",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289129?language=en"
   },
   {
@@ -3446,6 +3870,7 @@
    "category": "Human Resources",
    "posted": "2026-11-12",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/282985?language=en"
   },
   {
@@ -3460,6 +3885,7 @@
    "category": "Human Resources",
    "posted": "2026-10-13",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/279281?language=en"
   },
   {
@@ -3474,6 +3900,7 @@
    "category": "Legal Affairs",
    "posted": "2026-11-12",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287480?language=en"
   },
   {
@@ -3488,21 +3915,8 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-28",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289178?language=en"
-  },
-  {
-   "id": "un-careers-287706",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "PUBLIC INFORMATION OFFICER",
-   "organization": "Office of the High Commissioner for Human Rights",
-   "location": "Geneva",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Public Information",
-   "posted": "2026-11-12",
-   "deadline": "2026-12-12",
-   "url": "https://careers.un.org/jobSearchDescription/287706?language=en"
   },
   {
    "id": "un-careers-289214",
@@ -3516,21 +3930,8 @@
    "category": "Engineering",
    "posted": "2026-11-29",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289214?language=en"
-  },
-  {
-   "id": "un-careers-288647",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Technical Instructor-Graphic Design-Video Editing - Daily Paid Opportunity - Damascus Area - Grade",
-   "organization": "United Nations Relief and Works Agency (UNRWA)",
-   "location": "FO Syria",
-   "level": "",
-   "level_group": "Other",
-   "category": "Education",
-   "posted": "2026-11-29",
-   "deadline": "2026-12-12",
-   "url": "https://careers.un.org/jobSearchDescription/288647?language=en"
   },
   {
    "id": "un-careers-288119",
@@ -3544,6 +3945,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-12",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288119?language=en"
   },
   {
@@ -3558,6 +3960,7 @@
    "category": "Education",
    "posted": "2026-11-29",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288716?language=en"
   },
   {
@@ -3572,7 +3975,23 @@
    "category": "Education",
    "posted": "2026-11-29",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288467?language=en"
+  },
+  {
+   "id": "un-careers-288647",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "TVET Instructor-Graphic Design-Video Editing - Daily Paid Opportunity - Damascus Area - Grade",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "FO Syria",
+   "level": "",
+   "level_group": "Other",
+   "category": "Education",
+   "posted": "2026-11-29",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288647?language=en"
   },
   {
    "id": "un-careers-288466",
@@ -3586,6 +4005,7 @@
    "category": "Education",
    "posted": "2026-11-29",
    "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288466?language=en"
   },
   {
@@ -3600,6 +4020,7 @@
    "category": "Administration",
    "posted": "2026-11-13",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287752?language=en"
   },
   {
@@ -3614,21 +4035,23 @@
    "category": "Inspection and Evaluation",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289352?language=en"
   },
   {
-   "id": "un-careers-286251",
+   "id": "un-careers-286258",
    "source": "UN Careers",
    "org_type": "UN system",
    "title": "Data Analyst",
    "organization": "Resident Coordinator System",
-   "location": "Bangkok",
+   "location": "Istanbul",
    "level": "P-3",
    "level_group": "Professional & Director",
    "category": "Data Analytics and Management",
    "posted": "2026-10-29",
    "deadline": "2026-12-13",
-   "url": "https://careers.un.org/jobSearchDescription/286251?language=en"
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/286258?language=en"
   },
   {
    "id": "un-careers-282126",
@@ -3642,6 +4065,7 @@
    "category": "Investigation",
    "posted": "2026-10-29",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/282126?language=en"
   },
   {
@@ -3656,6 +4080,7 @@
    "category": "Programme Management",
    "posted": "2026-12-01",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289538?language=en"
   },
   {
@@ -3670,6 +4095,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-10-29",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287033?language=en"
   },
   {
@@ -3684,6 +4110,7 @@
    "category": "",
    "posted": "2026-11-17",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288510?language=en"
   },
   {
@@ -3698,6 +4125,7 @@
    "category": "Public Information",
    "posted": "2026-12-02",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289377?language=en"
   },
   {
@@ -3712,6 +4140,7 @@
    "category": "Public Information",
    "posted": "2026-12-02",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289380?language=en"
   },
   {
@@ -3726,6 +4155,7 @@
    "category": "Programme Management",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289387?language=en"
   },
   {
@@ -3740,6 +4170,7 @@
    "category": "MPA",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289153?language=en"
   },
   {
@@ -3754,6 +4185,7 @@
    "category": "",
    "posted": "2026-11-12",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288254?language=en"
   },
   {
@@ -3768,6 +4200,7 @@
    "category": "Investigation",
    "posted": "2026-10-29",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286165?language=en"
   },
   {
@@ -3782,6 +4215,7 @@
    "category": "Rule of Law",
    "posted": "2026-10-29",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283433?language=en"
   },
   {
@@ -3796,6 +4230,7 @@
    "category": "Security",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289357?language=en"
   },
   {
@@ -3810,6 +4245,7 @@
    "category": "Public Information",
    "posted": "2026-12-03",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289246?language=en"
   },
   {
@@ -3824,6 +4260,7 @@
    "category": "Public Information",
    "posted": "2026-11-23",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288580?language=en"
   },
   {
@@ -3838,6 +4275,7 @@
    "category": "Human Resources",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288699?language=en"
   },
   {
@@ -3852,6 +4290,7 @@
    "category": "Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289093?language=en"
   },
   {
@@ -3866,6 +4305,7 @@
    "category": "Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289088?language=en"
   },
   {
@@ -3880,6 +4320,7 @@
    "category": "Security",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289244?language=en"
   },
   {
@@ -3894,6 +4335,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289552?language=en"
   },
   {
@@ -3908,6 +4350,7 @@
    "category": "Education",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289089?language=en"
   },
   {
@@ -3922,6 +4365,7 @@
    "category": "Rule of Law",
    "posted": "2026-10-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285061?language=en"
   },
   {
@@ -3936,6 +4380,7 @@
    "category": "Programme Management",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289379?language=en"
   },
   {
@@ -3950,6 +4395,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289426?language=en"
   },
   {
@@ -3964,6 +4410,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289415?language=en"
   },
   {
@@ -3978,6 +4425,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289259?language=en"
   },
   {
@@ -3992,6 +4440,7 @@
    "category": "Programme Management",
    "posted": "2026-12-02",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289489?language=en"
   },
   {
@@ -4006,6 +4455,7 @@
    "category": "Programme Management",
    "posted": "2026-12-03",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289526?language=en"
   },
   {
@@ -4020,7 +4470,23 @@
    "category": "Public Information",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289283?language=en"
+  },
+  {
+   "id": "un-careers-289663",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "International Consultant: Website Writer and Editor",
+   "organization": "International Trade Centre",
+   "location": "Geneva",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Programme Management",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289663?language=en"
   },
   {
    "id": "un-careers-269154",
@@ -4034,6 +4500,7 @@
    "category": "Investigation",
    "posted": "2026-10-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/269154?language=en"
   },
   {
@@ -4048,6 +4515,7 @@
    "category": "Investment Management",
    "posted": "2026-10-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287379?language=en"
   },
   {
@@ -4062,6 +4530,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289537?language=en"
   },
   {
@@ -4076,6 +4545,7 @@
    "category": "Finance",
    "posted": "2026-11-08",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287750?language=en"
   },
   {
@@ -4090,7 +4560,23 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288661?language=en"
+  },
+  {
+   "id": "un-careers-289509",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Partnerships and Outreach Specialist",
+   "organization": "United Nations Environment Programme",
+   "location": "Nairobi",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Public Information",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289509?language=en"
   },
   {
    "id": "un-careers-289368",
@@ -4104,6 +4590,7 @@
    "category": "Programme Management",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289368?language=en"
   },
   {
@@ -4118,6 +4605,7 @@
    "category": "Administration",
    "posted": "2026-10-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/262140?language=en"
   },
   {
@@ -4132,6 +4620,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-26",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288986?language=en"
   },
   {
@@ -4146,6 +4635,7 @@
    "category": "Programme Management",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287148?language=en"
   },
   {
@@ -4160,6 +4650,7 @@
    "category": "Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287488?language=en"
   },
   {
@@ -4174,6 +4665,7 @@
    "category": "Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287727?language=en"
   },
   {
@@ -4188,6 +4680,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-01",
    "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289420?language=en"
   },
   {
@@ -4202,6 +4695,7 @@
    "category": "",
    "posted": "2026-11-24",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286827?language=en"
   },
   {
@@ -4216,6 +4710,7 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289497?language=en"
   },
   {
@@ -4230,6 +4725,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289230?language=en"
   },
   {
@@ -4244,7 +4740,23 @@
    "category": "Economic Affairs",
    "posted": "2026-11-24",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286815?language=en"
+  },
+  {
+   "id": "un-careers-289590",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Intern – Environmental Sustainability",
+   "organization": "UNRWA -  Planning - Headquarters Amman",
+   "location": "HQ Amman",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "Environmental Affairs",
+   "posted": "2026-12-02",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289590?language=en"
   },
   {
    "id": "un-careers-289397",
@@ -4258,6 +4770,7 @@
    "category": "Administration",
    "posted": "2026-12-01",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289397?language=en"
   },
   {
@@ -4272,6 +4785,7 @@
    "category": "",
    "posted": "2026-12-01",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289398?language=en"
   },
   {
@@ -4286,7 +4800,23 @@
    "category": "Public Information",
    "posted": "2026-11-16",
    "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288296?language=en"
+  },
+  {
+   "id": "un-careers-289592",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Associate HR Officer (Recruitment)-Fixed Term - FO West Bank - For internal candidates only -Grade",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "FO West Bank",
+   "level": "",
+   "level_group": "Other",
+   "category": "Human Resources",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289592?language=en"
   },
   {
    "id": "un-careers-289237",
@@ -4300,6 +4830,7 @@
    "category": "Legal Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289237?language=en"
   },
   {
@@ -4314,6 +4845,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288957?language=en"
   },
   {
@@ -4328,6 +4860,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-16",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288191?language=en"
   },
   {
@@ -4342,6 +4875,7 @@
    "category": "Investigation",
    "posted": "2026-11-16",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288196?language=en"
   },
   {
@@ -4356,7 +4890,23 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288854?language=en"
+  },
+  {
+   "id": "un-careers-289607",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PROPERTY MANAGEMENT OFFICER",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Property and Asset Management",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289607?language=en"
   },
   {
    "id": "un-careers-288590",
@@ -4370,6 +4920,7 @@
    "category": "Public Information",
    "posted": "2026-12-03",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288590?language=en"
   },
   {
@@ -4384,6 +4935,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289194?language=en"
   },
   {
@@ -4398,6 +4950,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289216?language=en"
   },
   {
@@ -4412,7 +4965,38 @@
    "category": "Administration",
    "posted": "2026-11-17",
    "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287730?language=en"
+  },
+  {
+   "id": "un-careers-289405",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Marine Spatial Planning Coordination Expert",
+   "organization": "United Nations Environment Programme",
+   "location": "Nairobi",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Environmental Affairs",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289405?language=en"
+  },
+  {
+   "id": "un-careers-288154",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Programme Management Officer, Human Settlements (Fixed Term Limited)",
+   "organization": "United Nations Human Settlements Programme",
+   "location": "Cairo",
+   "level": "NO-C",
+   "level_group": "National Officer",
+   "category": "Human Settlements",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288154?language=en"
   },
   {
    "id": "un-careers-286063",
@@ -4426,21 +5010,8 @@
    "category": "Administration",
    "posted": "2026-11-03",
    "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286063?language=en"
-  },
-  {
-   "id": "un-careers-287105",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Data Specialist",
-   "organization": "Resident Coordinator System",
-   "location": "Pohnpei (Ponape)",
-   "level": "P-3",
-   "level_group": "Professional & Director",
-   "category": "Data Analytics and Management",
-   "posted": "2026-11-18",
-   "deadline": "2026-12-18",
-   "url": "https://careers.un.org/jobSearchDescription/287105?language=en"
   },
   {
    "id": "un-careers-287472",
@@ -4454,6 +5025,7 @@
    "category": "Finance",
    "posted": "2026-11-03",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287472?language=en"
   },
   {
@@ -4468,6 +5040,7 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289085?language=en"
   },
   {
@@ -4482,6 +5055,7 @@
    "category": "",
    "posted": "2026-12-02",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289074?language=en"
   },
   {
@@ -4496,6 +5070,7 @@
    "category": "Administration",
    "posted": "2026-11-03",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287486?language=en"
   },
   {
@@ -4510,6 +5085,7 @@
    "category": "",
    "posted": "2026-11-18",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287974?language=en"
   },
   {
@@ -4524,6 +5100,7 @@
    "category": "Conference Services",
    "posted": "2026-11-18",
    "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284644?language=en"
   },
   {
@@ -4538,6 +5115,7 @@
    "category": "Administration",
    "posted": "2026-11-04",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287680?language=en"
   },
   {
@@ -4552,6 +5130,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-04",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285317?language=en"
   },
   {
@@ -4566,6 +5145,7 @@
    "category": "Public Information",
    "posted": "2026-11-04",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287275?language=en"
   },
   {
@@ -4580,6 +5160,7 @@
    "category": "Data Analytics and Management",
    "posted": "2026-11-19",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284442?language=en"
   },
   {
@@ -4594,6 +5175,7 @@
    "category": "Investigation",
    "posted": "2026-11-04",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/269175?language=en"
   },
   {
@@ -4608,6 +5190,7 @@
    "category": "Medical",
    "posted": "2026-11-19",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288018?language=en"
   },
   {
@@ -4622,6 +5205,7 @@
    "category": "Human Resources",
    "posted": "2026-11-04",
    "deadline": "2026-12-19",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286649?language=en"
   },
   {
@@ -4636,6 +5220,7 @@
    "category": "",
    "posted": "2026-11-14",
    "deadline": "2026-12-20",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286292?language=en"
   },
   {
@@ -4650,6 +5235,7 @@
    "category": "Programme Management",
    "posted": "2026-12-01",
    "deadline": "2026-12-20",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289549?language=en"
   },
   {
@@ -4664,6 +5250,7 @@
    "category": "Programme Management",
    "posted": "2026-11-20",
    "deadline": "2026-12-20",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287223?language=en"
   },
   {
@@ -4678,6 +5265,7 @@
    "category": "Ombudsman",
    "posted": "2026-11-05",
    "deadline": "2026-12-20",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285247?language=en"
   },
   {
@@ -4692,6 +5280,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-20",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289367?language=en"
   },
   {
@@ -4706,6 +5295,7 @@
    "category": "Aviation",
    "posted": "2026-11-17",
    "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288538?language=en"
   },
   {
@@ -4720,6 +5310,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-11-27",
    "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289086?language=en"
   },
   {
@@ -4734,6 +5325,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-17",
    "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287900?language=en"
   },
   {
@@ -4748,6 +5340,7 @@
    "category": "Telecommunications Technology",
    "posted": "2026-11-06",
    "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/267981?language=en"
   },
   {
@@ -4762,6 +5355,7 @@
    "category": "Public Information",
    "posted": "2026-11-22",
    "deadline": "2026-12-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287059?language=en"
   },
   {
@@ -4776,6 +5370,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-24",
    "deadline": "2026-12-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288043?language=en"
   },
   {
@@ -4790,6 +5385,7 @@
    "category": "Audit",
    "posted": "2026-11-09",
    "deadline": "2026-12-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285604?language=en"
   },
   {
@@ -4804,6 +5400,7 @@
    "category": "Environmental Affairs",
    "posted": "2026-12-03",
    "deadline": "2026-12-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289428?language=en"
   },
   {
@@ -4818,6 +5415,7 @@
    "category": "Human Resources",
    "posted": "2026-11-24",
    "deadline": "2026-12-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287983?language=en"
   },
   {
@@ -4832,21 +5430,8 @@
    "category": "Programme Management",
    "posted": "2026-11-25",
    "deadline": "2026-12-25",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289106?language=en"
-  },
-  {
-   "id": "un-careers-288416",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "PROGRAMME MANAGEMENT OFFICER",
-   "organization": "Office of Counter-Terrorism",
-   "location": "New York",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Programme Management",
-   "posted": "2026-11-25",
-   "deadline": "2026-12-25",
-   "url": "https://careers.un.org/jobSearchDescription/288416?language=en"
   },
   {
    "id": "un-careers-288185",
@@ -4860,6 +5445,7 @@
    "category": "Investment Management",
    "posted": "2026-11-10",
    "deadline": "2026-12-25",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288185?language=en"
   },
   {
@@ -4874,6 +5460,7 @@
    "category": "Administration",
    "posted": "2026-11-11",
    "deadline": "2026-12-26",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287134?language=en"
   },
   {
@@ -4888,6 +5475,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-11",
    "deadline": "2026-12-26",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288152?language=en"
   },
   {
@@ -4902,6 +5490,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-11",
    "deadline": "2026-12-26",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283933?language=en"
   },
   {
@@ -4916,6 +5505,7 @@
    "category": "Procurement",
    "posted": "2026-11-11",
    "deadline": "2026-12-26",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286817?language=en"
   },
   {
@@ -4930,6 +5520,7 @@
    "category": "Programme Management",
    "posted": "2026-11-30",
    "deadline": "2026-12-27",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288906?language=en"
   },
   {
@@ -4944,6 +5535,7 @@
    "category": "Security",
    "posted": "2026-11-27",
    "deadline": "2026-12-27",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288959?language=en"
   },
   {
@@ -4958,6 +5550,7 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-11-27",
    "deadline": "2026-12-27",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289242?language=en"
   },
   {
@@ -4972,6 +5565,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-12",
    "deadline": "2026-12-27",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288065?language=en"
   },
   {
@@ -4986,6 +5580,7 @@
    "category": "Procurement",
    "posted": "2026-11-13",
    "deadline": "2026-12-28",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287625?language=en"
   },
   {
@@ -5000,7 +5595,23 @@
    "category": "Political Affairs",
    "posted": "2026-11-13",
    "deadline": "2026-12-28",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287901?language=en"
+  },
+  {
+   "id": "un-careers-288117",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "CMCS Intern (Training)",
+   "organization": "Office for the Coordination of Humanitarian Affairs",
+   "location": "Istanbul",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "Programme Management",
+   "posted": "2026-12-03",
+   "deadline": "2026-12-30",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288117?language=en"
   },
   {
    "id": "un-careers-288773",
@@ -5014,6 +5625,7 @@
    "category": "Programme Management",
    "posted": "2026-11-19",
    "deadline": "2026-12-30",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288773?language=en"
   },
   {
@@ -5028,6 +5640,7 @@
    "category": "Programme Management",
    "posted": "2026-12-01",
    "deadline": "2026-12-30",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289532?language=en"
   },
   {
@@ -5042,6 +5655,7 @@
    "category": "Legal Affairs",
    "posted": "2026-12-01",
    "deadline": "2026-12-30",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288846?language=en"
   },
   {
@@ -5056,6 +5670,7 @@
    "category": "Administration",
    "posted": "2026-11-16",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287792?language=en"
   },
   {
@@ -5070,6 +5685,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-02",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289117?language=en"
   },
   {
@@ -5084,6 +5700,7 @@
    "category": "Human Resources",
    "posted": "2026-11-17",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288608?language=en"
   },
   {
@@ -5098,6 +5715,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-02-01",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/271235?language=en"
   },
   {
@@ -5112,6 +5730,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-07-01",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/279794?language=en"
   },
   {
@@ -5126,6 +5745,7 @@
    "category": "Procurement",
    "posted": "2026-11-16",
    "deadline": "2026-12-31",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283364?language=en"
   },
   {
@@ -5140,6 +5760,7 @@
    "category": "Programme Management",
    "posted": "2026-12-02",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289478?language=en"
   },
   {
@@ -5154,21 +5775,8 @@
    "category": "Public Information",
    "posted": "2026-12-02",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289463?language=en"
-  },
-  {
-   "id": "un-careers-288438",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "ECONOMIC AFFAIRS OFFICER",
-   "organization": "Economic Commission for Latin America and the Caribbean",
-   "location": "Santiago",
-   "level": "P-3",
-   "level_group": "Professional & Director",
-   "category": "Economic Affairs",
-   "posted": "2026-11-17",
-   "deadline": "2027-01-01",
-   "url": "https://careers.un.org/jobSearchDescription/288438?language=en"
   },
   {
    "id": "un-careers-287058",
@@ -5182,7 +5790,23 @@
    "category": "Economic Affairs",
    "posted": "2026-11-17",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287058?language=en"
+  },
+  {
+   "id": "un-careers-288438",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "ECONOMIC AFFAIRS OFFICER",
+   "organization": "Economic Commission for Latin America and the Caribbean",
+   "location": "Santiago",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Economic Affairs",
+   "posted": "2026-11-17",
+   "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288438?language=en"
   },
   {
    "id": "un-careers-235518",
@@ -5196,6 +5820,7 @@
    "category": "Programme Management",
    "posted": "2024-06-24",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/235518?language=en"
   },
   {
@@ -5210,6 +5835,7 @@
    "category": "Programme Management",
    "posted": "2026-12-02",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289481?language=en"
   },
   {
@@ -5224,6 +5850,7 @@
    "category": "Programme Management",
    "posted": "2026-11-17",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287216?language=en"
   },
   {
@@ -5238,6 +5865,7 @@
    "category": "Public Information",
    "posted": "2026-12-02",
    "deadline": "2027-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/259036?language=en"
   },
   {
@@ -5252,6 +5880,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-18",
    "deadline": "2027-01-02",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288602?language=en"
   },
   {
@@ -5266,6 +5895,7 @@
    "category": "Economic Affairs",
    "posted": "2026-12-01",
    "deadline": "2027-01-02",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289267?language=en"
   },
   {
@@ -5280,6 +5910,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-07-03",
    "deadline": "2027-01-02",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/280477?language=en"
   },
   {
@@ -5294,6 +5925,7 @@
    "category": "Transportation",
    "posted": "2026-11-19",
    "deadline": "2027-01-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288058?language=en"
   },
   {
@@ -5308,6 +5940,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-11-19",
    "deadline": "2027-01-03",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288019?language=en"
   },
   {
@@ -5322,6 +5955,7 @@
    "category": "Programme Management",
    "posted": "2026-11-20",
    "deadline": "2027-01-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288039?language=en"
   },
   {
@@ -5336,6 +5970,7 @@
    "category": "Logistics and Supply Chain",
    "posted": "2026-11-20",
    "deadline": "2027-01-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287343?language=en"
   },
   {
@@ -5350,6 +5985,7 @@
    "category": "Sustainable Development",
    "posted": "2026-11-20",
    "deadline": "2027-01-04",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288763?language=en"
   },
   {
@@ -5364,6 +6000,7 @@
    "category": "Human Resources",
    "posted": "2026-11-23",
    "deadline": "2027-01-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287899?language=en"
   },
   {
@@ -5378,6 +6015,7 @@
    "category": "Political Affairs",
    "posted": "2026-01-08",
    "deadline": "2027-01-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/270034?language=en"
   },
   {
@@ -5392,6 +6030,7 @@
    "category": "Human Resources",
    "posted": "2026-11-24",
    "deadline": "2027-01-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287990?language=en"
   },
   {
@@ -5406,6 +6045,7 @@
    "category": "Administration",
    "posted": "2026-11-24",
    "deadline": "2027-01-08",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285746?language=en"
   },
   {
@@ -5420,6 +6060,7 @@
    "category": "Economic Affairs",
    "posted": "2026-11-26",
    "deadline": "2027-01-10",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289017?language=en"
   },
   {
@@ -5434,6 +6075,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-11-27",
    "deadline": "2027-01-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289003?language=en"
   },
   {
@@ -5448,7 +6090,23 @@
    "category": "Information Management Systems and Technology",
    "posted": "2026-12-02",
    "deadline": "2027-01-11",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289236?language=en"
+  },
+  {
+   "id": "un-careers-286852",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PUBLIC INFORMATION OFFICER",
+   "organization": "Office of the High Commissioner for Human Rights",
+   "location": "Geneva",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Public Information",
+   "posted": "2026-11-30",
+   "deadline": "2027-01-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/286852?language=en"
   },
   {
    "id": "un-careers-288950",
@@ -5462,6 +6120,7 @@
    "category": "Humanitarian Affairs",
    "posted": "2026-12-01",
    "deadline": "2027-01-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288950?language=en"
   },
   {
@@ -5476,6 +6135,7 @@
    "category": "Finance",
    "posted": "2026-12-01",
    "deadline": "2027-01-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288617?language=en"
   },
   {
@@ -5490,6 +6150,7 @@
    "category": "Population Affairs",
    "posted": "2026-12-01",
    "deadline": "2027-01-14",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287468?language=en"
   },
   {
@@ -5504,6 +6165,7 @@
    "category": "Audit",
    "posted": "2026-12-02",
    "deadline": "2027-01-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286559?language=en"
   },
   {
@@ -5518,6 +6180,7 @@
    "category": "Inspection and Evaluation",
    "posted": "2026-11-10",
    "deadline": "2027-01-16",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286951?language=en"
   },
   {
@@ -5532,6 +6195,7 @@
    "category": "Human Rights Affairs",
    "posted": "2026-07-22",
    "deadline": "2027-01-21",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/281381?language=en"
   },
   {
@@ -5546,6 +6210,7 @@
    "category": "MPA",
    "posted": "2026-07-24",
    "deadline": "2027-01-23",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/281536?language=en"
   },
   {
@@ -5560,6 +6225,7 @@
    "category": "Aviation",
    "posted": "2026-11-26",
    "deadline": "2027-01-27",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289143?language=en"
   },
   {
@@ -5574,6 +6240,7 @@
    "category": "Programme Management",
    "posted": "2026-11-27",
    "deadline": "2027-01-28",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288790?language=en"
   },
   {
@@ -5588,6 +6255,7 @@
    "category": "Aviation",
    "posted": "2026-11-27",
    "deadline": "2027-01-28",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288792?language=en"
   },
   {
@@ -5602,6 +6270,7 @@
    "category": "",
    "posted": "2026-03-05",
    "deadline": "2027-03-05",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/273246?language=en"
   },
   {
@@ -5616,6 +6285,7 @@
    "category": "",
    "posted": "2026-03-24",
    "deadline": "2027-03-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/272640?language=en"
   },
   {
@@ -5630,6 +6300,7 @@
    "category": "Political Affairs",
    "posted": "2026-05-08",
    "deadline": "2027-05-07",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/276487?language=en"
   },
   {
@@ -5644,6 +6315,7 @@
    "category": "Language",
    "posted": "2026-05-22",
    "deadline": "2027-05-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277810?language=en"
   },
   {
@@ -5658,6 +6330,7 @@
    "category": "Language",
    "posted": "2026-05-22",
    "deadline": "2027-05-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277998?language=en"
   },
   {
@@ -5672,6 +6345,7 @@
    "category": "Language",
    "posted": "2026-05-22",
    "deadline": "2027-05-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/278001?language=en"
   },
   {
@@ -5686,6 +6360,7 @@
    "category": "Language",
    "posted": "2026-05-22",
    "deadline": "2027-05-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/278000?language=en"
   },
   {
@@ -5700,6 +6375,7 @@
    "category": "Language",
    "posted": "2026-05-22",
    "deadline": "2027-05-22",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277994?language=en"
   },
   {
@@ -5714,6 +6390,7 @@
    "category": "Administration",
    "posted": "2026-08-24",
    "deadline": "2027-08-24",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283456?language=en"
   },
   {
@@ -5728,6 +6405,7 @@
    "category": "Administration",
    "posted": "2022-10-18",
    "deadline": "2029-01-01",
+   "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/191928?language=en"
   },
   {
