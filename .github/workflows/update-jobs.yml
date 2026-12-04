@@ -5,6 +5,15 @@ on:
   schedule:
     - cron: "0 */6 * * *"   # every 6 hours
   workflow_dispatch:
+  push:                      # also refresh right after you change the fetcher or its settings
+    branches: [main]
+    paths:
+      - fetch_jobs.py
+      - config.json
+
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
 
 permissions:
   contents: write
