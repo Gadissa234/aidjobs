@@ -1,0 +1,142 @@
+import unittest
+import fetch_jobs as fj
+
+RSS = """<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"><channel><title>x</title>
+<item>
+<title><![CDATA[SENIOR PROGRAMME MANAGEMENT OFFICER]]></title>
+<link>https://careers.un.org/jobSearchDescription/277199?language=en</link>
+<guid>https://careers.un.org/jobSearchDescription/277199?language=en</guid>
+<description><![CDATA[
+  Level : P-5 <br>
+  Job ID : 277199 <br>
+  Job Network : Economic, Social and Development <br>
+  Job Family : Programme Management <br>
+  Department/Office : United Nations Environment Programme <br>
+  Duty Station : GENEVA <br>
+  Staffing Exercise : undefined <br>
+  Posted Date : 06/09/2026 00:00:00 AM (New York time) <br>
+  Deadline : 07/08/2026 23:59:59 PM (New York time)
+]]></description>
+</item>
+<item>
+<title><![CDATA[Telecommunications Assistant]]></title>
+<link>https://careers.un.org/jobSearchDescription/278890?language=en</link>
+<description><![CDATA[
+  Level : CON <br>
+  Job ID : 278890 <br>
+  Job Network :  <br>
+  Job Family :  <br>
+  Department/Office : United Nations Truce Supervision Organisation <br>
+  Duty Station : JERUSALEM <br>
+  Posted Date : 06/17/2026 00:00:00 AM (New York time) <br>
+  Deadline : 06/23/2026 23:59:59 PM (New York time)
+]]></description>
+</item>
+<item><title>broken, no link or id</title></item>
+</channel></rss>"""
+
+RW = {"data": [{"id": "123", "fields": {
+    "title": "Programme Officer", "url": "https://reliefweb.int/job/123/x",
+    "date": {"created": "2026-11-20T10:00:00+00:00", "closing": "2026-12-20T23:59:59+00:00"},
+    "source": [{"name": "United Nations Development Programme", "shortname": "UNDP"}],
+    "country": [{"name": "Ethiopia"}], "city": ["Addis Ababa"],
+    "type": [{"name": "Consultancy"}], "career_categories": [{"name": "Programme/Project Management"}],
+    "experience": [{"name": "3-4 years"}]}}]}
+
+
+UNV = """<?xml version="1.0"?><rss version="2.0"><channel><title>t</title>
+<item><title>ICT Intern - ICT Operations &amp; Asset Management</title>
+<link>https://unvacancies.org/jobs/abc123</link>
+<guid isPermaLink="true">https://unvacancies.org/jobs/abc123</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+<description>x</description><category>IOM</category></item>
+<item><title>Project Management Support Specialist</title>
+<link>https://unvacancies.org/jobs/def456</link><pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+<category>UNOPS</category></item></channel></rss>"""
+
+
+class Tests(unittest.TestCase):
+    def test_unvacancies(self):
+        jobs = fj.parse_unvacancies(UNV)
+        self.assertEqual(len(jobs), 2)
+        a, b = jobs
+        self.assertEqual(a["id"], "unvacancies-abc123")
+        self.assertEqual(a["title"], "ICT Intern - ICT Operations & Asset Management")
+        self.assertEqual(a["organization"], "IOM")
+        self.assertEqual(a["org_type"], "UN system")
+        self.assertEqual(a["level_group"], "Internship")
+        self.assertEqual(a["posted"], "2026-12-01")
+        self.assertIsNone(a["deadline"])
+        self.assertEqual(b["organization"], "UNOPS")
+
+    def test_unvacancies_title_suffix(self):
+        x = UNV.replace("Project Management Support Specialist</title>", "Project Management Support Specialist \u2013 UNOPS</title>")
+        jobs = fj.parse_unvacancies(x)
+        self.assertEqual(jobs[1]["title"], "Project Management Support Specialist")
+
+    def test_dedupe(self):
+        def J(i, src, title, org, url):
+            return {"id": i, "source": src, "title": title, "organization": org, "url": url, "deadline": None}
+        jobs = [J("un-careers-111111", "UN Careers", "Intern", "UNEP", "https://x/111111"),
+                J("un-careers-222222", "UN Careers", "Intern", "UNEP", "https://x/222222"),
+                J("unvacancies-a", "UNvacancies", "Other title", "UNEP", "https://unvacancies.org/jobs/other-title-111111"),
+                J("unvacancies-b", "UNvacancies", "Intern", "UNEP", "https://unvacancies.org/jobs/intern-999999"),
+                J("unvacancies-c", "UNvacancies", "Analyst", "WFP", "https://unvacancies.org/jobs/analyst-555555")]
+        ids = [j["id"] for j in fj.dedupe(jobs, "2000-01-01")]
+        # both UN Careers "Intern" posts stay; UNvacancies copies (by id, and by title+org) go
+        self.assertEqual(ids, ["un-careers-111111", "un-careers-222222", "unvacancies-c"])
+
+    def test_country(self):
+        self.assertEqual(fj.add_country("Addis Ababa"), "Addis Ababa, Ethiopia")
+        self.assertEqual(fj.add_country("Tripoli (Libya)"), "Tripoli, Libya")
+        self.assertEqual(fj.add_country("Abyei"), "Abyei")
+
+    def test_un_careers(self):
+        jobs = fj.parse_un_careers(RSS)
+        self.assertEqual(len(jobs), 2)
+        a, b = jobs
+        self.assertEqual(a["id"], "un-careers-277199")
+        self.assertEqual(a["level_group"], "Professional & Director")
+        self.assertEqual(a["location"], "Geneva, Switzerland")
+        self.assertEqual(a["posted"], "2026-06-09")
+        self.assertEqual(a["deadline"], "2026-07-08")
+        self.assertEqual(a["deadline_time"], "23:59 New York time")
+        self.assertEqual(a["category"], "Programme Management")
+        self.assertEqual(b["level_group"], "Consultant")
+        self.assertEqual(b["category"], "")
+
+    def test_deadline_time(self):
+        self.assertEqual(fj.parse_deadline_time("07/08/2026 23:59:59 PM (New York time)"), "23:59 New York time")
+        self.assertEqual(fj.parse_deadline_time("07/08/2026 11:30:00 PM (New York time)"), "23:30 New York time")
+        self.assertEqual(fj.parse_deadline_time("07/08/2026 09:00:00 AM (Geneva time)"), "09:00 Geneva time")
+        self.assertIsNone(fj.parse_deadline_time("07/08/2026"))
+        self.assertIsNone(fj.parse_deadline_time(None))
+
+    def test_levels(self):
+        for lvl, grp in [("D-1", "Professional & Director"), ("G-7", "General Service"),
+                         ("NO-C", "National Officer"), ("FS-5", "Field Service"),
+                         ("I-1", "Internship"), ("CON", "Consultant"), ("", "Other")]:
+            self.assertEqual(fj.level_group(lvl), grp, lvl)
+
+    def test_org_type(self):
+        for n, t in [("UNDP", "UN system"), ("United Nations Children's Fund", "UN system"),
+                     ("UN Women", "UN system"), ("WFP", "UN system"), ("MONUSCO", "UN system"),
+                     ("Save the Children", "NGO / other"), ("International Rescue Committee", "NGO / other"),
+                     ("Mercy Corps", "NGO / other"), ("Danish Refugee Council", "NGO / other"),
+                     ("Norwegian Refugee Council", "NGO / other"), ("Unite Aid", "NGO / other")]:
+            self.assertEqual(fj.org_type(n), t, n)
+
+    def test_reliefweb(self):
+        jobs = fj.parse_reliefweb(RW)
+        self.assertEqual(len(jobs), 1)
+        j = jobs[0]
+        self.assertEqual(j["organization"], "UNDP")
+        self.assertEqual(j["location"], "Addis Ababa, Ethiopia")
+        self.assertEqual(j["deadline"], "2026-12-20")
+        self.assertEqual(j["level_group"], "Consultant")
+        self.assertEqual(j["org_type"], "UN system")
+
+
+if __name__ == "__main__":
+    unittest.main()
