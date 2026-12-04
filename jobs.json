@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T11:57:31+00:00",
+  "generated_at": "2026-12-04T12:43:10+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
@@ -15,7 +15,7 @@
     "count": 50
    }
   },
-  "total": 508
+  "total": 497
  },
  "jobs": [
   {
@@ -6976,48 +6976,6 @@
    "url": "https://unvacancies.org/jobs/analyste-a-la-gestion-de-l-information-nationaux-uniquement-DP-38427"
   },
   {
-   "id": "unvacancies-asociado-a-de-administracion-3-puestos-en-oficina-abierto-a-candidatos-as-internos-y-externos-DP-38425",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Asociado/a de Administración",
-   "organization": "UNDP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/asociado-a-de-administracion-3-puestos-en-oficina-abierto-a-candidatos-as-internos-y-externos-DP-38425"
-  },
-  {
-   "id": "unvacancies-capacity-building-senior-officer-workshop-facilitator-resource-person-OPS-5416",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Capacity Building Senior Officer (Workshop",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/capacity-building-senior-officer-workshop-facilitator-resource-person-OPS-5416"
-  },
-  {
-   "id": "unvacancies-civil-engineer-OPS-5382",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Civil Engineer",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/civil-engineer-OPS-5382"
-  },
-  {
    "id": "unvacancies-communication-officer-forestry-initiatives-and-programmes--2602465",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7032,46 +6990,18 @@
    "url": "https://unvacancies.org/jobs/communication-officer-forestry-initiatives-and-programmes--2602465"
   },
   {
-   "id": "unvacancies-communications-intern-OPS-5432",
+   "id": "unvacancies-cybersecurity-consultant-cybersecurity-solutions-6-Cons-9",
    "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Communications Intern",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/communications-intern-OPS-5432"
-  },
-  {
-   "id": "unvacancies-construction-management-associate-engineer-OPS-5214",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Construction Management Associate Engineer",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214"
-  },
-  {
-   "id": "unvacancies-consultant-climate-finance-and-investment-planning-OM-24038",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultant - Climate Finance and Investment Planning",
-   "organization": "IOM",
+   "org_type": "NGO / other",
+   "title": "Cybersecurity Consultant (Cybersecurity Solutions)",
+   "organization": "UNICC",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-climate-finance-and-investment-planning-OM-24038"
+   "url": "https://unvacancies.org/jobs/cybersecurity-consultant-cybersecurity-solutions-6-Cons-9"
   },
   {
    "id": "unvacancies-cybersecurity-pki-systems-consultant-6-Cons-8",
@@ -7102,10 +7032,10 @@
    "url": "https://unvacancies.org/jobs/cybersecurity-pki-systems-consultant-6-Cons-7"
   },
   {
-   "id": "unvacancies-deputy-director-energy-transition-partnership-OPS-5306",
+   "id": "unvacancies-director-risk-and-compliance-group-OPS-5417",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Deputy Director, Energy Transition Partnership",
+   "title": "Director, Risk and Compliance Group",
    "organization": "UNOPS",
    "location": "",
    "level": "",
@@ -7113,13 +7043,27 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/deputy-director-energy-transition-partnership-OPS-5306"
+   "url": "https://unvacancies.org/jobs/director-risk-and-compliance-group-OPS-5417"
   },
   {
-   "id": "unvacancies-driver-OPS-5373",
+   "id": "unvacancies-e-t-consultant-lead-solution-architect-outsystems-platform-WB-39699",
+   "source": "UNvacancies",
+   "org_type": "NGO / other",
+   "title": "E T Consultant (Lead Solution Architect – OutSystems Platform)",
+   "organization": "World Bank",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/e-t-consultant-lead-solution-architect-outsystems-platform-WB-39699"
+  },
+  {
+   "id": "unvacancies-environmental-and-social-safeguards-analyst-OPS-5087",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Driver",
+   "title": "Environmental and Social Safeguards Analyst",
    "organization": "UNOPS",
    "location": "",
    "level": "",
@@ -7127,7 +7071,7 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/driver-OPS-5373"
+   "url": "https://unvacancies.org/jobs/environmental-and-social-safeguards-analyst-OPS-5087"
   },
   {
    "id": "unvacancies-executive-assistant--2605325",
@@ -7156,6 +7100,34 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/expedited-vn-head-of-climate-policy-resilience-and-human-security-p-OM-24323"
+  },
+  {
+   "id": "unvacancies-human-resources-associate-sc-6-gaza-palestine-64238743",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Human Resources Associate SC-6 | Gaza, Palestine",
+   "organization": "WFP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/human-resources-associate-sc-6-gaza-palestine-64238743"
+  },
+  {
+   "id": "unvacancies-ic-dgecho-2612-67-national-expert-drm-policy-and-planning-IC-52377",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "IC/DGECHO/2612/67-National Expert – DRM Policy and Planning",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/ic-dgecho-2612-67-national-expert-drm-policy-and-planning-IC-52377"
   },
   {
    "id": "unvacancies-intern-directorate-office-of-internal-oversight-OM-24267",
@@ -7212,48 +7184,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/low-value-grant-management-specialist--2602468"
-  },
-  {
-   "id": "unvacancies-management-senior-assistant-OPS-5271",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Management Senior Assistant",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/management-senior-assistant-OPS-5271"
-  },
-  {
-   "id": "unvacancies-mental-health-and-psychosocial-mhpss-officer-p-OM-24066",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Mental Health and Psychosocial (MHPSS) Officer (P)",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/mental-health-and-psychosocial-mhpss-officer-p-OM-24066"
-  },
-  {
-   "id": "unvacancies-monitoring-and-evaluation-senior-officer-OPS-5362",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Monitoring and Evaluation Senior Officer",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/monitoring-and-evaluation-senior-officer-OPS-5362"
   },
   {
    "id": "unvacancies-municipal-social-housing-and-governance-consultant-OM-24422",
@@ -7340,20 +7270,6 @@
    "url": "https://unvacancies.org/jobs/national-project-coordinator-lao-pdr-LO-13996"
   },
   {
-   "id": "unvacancies-operations-specialist-OPS-5401",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Operations Specialist",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/operations-specialist-OPS-5401"
-  },
-  {
    "id": "unvacancies-project-associate-climate-change-and-drm-open-to-internal-and-external-applicants-DP-38424",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7366,20 +7282,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/project-associate-climate-change-and-drm-open-to-internal-and-external-applicants-DP-38424"
-  },
-  {
-   "id": "unvacancies-project-associate-OM-24404",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Project Associate – IOM Sofia",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/project-associate-OM-24404"
   },
   {
    "id": "unvacancies-project-development-and-private-sector-engagement-consultant-OM-24236",
@@ -7396,10 +7298,10 @@
    "url": "https://unvacancies.org/jobs/project-development-and-private-sector-engagement-consultant-OM-24236"
   },
   {
-   "id": "unvacancies-project-management-support-specialist-OPS-5364",
+   "id": "unvacancies-project-management-support-associate-OPS-5436",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Project Management Support Specialist",
+   "title": "Project Management Support Associate",
    "organization": "UNOPS",
    "location": "",
    "level": "",
@@ -7407,13 +7309,13 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/project-management-support-specialist-OPS-5364"
+   "url": "https://unvacancies.org/jobs/project-management-support-associate-OPS-5436"
   },
   {
-   "id": "unvacancies-project-management-support-specialist-counter-terrorism-OPS-5358",
+   "id": "unvacancies-project-management-support-senior-associate-OPS-5310",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Project Management Support Specialist (Counter Terrorism)",
+   "title": "Project Management Support Senior Associate",
    "organization": "UNOPS",
    "location": "",
    "level": "",
@@ -7421,21 +7323,7 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/project-management-support-specialist-counter-terrorism-OPS-5358"
-  },
-  {
-   "id": "unvacancies-project-manager-infrastructure-OPS-5407",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Project Manager (Infrastructure)",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5407"
+   "url": "https://unvacancies.org/jobs/project-management-support-senior-associate-OPS-5310"
   },
   {
    "id": "unvacancies-project-manager-open-to-tier-1-2-applicants-DP-38410",
@@ -7450,34 +7338,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/project-manager-open-to-tier-1-2-applicants-DP-38410"
-  },
-  {
-   "id": "unvacancies-receptionist-OM-24384",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Receptionist – IOM Dublin",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/receptionist-OM-24384"
-  },
-  {
-   "id": "unvacancies-regional-lta-for-social-and-environmental-standards-ses-implementation-support-IC-52365",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Regional SES Implementation Support LTA",
-   "organization": "UNDP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/regional-lta-for-social-and-environmental-standards-ses-implementation-support-IC-52365"
   },
   {
    "id": "unvacancies-reintegration-officer-p-OM-24067",
@@ -7576,20 +7436,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/unit-head-programme-budget-resources-management-and-evaluation--2605378"
-  },
-  {
-   "id": "unvacancies-veterinary-specialist-OPS-5369",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Veterinary Specialist",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/veterinary-specialist-OPS-5369"
   }
  ]
 }
