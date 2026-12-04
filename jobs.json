@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T18:00:28+00:00",
+  "generated_at": "2026-12-04T20:08:10+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
@@ -15,7 +15,7 @@
     "count": 50
    }
   },
-  "total": 512
+  "total": 516
  },
  "jobs": [
   {
@@ -7174,24 +7174,24 @@
    "url": "https://careers.un.org/jobSearchDescription/191928?language=en"
   },
   {
-   "id": "unvacancies-administrative-and-programme-associate-global-partnerships-for-gender-equality-21274597",
+   "id": "unvacancies-intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987",
    "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Administrative and Programme Associate (Global Partnerships for Gender Equality)",
-   "organization": "UNV",
+   "org_type": "NGO / other",
+   "title": "Adaptation Division Intern",
+   "organization": "UNFCCC",
    "location": "",
    "level": "",
-   "level_group": "Other",
+   "level_group": "Internship",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/administrative-and-programme-associate-global-partnerships-for-gender-equality-21274597"
+   "url": "https://unvacancies.org/jobs/intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987"
   },
   {
-   "id": "unvacancies-assistant-public-information-officer-unocha-nationals-only-DP-38421",
+   "id": "unvacancies-associado-a-tecnico-a-sistema-penal-1-vaga-home-based-open-to-internal-and-external-applicants-DP-38436",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Assistant Public Information Officer - UNOCHA - Nationals Only",
+   "title": "Associado(a) Técnico(a) – Sistema Penal",
    "organization": "UNDP",
    "location": "",
    "level": "",
@@ -7199,49 +7199,105 @@
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/assistant-public-information-officer-unocha-nationals-only-DP-38421"
+   "url": "https://unvacancies.org/jobs/associado-a-tecnico-a-sistema-penal-1-vaga-home-based-open-to-internal-and-external-applicants-DP-38436"
   },
   {
-   "id": "unvacancies-consultant-development-of-the-rca-programme-framework-post-2029-1203-001",
+   "id": "unvacancies-associate-information-management-officer-R2669694",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Consultant - Development of the RCA Programme Framework Post 2029",
-   "organization": "IAEA",
+   "title": "Associate Information Management Officer",
+   "organization": "UNHCR",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/associate-information-management-officer-R2669694"
+  },
+  {
+   "id": "unvacancies-associate-inter-agency-coordination-officer-R2669109",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Associate Inter-Agency Coordination Officer",
+   "organization": "UNHCR",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/associate-inter-agency-coordination-officer-R2669109"
+  },
+  {
+   "id": "unvacancies-associate-registration-and-identity-management-officer-R2669691",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Associate Registration and Identity Management Officer",
+   "organization": "UNHCR",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/associate-registration-and-identity-management-officer-R2669691"
+  },
+  {
+   "id": "unvacancies-consultant-carbon-market-facilitation-corsia-AO-38443",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Carbon Market Facilitation Consultant",
+   "organization": "ICAO",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-development-of-the-rca-programme-framework-post-2029-1203-001"
+   "url": "https://unvacancies.org/jobs/consultant-carbon-market-facilitation-corsia-AO-38443"
   },
   {
-   "id": "unvacancies-consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412",
+   "id": "unvacancies-consultant-e-en-sauvegardes-environnementales-et-sociales-pour-les-infrastructures-scolaires-dans-li-F-597375",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Consultant on WEPs Implementation and Private Sector Engagement, SSA, Home-based",
-   "organization": "UN Women",
+   "title": "Consultant(e) en sauvegardes environnementales et sociales",
+   "organization": "UNICEF",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412"
+   "url": "https://unvacancies.org/jobs/consultant-e-en-sauvegardes-environnementales-et-sociales-pour-les-infrastructures-scolaires-dans-li-F-597375"
   },
   {
-   "id": "unvacancies-cultural-heritage-consultant-turkish-speaking-IC-52398",
+   "id": "unvacancies-consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Cultural Heritage Consultant (Turkish speaking)",
-   "organization": "UNDP",
+   "title": "Consultant-e senior en analyse stratégique santé",
+   "organization": "UNICEF",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/cultural-heritage-consultant-turkish-speaking-IC-52398"
+   "url": "https://unvacancies.org/jobs/consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372"
+  },
+  {
+   "id": "unvacancies-country-manager-OPS-5433",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Country Manager",
+   "organization": "UNOPS",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/country-manager-OPS-5433"
   },
   {
    "id": "unvacancies-cybersecurity-consultant-cybersecurity-solutions-6-Cons-9",
@@ -7272,6 +7328,20 @@
    "url": "https://unvacancies.org/jobs/cybersecurity-pki-systems-consultant-6-Cons-8"
   },
   {
+   "id": "unvacancies-data-management-associate-21274616",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Data Management Associate",
+   "organization": "UNV",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/data-management-associate-21274616"
+  },
+  {
    "id": "unvacancies-e-t-consultant-WB-39697",
    "source": "UNvacancies",
    "org_type": "NGO / other",
@@ -7286,38 +7356,10 @@
    "url": "https://unvacancies.org/jobs/e-t-consultant-WB-39697"
   },
   {
-   "id": "unvacancies-e-t-consultant-lead-solution-architect-outsystems-platform-WB-39699",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "E T Consultant (Lead Solution Architect – OutSystems Platform)",
-   "organization": "World Bank",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/e-t-consultant-lead-solution-architect-outsystems-platform-WB-39699"
-  },
-  {
-   "id": "unvacancies-education-associate-21274608",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Education Associate",
-   "organization": "UNV",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/education-associate-21274608"
-  },
-  {
    "id": "unvacancies-educator-OM-24391",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Educator",
+   "title": "Educator – IOM Athens",
    "organization": "IOM",
    "location": "",
    "level": "",
@@ -7342,10 +7384,24 @@
    "url": "https://unvacancies.org/jobs/fire-remote-sensing-specialist--2602474"
   },
   {
+   "id": "unvacancies-international-consultant-to-support-implementation-and-scale-up-of-hiv-pre-exposure-prophylaxis-prep--2605393",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "HIV PrEP Implementation Consultant",
+   "organization": "WHO",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/international-consultant-to-support-implementation-and-scale-up-of-hiv-pre-exposure-prophylaxis-prep--2605393"
+  },
+  {
    "id": "unvacancies-human-resources-associate-sc-6-gaza-palestine-64238743",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Human Resources Associate SC-6 | Gaza, Palestine",
+   "title": "Human Resources Associate – WFP Gaza",
    "organization": "WFP",
    "location": "",
    "level": "",
@@ -7354,76 +7410,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/human-resources-associate-sc-6-gaza-palestine-64238743"
-  },
-  {
-   "id": "unvacancies-information-technology-assistant--2602475",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Information Technology Assistant",
-   "organization": "FAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/information-technology-assistant--2602475"
-  },
-  {
-   "id": "unvacancies-intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Intern, Adaptation Division, Response Subdivision, WIM ExCom workstream",
-   "organization": "UNFCCC",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987"
-  },
-  {
-   "id": "unvacancies-intern-mitigation-division-data-service-unit-C-Y1CPQ4",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Intern, Mitigation Division, Data Service Unit",
-   "organization": "UNFCCC",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/intern-mitigation-division-data-service-unit-C-Y1CPQ4"
-  },
-  {
-   "id": "unvacancies-intern-mitigation-division-data-service-unit-C-UMDBFX",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Intern, Mitigation Division, Data Service Unit",
-   "organization": "UNFCCC",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/intern-mitigation-division-data-service-unit-C-UMDBFX"
-  },
-  {
-   "id": "unvacancies-international-consultant-to-support-implementation-and-scale-up-of-hiv-pre-exposure-prophylaxis-prep--2605393",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "International consultant to support implementation and scale-up of HIV pre-exposure prophylaxis (PrEP) in Ukraine",
-   "organization": "WHO",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/international-consultant-to-support-implementation-and-scale-up-of-hiv-pre-exposure-prophylaxis-prep--2605393"
   },
   {
    "id": "unvacancies-it-operations-assistant-g5-dushanbe-32851843",
@@ -7454,6 +7440,48 @@
    "url": "https://unvacancies.org/jobs/low-value-grant-management-specialist--2602468"
   },
   {
+   "id": "unvacancies-national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-PA-38428",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "M&E Associate – UNFPA Myanmar",
+   "organization": "UNFPA",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-PA-38428"
+  },
+  {
+   "id": "unvacancies-mechanical-associate-automotive-OPS-5093",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Mechanical Associate (Automotive)",
+   "organization": "UNOPS",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/mechanical-associate-automotive-OPS-5093"
+  },
+  {
+   "id": "unvacancies-intern-mitigation-division-data-service-unit-C-Y1CPQ4",
+   "source": "UNvacancies",
+   "org_type": "NGO / other",
+   "title": "Mitigation Data Service Intern",
+   "organization": "UNFCCC",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/intern-mitigation-division-data-service-unit-C-Y1CPQ4"
+  },
+  {
    "id": "unvacancies-national-communication-consultant-79716955",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7471,7 +7499,7 @@
    "id": "unvacancies-national-expert-on-gender-responsive-and-sustainable-financial-products-for-savings-and-credit-assoc-EN-38409",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "National Expert on Gender-Responsive and Sustainable Financial Products for Savings and Credit Associations",
+   "title": "National Expert on Gender-Responsive Finance",
    "organization": "UN Women",
    "location": "",
    "level": "",
@@ -7482,24 +7510,10 @@
    "url": "https://unvacancies.org/jobs/national-expert-on-gender-responsive-and-sustainable-financial-products-for-savings-and-credit-assoc-EN-38409"
   },
   {
-   "id": "unvacancies-national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-PA-38428",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "NATIONAL POST: Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar, G7, FTA",
-   "organization": "UNFPA",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/national-post-monitoring-and-evaluation-m-e-associate-yangon-myanmar-g7-fta-PA-38428"
-  },
-  {
    "id": "unvacancies-national-project-coordinator-lao-pdr-LO-13996",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "National Project Coordinator, Lao PDR",
+   "title": "National Project Coordinator",
    "organization": "ILO",
    "location": "",
    "level": "",
@@ -7513,7 +7527,7 @@
    "id": "unvacancies-operations-assistant-OM-24390",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Operations Assistant",
+   "title": "Operations Assistant – IOM Heraklion",
    "organization": "IOM",
    "location": "",
    "level": "",
@@ -7524,56 +7538,70 @@
    "url": "https://unvacancies.org/jobs/operations-assistant-OM-24390"
   },
   {
-   "id": "unvacancies-partnership-officer-un-partnerships-R2669837",
+   "id": "unvacancies-personal-assistant-to-disability-inclusion-programme-officer-duration-of-contract-12-months-tashkent-F-597377",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Partnership Officer – UN Partnerships",
-   "organization": "UNHCR",
+   "title": "Personal Assistant, Disability Inclusion",
+   "organization": "UNICEF",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/partnership-officer-un-partnerships-R2669837"
+   "url": "https://unvacancies.org/jobs/personal-assistant-to-disability-inclusion-programme-officer-duration-of-contract-12-months-tashkent-F-597377"
   },
   {
-   "id": "unvacancies-project-manager-infrastructure-OPS-5435",
+   "id": "unvacancies-protection-associate-technical-support-to-the-mjps-21274614",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Project Manager (Infrastructure)",
-   "organization": "UNOPS",
+   "title": "Protection Associate Technical Support to the MJPS",
+   "organization": "UNV",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5435"
+   "url": "https://unvacancies.org/jobs/protection-associate-technical-support-to-the-mjps-21274614"
   },
   {
-   "id": "unvacancies-radio-operator-DP-38440",
+   "id": "unvacancies-protection-associate-technical-support-to-the-mjps-21274615",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Radio Operator",
-   "organization": "UNDP",
+   "title": "Protection Associate Technical Support to the MJPS",
+   "organization": "UNV",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/radio-operator-DP-38440"
+   "url": "https://unvacancies.org/jobs/protection-associate-technical-support-to-the-mjps-21274615"
+  },
+  {
+   "id": "unvacancies-consultant-development-of-the-rca-programme-framework-post-2029-1203-001",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "RCA Programme Framework Consultant",
+   "organization": "IAEA",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultant-development-of-the-rca-programme-framework-post-2029-1203-001"
   },
   {
    "id": "unvacancies-regional-project-liaison-officer-individual-consultant-79343857",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Regional Project Liaison Officer (Individual Consultant)",
+   "title": "Regional Project Liaison Officer",
    "organization": "UNESCO",
    "location": "",
    "level": "",
-   "level_group": "Consultant",
+   "level_group": "Other",
    "category": "",
    "posted": "2026-12-04",
    "deadline": null,
@@ -7594,38 +7622,10 @@
    "url": "https://unvacancies.org/jobs/resource-mobilization-partnerships-intern-PA-38426"
   },
   {
-   "id": "unvacancies-senior-advisor-counter-terrorism-OPS-5414",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Senior Advisor,Counter-Terrorism",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-advisor-counter-terrorism-OPS-5414"
-  },
-  {
-   "id": "unvacancies-senior-advisor-humanitarian-negotiations-and-diplomacy-OPS-5397",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Senior Advisor-Humanitarian Negotiations and Diplomacy",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-advisor-humanitarian-negotiations-and-diplomacy-OPS-5397"
-  },
-  {
    "id": "unvacancies-senior-finance-and-administrative-assistant-lao-pdr-LO-13989",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Senior Finance and Administrative Assistant, Lao PDR",
+   "title": "Senior Finance and Administrative Assistant",
    "organization": "ILO",
    "location": "",
    "level": "",
@@ -7634,6 +7634,20 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/senior-finance-and-administrative-assistant-lao-pdr-LO-13989"
+  },
+  {
+   "id": "unvacancies-senior-industry-specialist-real-estate-WB-39711",
+   "source": "UNvacancies",
+   "org_type": "NGO / other",
+   "title": "Senior Industry Specialist - Real Estate",
+   "organization": "World Bank",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/senior-industry-specialist-real-estate-WB-39711"
   },
   {
    "id": "unvacancies-team-assistant-hr-data-operations-79730555",
@@ -7650,6 +7664,20 @@
    "url": "https://unvacancies.org/jobs/team-assistant-hr-data-operations-79730555"
   },
   {
+   "id": "unvacancies-associado-a-tecnico-a-sistema-penal-2-vagas-office-based-open-to-internal-and-external-applicants-DP-38437",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technical Associate – UNDP Brazil",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/associado-a-tecnico-a-sistema-penal-2-vagas-office-based-open-to-internal-and-external-applicants-DP-38437"
+  },
+  {
    "id": "unvacancies-technical-officer--2605389",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7662,6 +7690,34 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/technical-officer--2605389"
+  },
+  {
+   "id": "unvacancies-technical-writing-expert-AO-38444",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technical Writing Expert",
+   "organization": "ICAO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technical-writing-expert-AO-38444"
+  },
+  {
+   "id": "unvacancies-consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "WEPs Implementation Consultant",
+   "organization": "UN Women",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412"
   }
  ]
 }
