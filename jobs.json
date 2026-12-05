@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T17:26:58+00:00",
+  "generated_at": "2026-12-05T17:37:33+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 454,
-    "updated": "2026-12-05T17:26:58+00:00"
+    "updated": "2026-12-05T17:37:33+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,7 +14,7 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-05T17:26:58+00:00"
+    "updated": "2026-12-05T17:37:33+00:00"
    }
   },
   "total": 496
