@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T18:42:43+00:00",
+  "generated_at": "2026-12-05T23:51:26+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 454,
-    "updated": "2026-12-05T18:42:43+00:00"
+    "updated": "2026-12-05T23:51:26+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,7 +14,7 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-05T18:42:43+00:00"
+    "updated": "2026-12-05T23:51:26+00:00"
    }
   },
   "total": 496
@@ -7390,21 +7390,6 @@
    "contract_type": "Consultant"
   },
   {
-   "id": "unvacancies-consultant-e-en-sauvegardes-environnementales-et-sociales-pour-les-infrastructures-scolaires-dans-li-F-597375",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultant(e) en sauvegardes environnementales et sociales",
-   "organization": "UNICEF",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-e-en-sauvegardes-environnementales-et-sociales-pour-les-infrastructures-scolaires-dans-li-F-597375",
-   "contract_type": "Consultant"
-  },
-  {
    "id": "unvacancies-consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7448,6 +7433,21 @@
    "deadline": null,
    "url": "https://unvacancies.org/jobs/mx007-2026-consultoria-individual-de-servicios-de-asesoramiento-respecto-a-soluciones-duraderas-plan-OM-24417",
    "contract_type": "Consultant"
+  },
+  {
+   "id": "unvacancies-coordinador-local-ssr-estado-la-guaira-PA-38449",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Coordinador local SSR estado La Guaira",
+   "organization": "UNFPA",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-05",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/coordinador-local-ssr-estado-la-guaira-PA-38449",
+   "contract_type": "Not stated"
   },
   {
    "id": "unvacancies-country-manager-OPS-5433",
