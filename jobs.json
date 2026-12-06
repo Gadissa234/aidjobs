@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T15:28:42+00:00",
+  "generated_at": "2026-12-06T23:56:58+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 432,
-    "updated": "2026-12-06T15:28:42+00:00"
+    "count": 444,
+    "updated": "2026-12-06T23:56:58+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,10 +14,10 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-06T15:28:42+00:00"
+    "updated": "2026-12-06T23:56:58+00:00"
    }
   },
-  "total": 477
+  "total": 481
  },
  "jobs": [
   {
@@ -3253,6 +3253,22 @@
    "contract_type": "Staff"
   },
   {
+   "id": "un-careers-289864",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "CONSTRUCTION TECHNICIAN",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289864?language=en",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "un-careers-288129",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -3315,6 +3331,22 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288712?language=en",
    "contract_type": "Staff"
+  },
+  {
+   "id": "un-careers-289867",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "ELECTRICAL TECHNICIAN",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289867?language=en",
+   "contract_type": "Consultant"
   },
   {
    "id": "un-careers-288770",
@@ -3413,6 +3445,22 @@
    "contract_type": "Staff"
   },
   {
+   "id": "un-careers-289868",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "HVAC TECHNICIAN",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289868?language=en",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "un-careers-288156",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -3493,6 +3541,22 @@
    "contract_type": "Staff"
   },
   {
+   "id": "un-careers-289865",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "MATERIAL HANDLING EQUIPMENT (MHE) OPERATOR",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289865?language=en",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "un-careers-289178",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -3523,6 +3587,38 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287706?language=en",
    "contract_type": "Staff"
+  },
+  {
+   "id": "un-careers-289871",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "QUALITY, HEALTH, SAFETY and ENVIRONMENT (QHSE) SPECIALIST",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289871?language=en",
+   "contract_type": "Consultant"
+  },
+  {
+   "id": "un-careers-289876",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "QUANTITY SURVEYOR/ CAD DRAFTSMAN",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289876?language=en",
+   "contract_type": "Consultant"
   },
   {
    "id": "un-careers-289214",
@@ -3635,6 +3731,38 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288466?language=en",
    "contract_type": "Not stated"
+  },
+  {
+   "id": "un-careers-289869",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "WATER AND SANITATION TECHNICIAN",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289869?language=en",
+   "contract_type": "Consultant"
+  },
+  {
+   "id": "un-careers-289870",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "WELDER/ BLACKSMITH",
+   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
+   "location": "Abyei",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "PST",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289870?language=en",
+   "contract_type": "Consultant"
   },
   {
    "id": "un-careers-287752",
@@ -4437,6 +4565,22 @@
    "contract_type": "Consultant"
   },
   {
+   "id": "un-careers-289780",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Forest and REDD+ Non-Carbon Benefits Expert",
+   "organization": "United Nations Environment Programme",
+   "location": "Panama City, Panama",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Environmental Affairs",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289780?language=en",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "un-careers-286827",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -4466,6 +4610,22 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289497?language=en",
+   "contract_type": "Internship"
+  },
+  {
+   "id": "un-careers-289606",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Intern",
+   "organization": "UNRWA - Programme Relief & Social Services - Headquarters Amman",
+   "location": "Amman, Jordan",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289606?language=en",
    "contract_type": "Internship"
   },
   {
@@ -4547,6 +4707,38 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289398?language=en",
    "contract_type": "Internship"
+  },
+  {
+   "id": "un-careers-289862",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Urban Planner",
+   "organization": "United Nations Human Settlements Programme",
+   "location": "Nairobi, Kenya",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "HST",
+   "posted": "2026-12-05",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289862?language=en",
+   "contract_type": "Consultant"
+  },
+  {
+   "id": "un-careers-289861",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Urban Planner",
+   "organization": "United Nations Human Settlements Programme",
+   "location": "Nairobi, Kenya",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "HST",
+   "posted": "2026-12-05",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289861?language=en",
+   "contract_type": "Consultant"
   },
   {
    "id": "un-careers-288296",
@@ -6933,25 +7125,10 @@
    "contract_type": "Consultant"
   },
   {
-   "id": "unvacancies-intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Adaptation Division Intern",
-   "organization": "UNFCCC",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/intern-adaptation-division-response-subdivision-wim-excom-workstream-C-GMN987",
-   "contract_type": "Internship"
-  },
-  {
    "id": "unvacancies-admin-facility-associate-g6-fta-khartoum-sudan-PA-38450",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Admin Facility Associate, G6-FTA Khartoum,Sudan",
+   "title": "Admin Facility Associate – UNFPA Khartoum",
    "organization": "UNFPA",
    "location": "",
    "level": "",
@@ -6981,7 +7158,7 @@
    "id": "unvacancies-assistant-e-administratif-ve-et-financier-e-de-projet-g5-LO-13983",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Assistant(e) Administratif(ve) et Financier(e) de projet - G5",
+   "title": "Assistant administratif et financier de projet",
    "organization": "ILO",
    "location": "",
    "level": "",
@@ -7005,21 +7182,6 @@
    "posted": "2026-12-06",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/associate-programme-officer-R2669699",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-associate-registration-and-identity-management-officer-R2669691",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Associate Registration and Identity Management Officer",
-   "organization": "UNHCR",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/associate-registration-and-identity-management-officer-R2669691",
    "contract_type": "Not stated"
   },
   {
@@ -7053,21 +7215,6 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultancy for a Soap Production Business Model and Scale-Up Feasibility Study",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-06",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
-   "contract_type": "Consultant"
-  },
-  {
    "id": "unvacancies-6-2-3-consultant-en-gestion-pour-la-cooperative-a-fes-maroc-IC-52405",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7095,36 +7242,6 @@
    "posted": "2026-12-05",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/consultant-e-national-e-realisation-de-trois-diagnostics-participatifs-locaux-de-linclusion-du-handi-F-597362",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "unvacancies-consultant-type-a-wash-field-engineer-OM-24455",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultant Type A: WASH Field Engineer",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-06",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-type-a-wash-field-engineer-OM-24455",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "unvacancies-consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Consultant-e senior en analyse stratégique santé",
-   "organization": "UNICEF",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
    "contract_type": "Consultant"
   },
   {
@@ -7173,21 +7290,6 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-country-manager-OPS-5433",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Country Manager",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/country-manager-OPS-5433",
-   "contract_type": "Not stated"
-  },
-  {
    "id": "unvacancies-digital-impact-officer-no-2-ft-00139374-dushanbe-tajikistan-ecar-F-597382",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7203,21 +7305,6 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-educator-OM-24391",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Educator – IOM Athens",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/educator-OM-24391",
-   "contract_type": "Not stated"
-  },
-  {
    "id": "unvacancies-expert-national-en-population-et-developpement-PA-38439",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7230,21 +7317,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/expert-national-en-population-et-developpement-PA-38439",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-fire-remote-sensing-specialist--2602474",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Fire Remote Sensing Specialist",
-   "organization": "FAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/fire-remote-sensing-specialist--2602474",
    "contract_type": "Not stated"
   },
   {
@@ -7308,25 +7380,25 @@
    "contract_type": "Internship"
   },
   {
-   "id": "unvacancies-internship-on-reintegration-for-migrant-workers-project-LO-13979",
+   "id": "unvacancies-national-ghg-inventory-specialists--2602476",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Internship on Reintegration for Migrant Workers Project",
-   "organization": "ILO",
+   "title": "National GHG Inventory Specialists",
+   "organization": "FAO",
    "location": "",
    "level": "",
-   "level_group": "Internship",
+   "level_group": "Other",
    "category": "",
    "posted": "2026-12-06",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/internship-on-reintegration-for-migrant-workers-project-LO-13979",
-   "contract_type": "Internship"
+   "url": "https://unvacancies.org/jobs/national-ghg-inventory-specialists--2602476",
+   "contract_type": "Not stated"
   },
   {
    "id": "unvacancies-national-information-management-and-database-officer-displacement-tracking-matrix-dtm-OM-24408",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "National Information Management and Database Officer ( Displacement Tracking Matrix - DTM",
+   "title": "National Information Management and Database Officer",
    "organization": "IOM",
    "location": "",
    "level": "",
@@ -7335,6 +7407,21 @@
    "posted": "2026-12-06",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/national-information-management-and-database-officer-displacement-tracking-matrix-dtm-OM-24408",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-nfi-data-management-specialist--2602478",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "NFI Data Management Specialist",
+   "organization": "FAO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/nfi-data-management-specialist--2602478",
    "contract_type": "Not stated"
   },
   {
@@ -7383,18 +7470,33 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-protection-associate-technical-support-to-the-mjps-21274614",
+   "id": "unvacancies-project-associate-fire-readiness-national-postion-OM-23781",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Protection Associate Technical Support to the MJPS",
-   "organization": "UNV",
+   "title": "Project Associate (Fire Readiness) – IOM Majuro",
+   "organization": "IOM",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-04",
+   "posted": "2026-12-06",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/protection-associate-technical-support-to-the-mjps-21274614",
+   "url": "https://unvacancies.org/jobs/project-associate-fire-readiness-national-postion-OM-23781",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-project-associate-OM-24028",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Project Associate – IOM Chuuk",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/project-associate-OM-24028",
    "contract_type": "Not stated"
   },
   {
@@ -7413,49 +7515,19 @@
    "contract_type": "Internship"
   },
   {
-   "id": "unvacancies-consultant-development-of-the-rca-programme-framework-post-2029-1203-001",
+   "id": "unvacancies-internship-on-reintegration-for-migrant-workers-project-LO-13979",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "RCA Programme Framework Consultant",
-   "organization": "IAEA",
+   "title": "Reintegration Project Intern",
+   "organization": "ILO",
    "location": "",
    "level": "",
-   "level_group": "Consultant",
+   "level_group": "Internship",
    "category": "",
-   "posted": "2026-12-04",
+   "posted": "2026-12-06",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-development-of-the-rca-programme-framework-post-2029-1203-001",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "unvacancies-resident-advisor-real-sector-statistics-afritac-west-2-stare-6-R10088",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Real Sector Statistics Advisor",
-   "organization": "IMF",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/resident-advisor-real-sector-statistics-afritac-west-2-stare-6-R10088",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-regional-project-liaison-officer-individual-consultant-79343857",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Regional Project Liaison Officer",
-   "organization": "UNESCO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/regional-project-liaison-officer-individual-consultant-79343857",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/internship-on-reintegration-for-migrant-workers-project-LO-13979",
+   "contract_type": "Internship"
   },
   {
    "id": "unvacancies-reports-specialist-p-3-ta-364-days-00139656-global-programme-division-brussels-belgium-F-597364",
@@ -7470,6 +7542,36 @@
    "posted": "2026-12-05",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/reports-specialist-p-3-ta-364-days-00139656-global-programme-division-brussels-belgium-F-597364",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-senior-driver--2602477",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Senior Driver",
+   "organization": "FAO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/senior-driver--2602477",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-senior-human-resources-associate-OM-24446",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Senior Human Resources Associate",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/senior-human-resources-associate-OM-24446",
    "contract_type": "Not stated"
   },
   {
@@ -7518,6 +7620,21 @@
    "contract_type": "Not stated"
   },
   {
+   "id": "unvacancies-consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Soap Production Business Model Consultant",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "unvacancies-supply-chain-associate-OM-24383",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7530,51 +7647,6 @@
    "posted": "2026-12-06",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/supply-chain-associate-OM-24383",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-team-assistant-hr-data-operations-79730555",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Team Assistant (HR Data & Operations)",
-   "organization": "UNIDO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/team-assistant-hr-data-operations-79730555",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-technical-officer--2605389",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Technical Officer",
-   "organization": "WHO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/technical-officer--2605389",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-technical-writing-expert-AO-38444",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Technical Writing Expert",
-   "organization": "ICAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/technical-writing-expert-AO-38444",
    "contract_type": "Not stated"
   },
   {
@@ -7593,18 +7665,18 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412",
+   "id": "unvacancies-consultant-type-a-wash-field-engineer-OM-24455",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "WEPs Implementation Consultant",
-   "organization": "UN Women",
+   "title": "WASH Field Engineer Consultant",
+   "organization": "IOM",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
-   "posted": "2026-12-04",
+   "posted": "2026-12-06",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/consultant-on-weps-implementation-and-private-sector-engagement-ssa-home-based-EN-38412",
+   "url": "https://unvacancies.org/jobs/consultant-type-a-wash-field-engineer-OM-24455",
    "contract_type": "Consultant"
   }
  ]
