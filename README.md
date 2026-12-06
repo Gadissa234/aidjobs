@@ -22,14 +22,7 @@ UN Careers gives only a city, so `COUNTRY` in `fetch_jobs.py` adds the country (
 2. Repository Settings > Secrets and variables > Actions: add `RELIEFWEB_APPNAME` (optional).
 3. Settings > Pages: deploy from the main branch.
 4. Run the "Update jobs" workflow once by hand (Actions tab). After that it refreshes every 6 hours.
-
-## Adding another portal
-Write a function that returns a list of job dicts (fields: `id, source, title, organization, location, level, level_group, category, posted, deadline, url`) and register it in `SOURCES` and `label` in `fetch_jobs.py`. Check each portal's terms of use and robots rules before scraping it.
-
-## Things to verify
-- The ReliefWeb request fields, the `offset` paging and the `only_sources` filter in `fetch_reliefweb` follow my understanding of the API; confirm them against https://api.reliefweb.int/v2/swagger/api once your appname is approved.
-- Action versions in the workflow (`checkout@v4`, `setup-python@v5`) should be checked against current GitHub docs.
-
+   
 ## Custom domain, email and Google (what this project used)
 - GitHub Pages custom domain: verify the domain in your GitHub account settings (TXT record `_github-pages-challenge-USERNAME`), then set it in the repo's Settings > Pages. Cloudflare DNS: four A records on `@` and a `www` CNAME to `USERNAME.github.io`, all set to **DNS only** (the proxy made GitHub's check fail).
 - Email: Cloudflare Email Routing forwards `contact@yourdomain` to your own inbox. It receives and forwards only. A DMARC TXT record (`_dmarc`, `v=DMARC1; p=quarantine; pct=100`) protects against fake mail from the domain.
