@@ -65,7 +65,7 @@ def list_block(jobs, limit=HOME_LIMIT, today=None):
     live = open_jobs(jobs, today)
     cards = "\n".join(card_html(j) for j in live[:limit])
     note = ('<p class="count">Showing the %d jobs closing soonest of %d open vacancies. '
-            'Turn on JavaScript to search, filter and see them all, or follow the <a href="feed.xml">RSS feed</a>.</p>'
+            'Turn on JavaScript to search, filter and see them all.</p>'
             % (min(limit, len(live)), len(live)))
     return "%s\n%s\n%s\n%s" % (START, cards, note, END)
 
@@ -138,8 +138,7 @@ FAVICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox
 def shell(prefix, path, title, desc, current, body):
     nav = " ".join('<a href="%s"%s>%s</a>' % (prefix + h, ' aria-current="page"' if k == current else "", t)
                    for h, t, k in [("./", "Jobs", "jobs"), ("jobs/", "Countries", "countries"),
-                                   ("about.html", "About", "about"), ("contact.html", "Contact", "contact"),
-                                   ("feed.xml", "RSS", "rss")]).replace('href="./"', 'href="%s"' % (prefix or "./"))
+                                   ("about.html", "About", "about"), ("contact.html", "Contact", "contact")]).replace('href="./"', 'href="%s"' % (prefix or "./"))
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -176,8 +175,9 @@ def shell(prefix, path, title, desc, current, body):
 {body}
 </main>
 <footer>
-  <p class="foot-links">Built by Gadissa Gudissa · <a href="https://github.com/Gadissa234" target="_blank" rel="noopener noreferrer">GitHub</a><br>
-    <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}privacy.html">Privacy</a> · <a href="{prefix}terms.html">Terms</a> · <a href="{prefix}jobs/">Jobs by country</a> · <a href="{prefix}feed.xml">RSS feed</a></p>
+  <p class="foot-links">Built by AidJobs Global<br>
+    <a href="{prefix}about.html">About</a> · <a href="{prefix}contact.html">Contact</a> · <a href="{prefix}privacy.html">Privacy</a> · <a href="{prefix}terms.html">Terms</a> · <a href="{prefix}jobs/">Jobs by country</a></p>
+  <p class="copyright">© {date.today().year} AidJobHub. All rights reserved. Job postings belong to their original publishers.</p>
 </footer>
 </body>
 </html>

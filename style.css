@@ -85,3 +85,4 @@ footer p{max-width:80ch}
 .countries{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 16px}
 .countries li{padding:4px 0}
 #list .count a{color:var(--brand)}
+.copyright{color:var(--muted);font-size:.78rem;margin-top:12px}
