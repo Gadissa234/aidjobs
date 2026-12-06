@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T08:37:03+00:00",
+  "generated_at": "2026-12-06T10:01:47+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 432,
-    "updated": "2026-12-06T08:37:03+00:00"
+    "updated": "2026-12-06T10:01:47+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,7 +14,7 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-06T08:37:03+00:00"
+    "updated": "2026-12-06T10:01:47+00:00"
    }
   },
   "total": 474
@@ -6948,6 +6948,21 @@
    "contract_type": "Internship"
   },
   {
+   "id": "unvacancies-admin-facility-associate-g6-fta-khartoum-sudan-PA-38450",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Admin Facility Associate, G6-FTA Khartoum,Sudan",
+   "organization": "UNFPA",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/admin-facility-associate-g6-fta-khartoum-sudan-PA-38450",
+   "contract_type": "Not stated"
+  },
+  {
    "id": "unvacancies-asociada-o-de-logistica-supervision-de-bodegas-gs6-ft-11615621",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -6960,6 +6975,21 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/asociada-o-de-logistica-supervision-de-bodegas-gs6-ft-11615621",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-associate-programme-officer-R2669699",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Associate Programme Officer",
+   "organization": "UNHCR",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/associate-programme-officer-R2669699",
    "contract_type": "Not stated"
   },
   {
@@ -7006,6 +7036,21 @@
    "deadline": null,
    "url": "https://unvacancies.org/jobs/unops-comunity-based-protection-assistant-R2670136",
    "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Consultancy for a Soap Production Business Model and Scale-Up Feasibility Study",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultancy-for-a-soap-production-business-model-and-scale-up-feasibility-study-OM-24454",
+   "contract_type": "Consultant"
   },
   {
    "id": "unvacancies-6-2-3-consultant-en-gestion-pour-la-cooperative-a-fes-maroc-IC-52405",
@@ -7143,21 +7188,6 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-donor-relations-resource-mobilization-advisor-division-for-external-relations-p-5-new-york-PA-38448",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Donor Relations & Resource Mobilization Advisor",
-   "organization": "UNFPA",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/donor-relations-resource-mobilization-advisor-division-for-external-relations-p-5-new-york-PA-38448",
-   "contract_type": "Not stated"
-  },
-  {
    "id": "unvacancies-educator-OM-24391",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7200,21 +7230,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/fire-remote-sensing-specialist--2602474",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-head-of-investment-piu-6-R10095",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Head of Investment",
-   "organization": "IMF",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/head-of-investment-piu-6-R10095",
    "contract_type": "Not stated"
   },
   {
@@ -7530,21 +7545,6 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/technical-writing-expert-AO-38444",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-jefatura-de-bodega-ft-gs5-3-47680940",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Warehouse Supervisor – WFP Guatemala",
-   "organization": "WFP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/jefatura-de-bodega-ft-gs5-3-47680940",
    "contract_type": "Not stated"
   },
   {
