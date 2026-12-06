@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T10:20:34+00:00",
+  "generated_at": "2026-12-06T14:15:17+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 432,
-    "updated": "2026-12-06T10:20:34+00:00"
+    "updated": "2026-12-06T14:15:17+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,10 +14,10 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-06T10:20:34+00:00"
+    "updated": "2026-12-06T14:15:17+00:00"
    }
   },
-  "total": 474
+  "total": 476
  },
  "jobs": [
   {
@@ -6978,6 +6978,21 @@
    "contract_type": "Not stated"
   },
   {
+   "id": "unvacancies-assistant-e-administratif-ve-et-financier-e-de-projet-g5-LO-13983",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Assistant(e) Administratif(ve) et Financier(e) de projet - G5",
+   "organization": "ILO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-05",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/assistant-e-administratif-ve-et-financier-e-de-projet-g5-LO-13983",
+   "contract_type": "Not stated"
+  },
+  {
    "id": "unvacancies-associate-programme-officer-R2669699",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7083,6 +7098,21 @@
    "contract_type": "Consultant"
   },
   {
+   "id": "unvacancies-consultant-type-a-wash-field-engineer-OM-24455",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Consultant Type A: WASH Field Engineer",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultant-type-a-wash-field-engineer-OM-24455",
+   "contract_type": "Consultant"
+  },
+  {
    "id": "unvacancies-consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7156,21 +7186,6 @@
    "deadline": null,
    "url": "https://unvacancies.org/jobs/country-manager-OPS-5433",
    "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-cybersecurity-consultant-cybersecurity-solutions-6-Cons-9",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Cybersecurity Consultant (Cybersecurity Solutions)",
-   "organization": "UNICC",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/cybersecurity-consultant-cybersecurity-solutions-6-Cons-9",
-   "contract_type": "Consultant"
   },
   {
    "id": "unvacancies-digital-impact-officer-no-2-ft-00139374-dushanbe-tajikistan-ecar-F-597382",
@@ -7291,6 +7306,21 @@
    "deadline": null,
    "url": "https://unvacancies.org/jobs/international-social-and-emotional-learning-consultant-unicef-sierra-leone-education-section-freetow-F-597366",
    "contract_type": "Internship"
+  },
+  {
+   "id": "unvacancies-national-information-management-and-database-officer-displacement-tracking-matrix-dtm-OM-24408",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "National Information Management and Database Officer ( Displacement Tracking Matrix - DTM",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/national-information-management-and-database-officer-displacement-tracking-matrix-dtm-OM-24408",
+   "contract_type": "Not stated"
   },
   {
    "id": "unvacancies-nutrition-officer-no-2-fixed-term-manila-philippines-asia-and-pacific-region-apr-00139341-F-597371",
@@ -7428,21 +7458,6 @@
    "contract_type": "Not stated"
   },
   {
-   "id": "unvacancies-senior-finance-and-administrative-assistant-lao-pdr-LO-13989",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Senior Finance and Administrative Assistant",
-   "organization": "ILO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-04",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-finance-and-administrative-assistant-lao-pdr-LO-13989",
-   "contract_type": "Not stated"
-  },
-  {
    "id": "unvacancies-vn-us10-2026-093-senior-operations-assistant-field-support-airport-OM-24393",
    "source": "UNvacancies",
    "org_type": "UN system",
@@ -7545,6 +7560,21 @@
    "posted": "2026-12-04",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/technical-writing-expert-AO-38444",
+   "contract_type": "Not stated"
+  },
+  {
+   "id": "unvacancies-underwriter-reinsurance-WB-39717",
+   "source": "UNvacancies",
+   "org_type": "NGO / other",
+   "title": "Underwriter, Reinsurance",
+   "organization": "World Bank",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/underwriter-reinsurance-WB-39717",
    "contract_type": "Not stated"
   },
   {
