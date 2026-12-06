@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T14:15:17+00:00",
+  "generated_at": "2026-12-06T14:30:51+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 432,
-    "updated": "2026-12-06T14:15:17+00:00"
+    "updated": "2026-12-06T14:30:51+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,10 +14,10 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-06T14:15:17+00:00"
+    "updated": "2026-12-06T14:30:51+00:00"
    }
   },
-  "total": 476
+  "total": 477
  },
  "jobs": [
   {
@@ -7305,6 +7305,21 @@
    "posted": "2026-12-05",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/international-social-and-emotional-learning-consultant-unicef-sierra-leone-education-section-freetow-F-597366",
+   "contract_type": "Internship"
+  },
+  {
+   "id": "unvacancies-internship-on-reintegration-for-migrant-workers-project-LO-13979",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Internship on Reintegration for Migrant Workers Project",
+   "organization": "ILO",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/internship-on-reintegration-for-migrant-workers-project-LO-13979",
    "contract_type": "Internship"
   },
   {
