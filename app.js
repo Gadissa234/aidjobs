@@ -5,6 +5,28 @@ const wide = window.matchMedia("(min-width: 640px)");
 const syncFilters = () => { if (wide.matches) $("fbox").open = true; };
 const SOURCE_LINKS = {"UN Careers": "https://careers.un.org", "ReliefWeb": "https://reliefweb.int", "UNvacancies": "https://unvacancies.org"};
 
+// Saved jobs live only in this browser (localStorage); nothing is sent anywhere.
+const SAVE_KEY = "aidjobhub.saved";
+const SNAP_FIELDS = ["id", "title", "organization", "location", "url", "deadline", "deadline_time", "source", "org_type", "level", "level_group", "category", "contract_type"];
+function loadSaved() {
+  try {
+    const v = JSON.parse(localStorage.getItem(SAVE_KEY) || "[]");
+    return Array.isArray(v) ? v.filter(x => x && typeof x.id === "string" && typeof x.title === "string").slice(0, 200) : [];
+  } catch { return []; }
+}
+let saved = loadSaved();
+const isSaved = id => saved.some(s => s.id === id);
+function toggleSaved(j) {
+  if (isSaved(j.id)) saved = saved.filter(s => s.id !== j.id);
+  else {
+    const snap = {};
+    SNAP_FIELDS.forEach(k => { if (typeof j[k] === "string") snap[k] = j[k]; });
+    saved = [snap, ...saved].slice(0, 200);
+  }
+  try { localStorage.setItem(SAVE_KEY, JSON.stringify(saved)); } catch {}
+  $("savedn").textContent = String(saved.length);
+}
+
 const safeUrl = u => { try { const x = new URL(u); return (x.protocol === "https:" || x.protocol === "http:") ? x.href : "#"; } catch { return "#"; } };
 const todayISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset()*60000).toISOString().slice(0,10); };
 const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
@@ -46,6 +68,7 @@ function readHash() {
     if ([...$("grp").options].some(o => o.value === v)) $("grp").value = v;
   }
   $("expired").checked = p.get("expired") === "1";
+  $("savedonly").checked = p.get("saved") === "1";
   const n = parseInt(p.get("page"), 10);
   page = n > 0 ? n : 1;
 }
@@ -56,6 +79,7 @@ function writeHash() {
     if (v && !(id === "sort" && v === "all")) p.set(key, v);
   }
   if ($("expired").checked) p.set("expired", "1");
+  if ($("savedonly").checked) p.set("saved", "1");
   if (page > 1) p.set("page", String(page));
   const h = p.toString();
   history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
@@ -67,12 +91,15 @@ function render(resetLimit) {
   const typ = $("typ").value, org = $("org").value, grp = $("grp").value, src = $("src").value;
   const loc = $("loc").value.trim().toLowerCase();
   const showExpired = $("expired").checked;
+  const savedOnly = $("savedonly").checked;
   const today = todayISO();
-  const active = [typ, org, grp, src, loc, showExpired].filter(Boolean).length;
+  const active = [typ, org, grp, src, loc, showExpired, savedOnly].filter(Boolean).length;
   $("fsum").textContent = active ? `Filters (${active} on)` : "Filters";
 
-  let jobs = DATA.jobs.filter(j => {
-    if (!showExpired && j.deadline && j.deadline < today) return false;
+  const byId = new Map(DATA.jobs.map(j => [j.id, j]));
+  const pool = savedOnly ? saved.map(s => byId.get(s.id) || {...s, gone: true}) : DATA.jobs;
+  let jobs = pool.filter(j => {
+    if (!showExpired && !savedOnly && j.deadline && j.deadline < today) return false;
     if (typ && j.org_type !== typ) return false;
     if (org && j.organization !== org) return false;
     if (grp === "__staff") { if (!isStaff(j)) return false; }
@@ -121,10 +148,26 @@ function render(resetLimit) {
       j.contract_type && j.contract_type !== "Staff" && j.contract_type !== "Not stated" && el("span", {class: "badge", text: j.contract_type}),
       j.level && el("span", {class: "badge", text: j.level}), via);
     const deadlineEl = el("span", {class: cls, text: dl}, at && el("small", {text: at}));
+    const sbtn = el("button", {type: "button", class: "save", "aria-label": "Save job: " + j.title});
+    const paintSave = () => {
+      const on = isSaved(j.id);
+      sbtn.classList.toggle("on", on);
+      sbtn.setAttribute("aria-pressed", String(on));
+      sbtn.textContent = on ? "★ Saved" : "☆ Save";
+    };
+    paintSave();
+    sbtn.addEventListener("click", () => { toggleSaved(j); if ($("savedonly").checked) render(); else paintSave(); });
     const row = el("div", {class: "row"}, badges, deadlineEl,
-      el("a", {class: "apply", href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", text: "View & apply →"}));
-    list.append(el("article", {class: "job" + (ngo ? " ngo" : "")}, title, meta, row));
+      el("span", {class: "actions"}, sbtn,
+        el("a", {class: "apply", href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", text: "View & apply →"})));
+    list.append(el("article", {class: "job" + (ngo ? " ngo" : "")}, title, meta,
+      j.gone && el("div", {class: "gone", text: "No longer in the list. It may be closed, so check the original posting."}), row));
   });
+  if (savedOnly && !jobs.length) {
+    list.append(el("p", {class: "banner", text: saved.length
+      ? "None of your saved jobs match these filters."
+      : "You have not saved any jobs yet. Use \"☆ Save\" on a job card. Saved jobs stay in this browser only."}));
+  }
   if (pages > 1) {
     const go = n => () => { page = n; render(); $("count").scrollIntoView({block: "start"}); };
     const prev = el("button", {type: "button", class: "more", text: "← Previous"});
@@ -177,7 +220,8 @@ async function init() {
       parts.forEach((p, i) => { if (i) srcEl.append(", "); srcEl.append(p); });
     }
   }
-  ["q", "typ", "org", "grp", "src", "loc", "sort", "expired"].forEach(id => $(id).addEventListener("input", () => render(true)));
+  ["q", "typ", "org", "grp", "src", "loc", "sort", "expired", "savedonly"].forEach(id => $(id).addEventListener("input", () => render(true)));
+  $("savedn").textContent = String(saved.length);
   readHash();
   window.addEventListener("hashchange", () => { readHash(); render(); });
   syncFilters();

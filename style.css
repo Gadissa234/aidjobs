@@ -86,3 +86,8 @@ footer p{max-width:80ch}
 .countries li{padding:4px 0}
 #list .count a{color:var(--brand)}
 .copyright{color:var(--muted);font-size:.78rem;margin-top:12px}
+.actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+button.save{font:inherit;font-size:.85rem;font-weight:600;color:var(--brand);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.save:hover{border-color:var(--brand)}
+button.save.on{background:var(--ok-bg);border-color:var(--brand)}
+.gone{margin:6px 0 0;font-size:.82rem;color:var(--warn)}
