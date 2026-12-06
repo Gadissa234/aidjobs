@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-06T14:30:51+00:00",
+  "generated_at": "2026-12-06T15:28:42+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 432,
-    "updated": "2026-12-06T14:30:51+00:00"
+    "updated": "2026-12-06T15:28:42+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,7 +14,7 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-06T14:30:51+00:00"
+    "updated": "2026-12-06T15:28:42+00:00"
    }
   },
   "total": 477
@@ -3661,7 +3661,7 @@
    "location": "FO Syria, Syria",
    "level": "",
    "level_group": "Other",
-   "category": "Public Administration",
+   "category": "Inspection and Evaluation",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
