@@ -50,7 +50,7 @@ const PAGE = 20;
 
 const STAFF_GROUPS = ["Professional & Director", "General Service", "National Officer", "Field Service", "Staff / Other"];
 const isStaff = j => (j.contract_type || (STAFF_GROUPS.includes(j.level_group) ? "Staff" : "")) === "Staff";
-const FIELDS = {q: "q", typ: "type", org: "org", grp: "level", src: "source", loc: "place", sort: "sort"};
+const FIELDS = {q: "q", typ: "type", org: "org", grp: "level", fld: "field", loc: "place", sort: "sort"};
 // Filters live in the part after # so they make a shareable link and are never sent to the server.
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
@@ -88,12 +88,12 @@ function writeHash() {
 function render(resetLimit) {
   if (resetLimit === true) page = 1;
   const q = $("q").value.trim().toLowerCase();
-  const typ = $("typ").value, org = $("org").value, grp = $("grp").value, src = $("src").value;
+  const typ = $("typ").value, org = $("org").value, grp = $("grp").value, fld = $("fld").value;
   const loc = $("loc").value.trim().toLowerCase();
   const showExpired = $("expired").checked;
   const savedOnly = $("savedonly").checked;
   const today = todayISO();
-  const active = [typ, org, grp, src, loc, showExpired, savedOnly].filter(Boolean).length;
+  const active = [typ, org, grp, fld, loc, showExpired, savedOnly].filter(Boolean).length;
   $("fsum").textContent = active ? `Filters (${active} on)` : "Filters";
 
   const byId = new Map(DATA.jobs.map(j => [j.id, j]));
@@ -104,7 +104,7 @@ function render(resetLimit) {
     if (org && j.organization !== org) return false;
     if (grp === "__staff") { if (!isStaff(j)) return false; }
     else if (grp && j.level_group !== grp) return false;
-    if (src && j.source !== src) return false;
+    if (fld && j.field !== fld) return false;
     if (loc && !(j.location || "").toLowerCase().includes(loc)) return false;
     if (q) {
       const hay = [j.title, j.organization, j.location, j.category, j.level].join(" ").toLowerCase();
@@ -202,7 +202,10 @@ async function init() {
   fillSelect($("typ"), DATA.jobs.map(j => j.org_type));
   fillSelect($("org"), DATA.jobs.map(j => j.organization));
   fillSelect($("grp"), DATA.jobs.map(j => j.level_group).filter(g => g !== "Staff / Other"));
-  fillSelect($("src"), DATA.jobs.map(j => j.source));
+  // fields in a fixed order, "Other" last; only those that have jobs
+  const FIELD_ORDER = ["Programme & project management", "Health & nutrition", "Humanitarian & human rights", "Logistics & supply chain", "Finance & audit", "Administration & HR", "Legal, political & security", "Environment & climate", "Economics & development", "IT & data", "Communications & languages", "Engineering & facilities", "Education", "Other"];
+  const have = new Set(DATA.jobs.map(j => j.field));
+  FIELD_ORDER.filter(f => have.has(f)).forEach(f => $("fld").append(el("option", {value: f, text: f})));
   const srcEl = $("srcs");
   if (srcEl) {
     const parts = [];
@@ -220,7 +223,7 @@ async function init() {
       parts.forEach((p, i) => { if (i) srcEl.append(", "); srcEl.append(p); });
     }
   }
-  ["q", "typ", "org", "grp", "src", "loc", "sort", "expired", "savedonly"].forEach(id => $(id).addEventListener("input", () => render(true)));
+  ["q", "typ", "org", "grp", "fld", "loc", "sort", "expired", "savedonly"].forEach(id => $(id).addEventListener("input", () => render(true)));
   $("savedn").textContent = String(saved.length);
   readHash();
   window.addEventListener("hashchange", () => { readHash(); render(); });

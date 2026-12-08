@@ -132,6 +132,58 @@ def contract_type(job):
     return "Not stated"
 
 
+# Broad "field" groups for the Field filter. UN Careers gives a job category; other sources give none,
+# so jobs without a mapped category are placed by keywords in the title, else "Other".
+FIELD_ORDER = ["Programme & project management", "Health & nutrition", "Humanitarian & human rights",
+               "Logistics & supply chain", "Finance & audit", "Administration & HR", "Legal, political & security",
+               "Environment & climate", "Economics & development", "IT & data", "Communications & languages",
+               "Engineering & facilities", "Education", "Other"]
+CATEGORY_FIELD = {
+    "Programme Management": 0, "Inspection and Evaluation": 0,
+    "Medical": 1,
+    "Humanitarian Affairs": 2, "Human Rights Affairs": 2,
+    "Logistics and Supply Chain": 3, "Procurement": 3, "Transportation": 3, "Aviation": 3, "Property and Asset Management": 3,
+    "Finance": 4, "Audit": 4, "Investment Management": 4,
+    "Administration": 5, "Human Resources": 5, "Public Administration": 5, "Conference Services": 5, "Protocol": 5,
+    "Legal Affairs": 6, "Political Affairs": 6, "Rule of Law": 6, "Investigation": 6, "Security": 6, "Safety": 6,
+    "Drug Control and Crime Prevention": 6, "Ombudsman": 6,
+    "Environmental Affairs": 7,
+    "Economic Affairs": 8, "Statistics": 8, "Sustainable Development": 8, "Social Affairs": 8,
+    "Population Affairs": 8, "Human Settlements": 8,
+    "Information Management Systems and Technology": 9, "Telecommunications Technology": 9, "Data Analytics and Management": 9,
+    "Public Information": 10, "Language": 10,
+    "Engineering": 11, "Facilities Management": 11,
+    "Education": 12,
+}
+TITLE_FIELD = [  # first match wins
+    (1, r"health|medical|nurs|nutrition|doctor|physician|clinic|epidemi|immuni|vaccin|midwi|\bwash\b"),
+    (3, r"logistic|supply|procurement|warehouse|fleet|\bdriver\b"),
+    (4, r"financ|budget|account|audit|treasury|payroll"),
+    (5, r"human resources?|\bhr\b|administrat"),
+    (6, r"legal|counsel|lawyer|security|political|investigat"),
+    (2, r"protection|humanitarian|human rights|refugee|gender|child|\bgbv\b|emergency|migration|\bcash\b"),
+    (7, r"environment|climate|biodivers|forest|energy|\bwater\b"),
+    (9, r"\bit\b|software|\bdata\b|digital|information (?:management|technology|systems)|developer|cyber|\bgis\b"),
+    (10, r"communicat|public information|media|translat|interpret|editor|language|advocacy"),
+    (11, r"engineer|construction|infrastructure|facilit"),
+    (12, r"education|teacher|learning|school"),
+    (8, r"econom|statistic|research|policy|development|urban|housing|demograph"),
+    (0, r"programme|program\b|project|monitoring|evaluation|\bm&e\b"),
+]
+
+
+def field_of(job):
+    """One broad field (see FIELD_ORDER) from the UN Careers category, else from keywords in the title."""
+    i = CATEGORY_FIELD.get((job.get("category") or "").strip())
+    if i is None:
+        t = (job.get("title") or "").lower()
+        for idx, pat in TITLE_FIELD:
+            if re.search(pat, t):
+                i = idx
+                break
+    return FIELD_ORDER[i] if i is not None else "Other"
+
+
 UN_NAME = re.compile(r"united nations", re.IGNORECASE)
 UN_ACRONYM = re.compile(  # case-sensitive on purpose: avoids matching words like "Unite"
     r"\b(UN|UNDP|UNICEF|WFP|UNHCR|FAO|WHO|ILO|IFAD|UNIDO|UNAIDS|UNRWA|UNODC|UNDRR|UNEP|"
@@ -468,6 +520,7 @@ def run():
     final = dedupe(collected, cutoff)
     for j in final:
         j["contract_type"] = contract_type(j)
+        j["field"] = field_of(j)
     final.sort(key=lambda j: (j.get("deadline") or "9999-12-31", j["title"].lower()))
 
     out = {

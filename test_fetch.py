@@ -142,6 +142,15 @@ class Tests(unittest.TestCase):
                                  ("Other", "Volunteer Coordinator", "Not stated"), ("Other", "x", "Not stated"), (None, None, "Not stated")]:
             self.assertEqual(fj.contract_type({"level_group": grp, "title": title}), want, (grp, title))
 
+    def test_field(self):
+        for cat, title, want in [("Medical", "x", "Health & nutrition"), ("Logistics and Supply Chain", "x", "Logistics & supply chain"),
+                                 ("Finance", "x", "Finance & audit"), ("HST", "Nurse", "Health & nutrition"),
+                                 (None, "Senior Logistics Officer", "Logistics & supply chain"),
+                                 ("", "Finance and Budget Assistant", "Finance & audit"),
+                                 (None, "Child Protection Specialist", "Humanitarian & human rights"),
+                                 (None, "Receptionist", "Other"), (None, None, "Other")]:
+            self.assertEqual(fj.field_of({"category": cat, "title": title}), want, (cat, title))
+
     def test_country(self):
         self.assertEqual(fj.add_country("Addis Ababa"), "Addis Ababa, Ethiopia")
         self.assertEqual(fj.add_country("Tripoli (Libya)"), "Tripoli, Libya")
