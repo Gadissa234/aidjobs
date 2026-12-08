@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T02:01:02+00:00",
+  "generated_at": "2026-12-08T11:10:28+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 451,
-    "updated": "2026-12-08T02:01:02+00:00"
+    "count": 428,
+    "updated": "2026-12-08T11:10:28+00:00"
    },
    "ReliefWeb": {
     "ok": null,
@@ -14,556 +14,12 @@
    "UNvacancies": {
     "ok": true,
     "count": 50,
-    "updated": "2026-12-08T02:01:02+00:00"
+    "updated": "2026-12-08T11:10:28+00:00"
    }
   },
-  "total": 485
+  "total": 465
  },
  "jobs": [
-  {
-   "id": "un-careers-286069",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Chief, Data, Digital & Innovation",
-   "organization": "Resident Coordinator System",
-   "location": "New York, United States",
-   "level": "P-5",
-   "level_group": "Professional & Director",
-   "category": "Data Analytics and Management",
-   "posted": "2026-10-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/286069?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289487",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Consultant for a Training Workshop on Artificial Intelligence Applications and Governance in Moroccan Public Administration",
-   "organization": "Economic and Social Commission for Western Asia",
-   "location": "Beirut, Lebanon",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Public Administration",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289487?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289476",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Consultant for a Training Workshop on Public Service Values, Practical Skills and Institutional Renewal in Lebanon",
-   "organization": "Economic and Social Commission for Western Asia",
-   "location": "Beirut, Lebanon",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Public Administration",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289476?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289414",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Consultant to Develop a Dynamic Regional CGE Model for GCC Countries",
-   "organization": "Economic and Social Commission for Western Asia",
-   "location": "Beirut, Lebanon",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Economic Affairs",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289414?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-287756",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Counter Terrorism Intern",
-   "organization": "United Nations Office on Drugs and Crime",
-   "location": "Vienna, Austria",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Drug Control and Crime Prevention",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/287756?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-288811",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Cybercrime Law and Technology Specialist Intern",
-   "organization": "United Nations Office on Drugs and Crime",
-   "location": "Bangkok, Thailand",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288811?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-287851",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Director, UNRWA Representative Office, Washington, DC",
-   "organization": "United Nations Relief and Works Agency (UNRWA)",
-   "location": "Washington, United States",
-   "level": "D-1",
-   "level_group": "Professional & Director",
-   "category": "Protocol",
-   "posted": "2026-11-09",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/287851?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-288808",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Drug Control (Drug Policy Studies) Intern",
-   "organization": "United Nations Office on Drugs and Crime",
-   "location": "Bangkok, Thailand",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Drug Control and Crime Prevention",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288808?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-288803",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Drug Control Specialist Intern",
-   "organization": "United Nations Office on Drugs and Crime",
-   "location": "Bangkok, Thailand",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Drug Control and Crime Prevention",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288803?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-285142",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Evaluation Consultant",
-   "organization": "Economic Commission for Africa",
-   "location": "Addis Ababa, Ethiopia",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "IAE",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/285142?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289421",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Evaluation of the Gender Action Plan: progress to impact",
-   "organization": "Convention to Combat Desertification",
-   "location": "Bonn, Germany",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289421?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289030",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Field Agent",
-   "organization": "United Nations Human Settlements Programme",
-   "location": "Rio De Janeiro, Brazil",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "HST",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289030?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289027",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Field Supervisor",
-   "organization": "United Nations Human Settlements Programme",
-   "location": "Rio De Janeiro, Brazil",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "HST",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289027?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289479",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "INFORMATION SYSTEMS ASSISTANT",
-   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Abyei",
-   "level": "G-5",
-   "level_group": "General Service",
-   "category": "Information Management Systems and Technology",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289479?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289474",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "INFORMATION SYSTEMS ASSISTANT",
-   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Abyei",
-   "level": "G-4",
-   "level_group": "General Service",
-   "category": "Information Management Systems and Technology",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289474?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-288670",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Intern - Programme Support -  Environmental Governance and Peacebuilding in Somalia",
-   "organization": "United Nations Environment Programme",
-   "location": "Nairobi, Kenya",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Environmental Affairs",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288670?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-288066",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "International Consultant - Strengthening national capacities to promote low-GWP refrigerants and energy efficiency in the RAC sector in Paraguay, Bolivia, Peru, El Salvador and Honduras.",
-   "organization": "United Nations Environment Programme",
-   "location": "Paris, France",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Environmental Affairs",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288066?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-288985",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "International Consultant –  PoC on eInvoicing",
-   "organization": "Economic and Social Commission for Asia and the Pacific",
-   "location": "Bangkok, Thailand",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Economic Affairs",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288985?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-269398",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "INVESTIGATOR",
-   "organization": "Office of Internal Oversight Services",
-   "location": "Entebbe, Uganda",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Investigation",
-   "posted": "2026-10-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/269398?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289393",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Junior Consultant – IWG FSF meetings and consultations",
-   "organization": "Convention to Combat Desertification",
-   "location": "Bonn, Germany",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289393?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289322",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Knowledge Management and Communication Contractor",
-   "organization": "United Nations Office at Geneva",
-   "location": "Geneva, Switzerland",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-11-30",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289322?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-285841",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "LIAISON OFFICER",
-   "organization": "United Nations Environment Programme",
-   "location": "Nairobi, Kenya",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Political Affairs",
-   "posted": "2026-10-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/285841?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-286666",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "National Urban Planner",
-   "organization": "United Nations Human Settlements Programme",
-   "location": "Baku, Azerbaijan",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "HST",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/286666?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289033",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Programme Management Officer",
-   "organization": "Office of Counter-Terrorism",
-   "location": "Dakar, Senegal",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Programme Management",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289033?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-288203",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Public Information Intern: International Development Cooperation",
-   "organization": "Department of Economic and Social Affairs",
-   "location": "New York, United States",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Public Information",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288203?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-288883",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Registration Assistant - Central Area, North Area, South Area to create a roster",
-   "organization": "United Nations Relief and Works Agency (UNRWA)",
-   "location": "Other",
-   "level": "",
-   "level_group": "Other",
-   "category": "Social Affairs",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288883?language=en",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "un-careers-289394",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Senior Consultant on Rice Damage Functions for the Philippines",
-   "organization": "United Nations Office for Disaster Risk Reduction",
-   "location": "Bangkok, Thailand",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Economic Affairs",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289394?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-286164",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Senior Legal Officer",
-   "organization": "Office of Administration of Justice",
-   "location": "New York, United States",
-   "level": "P-5",
-   "level_group": "Professional & Director",
-   "category": "Legal Affairs",
-   "posted": "2026-10-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/286164?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289407",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "SUPPLY ASSISTANT",
-   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Abyei",
-   "level": "FS-4",
-   "level_group": "Field Service",
-   "category": "Logistics and Supply Chain",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289407?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289467",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Supply Assistant  (Fuel)",
-   "organization": "United Nations Support Office in Somalia",
-   "location": "Mogadishu, Somalia",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Logistics and Supply Chain",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289467?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289470",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Supply Assistant - General Supply",
-   "organization": "United Nations Support Office in Somalia",
-   "location": "Mogadishu, Somalia",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "Logistics and Supply Chain",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289470?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-289486",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Team Assistant (Human Resources)",
-   "organization": "United Nations Office at Vienna",
-   "location": "Vienna, Austria",
-   "level": "G-4",
-   "level_group": "General Service",
-   "category": "Human Resources",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289486?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289483",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "TELECOMMUNICATIONS ASSISTANT",
-   "organization": "United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011)",
-   "location": "Abyei",
-   "level": "G-5",
-   "level_group": "General Service",
-   "category": "Telecommunications Technology",
-   "posted": "2026-12-01",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289483?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-288812",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Transnational Organized Crime Specialist Intern",
-   "organization": "United Nations Office on Drugs and Crime",
-   "location": "Bangkok, Thailand",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-11-23",
-   "deadline": "2026-12-07",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288812?language=en",
-   "contract_type": "Internship"
-  },
   {
    "id": "un-careers-288830",
    "source": "UN Careers",
@@ -578,7 +34,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288830?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288994",
@@ -594,7 +51,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288994?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289514",
@@ -610,7 +68,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289514?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288899",
@@ -626,7 +85,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288899?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288252",
@@ -642,7 +102,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288252?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288990",
@@ -658,7 +119,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288990?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288999",
@@ -674,7 +136,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288999?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288316",
@@ -690,7 +153,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288316?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288123",
@@ -706,7 +170,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288123?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-286745",
@@ -722,7 +187,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286745?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-288936",
@@ -738,7 +204,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288936?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289482",
@@ -754,7 +221,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289482?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289542",
@@ -770,7 +238,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289542?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287957",
@@ -786,7 +255,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287957?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289247",
@@ -802,7 +272,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289247?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288642",
@@ -818,7 +289,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288642?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289495",
@@ -834,7 +306,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289495?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288139",
@@ -850,7 +323,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288139?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287993",
@@ -866,7 +340,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287993?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289191",
@@ -882,7 +357,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289191?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288282",
@@ -898,7 +374,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288282?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288488",
@@ -914,7 +391,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288488?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288542",
@@ -930,7 +408,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288542?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289137",
@@ -946,7 +425,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289137?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Health & nutrition"
   },
   {
    "id": "un-careers-289519",
@@ -962,7 +442,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289519?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289523",
@@ -978,7 +459,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289523?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-287339",
@@ -994,7 +476,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287339?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289271",
@@ -1010,7 +493,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289271?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289547",
@@ -1026,7 +510,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289547?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289539",
@@ -1042,7 +527,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289539?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-286021",
@@ -1058,7 +544,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286021?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289591",
@@ -1074,7 +561,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289591?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288653",
@@ -1090,7 +578,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288653?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289002",
@@ -1106,7 +595,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289002?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-287883",
@@ -1122,7 +612,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287883?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-289400",
@@ -1138,7 +629,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289400?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-288956",
@@ -1154,7 +646,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288956?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288565",
@@ -1170,7 +663,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288565?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289597",
@@ -1186,7 +680,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289597?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289609",
@@ -1202,7 +697,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289609?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289120",
@@ -1218,7 +714,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289120?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-287359",
@@ -1234,7 +731,8 @@
    "deadline": "2026-12-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287359?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287775",
@@ -1250,7 +748,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287775?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289580",
@@ -1266,7 +765,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289580?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287741",
@@ -1282,7 +782,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287741?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289568",
@@ -1298,7 +799,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289568?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288948",
@@ -1314,7 +816,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288948?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289629",
@@ -1330,7 +833,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289629?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-288838",
@@ -1346,7 +850,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288838?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289277",
@@ -1362,7 +867,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289277?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-287968",
@@ -1378,7 +884,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287968?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288768",
@@ -1394,7 +901,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288768?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-288774",
@@ -1410,7 +918,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288774?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289605",
@@ -1426,7 +935,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289605?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289577",
@@ -1442,7 +952,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289577?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289124",
@@ -1458,7 +969,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289124?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289287",
@@ -1474,7 +986,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289287?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289500",
@@ -1490,7 +1003,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289500?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289072",
@@ -1506,23 +1020,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289072?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-288844",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Field Agent",
-   "organization": "United Nations Human Settlements Programme",
-   "location": "Rio De Janeiro, Brazil",
-   "level": "CON",
-   "level_group": "Consultant",
-   "category": "HST",
-   "posted": "2026-11-20",
-   "deadline": "2026-12-09",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288844?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289637",
@@ -1538,7 +1037,25 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289637?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "un-careers-288844",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Field Agent",
+   "organization": "United Nations Human Settlements Programme",
+   "location": "Rio De Janeiro, Brazil",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "HST",
+   "posted": "2026-11-20",
+   "deadline": "2026-12-09",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288844?language=en",
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-288850",
@@ -1554,7 +1071,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288850?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289612",
@@ -1570,7 +1088,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289612?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-287902",
@@ -1586,7 +1105,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287902?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-285238",
@@ -1602,7 +1122,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285238?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289425",
@@ -1618,7 +1139,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289425?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-288730",
@@ -1634,7 +1156,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288730?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289410",
@@ -1650,7 +1173,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289410?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287173",
@@ -1666,7 +1190,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287173?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288929",
@@ -1682,7 +1207,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288929?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289693",
@@ -1698,7 +1224,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289693?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288841",
@@ -1714,7 +1241,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288841?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-286288",
@@ -1730,7 +1258,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286288?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289073",
@@ -1746,7 +1275,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289073?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289396",
@@ -1762,7 +1292,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289396?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289314",
@@ -1778,7 +1309,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289314?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289373",
@@ -1794,7 +1326,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289373?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289078",
@@ -1810,7 +1343,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289078?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-288251",
@@ -1826,7 +1360,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288251?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289746",
@@ -1842,7 +1377,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289746?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288740",
@@ -1858,7 +1394,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288740?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288889",
@@ -1874,7 +1411,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288889?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-288468",
@@ -1890,7 +1428,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288468?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-283160",
@@ -1906,7 +1445,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283160?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289422",
@@ -1922,7 +1462,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289422?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289424",
@@ -1938,7 +1479,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289424?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289305",
@@ -1954,7 +1496,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289305?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289429",
@@ -1970,7 +1513,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289429?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289296",
@@ -1986,7 +1530,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289296?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289430",
@@ -2002,7 +1547,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289430?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289329",
@@ -2018,7 +1564,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289329?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289045",
@@ -2034,7 +1581,8 @@
    "deadline": "2026-12-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289045?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289777",
@@ -2050,7 +1598,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289777?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288692",
@@ -2066,7 +1615,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288692?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288951",
@@ -2082,7 +1632,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288951?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289113",
@@ -2098,7 +1649,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289113?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289752",
@@ -2114,7 +1666,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289752?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289284",
@@ -2130,7 +1683,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289284?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289254",
@@ -2146,7 +1700,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289254?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289055",
@@ -2162,7 +1717,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289055?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288856",
@@ -2178,7 +1734,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288856?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289238",
@@ -2194,7 +1751,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289238?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289614",
@@ -2210,7 +1768,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289614?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289058",
@@ -2226,7 +1785,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289058?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288695",
@@ -2242,7 +1802,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288695?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289182",
@@ -2258,7 +1819,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289182?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289730",
@@ -2274,7 +1836,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289730?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-286651",
@@ -2290,7 +1853,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286651?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289260",
@@ -2306,7 +1870,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289260?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289195",
@@ -2322,7 +1887,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289195?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288721",
@@ -2338,7 +1904,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288721?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288946",
@@ -2354,7 +1921,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288946?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-284583",
@@ -2370,7 +1938,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284583?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288012",
@@ -2386,7 +1955,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288012?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-287803",
@@ -2402,7 +1972,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287803?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289016",
@@ -2418,7 +1989,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289016?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289031",
@@ -2434,7 +2006,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289031?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289399",
@@ -2450,7 +2023,8 @@
    "deadline": "2026-12-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289399?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289229",
@@ -2466,7 +2040,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289229?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289174",
@@ -2482,7 +2057,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289174?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-285742",
@@ -2498,7 +2074,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285742?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288810",
@@ -2514,7 +2091,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288810?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288910",
@@ -2530,7 +2108,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288910?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287070",
@@ -2546,7 +2125,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287070?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287556",
@@ -2562,7 +2142,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287556?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288890",
@@ -2578,7 +2159,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288890?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289215",
@@ -2594,7 +2176,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289215?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289204",
@@ -2610,7 +2193,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289204?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289010",
@@ -2626,7 +2210,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289010?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289004",
@@ -2642,7 +2227,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289004?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288860",
@@ -2658,7 +2244,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288860?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-286490",
@@ -2674,7 +2261,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286490?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288891",
@@ -2690,7 +2278,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288891?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-288752",
@@ -2706,7 +2295,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288752?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-283667",
@@ -2722,7 +2312,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283667?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288276",
@@ -2738,7 +2329,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288276?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288555",
@@ -2754,7 +2346,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288555?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288277",
@@ -2770,7 +2363,8 @@
    "deadline": "2026-12-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288277?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289054",
@@ -2786,7 +2380,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289054?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-288324",
@@ -2802,7 +2397,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288324?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-287812",
@@ -2818,7 +2414,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287812?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-287349",
@@ -2834,7 +2431,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287349?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289666",
@@ -2850,7 +2448,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289666?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289864",
@@ -2866,7 +2465,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289864?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-288129",
@@ -2882,7 +2482,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288129?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289842",
@@ -2898,7 +2499,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289842?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288698",
@@ -2914,7 +2516,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288698?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288712",
@@ -2930,7 +2533,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288712?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289867",
@@ -2946,7 +2550,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289867?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-288770",
@@ -2962,7 +2567,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288770?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-288561",
@@ -2978,7 +2584,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288561?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-285651",
@@ -2994,23 +2601,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285651?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-289050",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Humanitarian Affairs Officer (Anticipatory Approach)",
-   "organization": "Office for the Coordination of Humanitarian Affairs",
-   "location": "Nairobi, Kenya",
-   "level": "P-3",
-   "level_group": "Professional & Director",
-   "category": "Humanitarian Affairs",
-   "posted": "2026-11-27",
-   "deadline": "2026-12-12",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289050?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289064",
@@ -3026,7 +2618,25 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289064?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "un-careers-289050",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Humanitarian Affairs Officer (Anticipatory Approach)",
+   "organization": "Office for the Coordination of Humanitarian Affairs",
+   "location": "Nairobi, Kenya",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Humanitarian Affairs",
+   "posted": "2026-11-27",
+   "deadline": "2026-12-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289050?language=en",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-286703",
@@ -3042,7 +2652,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286703?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289868",
@@ -3058,7 +2669,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289868?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-288156",
@@ -3074,7 +2686,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288156?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289129",
@@ -3090,7 +2703,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289129?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-282985",
@@ -3106,7 +2720,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/282985?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-279281",
@@ -3122,7 +2737,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/279281?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287480",
@@ -3138,7 +2754,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287480?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289865",
@@ -3154,7 +2771,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289865?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289178",
@@ -3170,7 +2788,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289178?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-287706",
@@ -3186,7 +2805,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287706?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289871",
@@ -3202,7 +2822,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289871?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Health & nutrition"
   },
   {
    "id": "un-careers-289876",
@@ -3218,7 +2839,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289876?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289214",
@@ -3234,7 +2856,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289214?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-288529",
@@ -3250,7 +2873,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288529?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288119",
@@ -3266,7 +2890,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288119?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288716",
@@ -3282,7 +2907,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288716?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-288467",
@@ -3298,7 +2924,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288467?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-288647",
@@ -3314,7 +2941,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288647?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-288466",
@@ -3330,7 +2958,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288466?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-289869",
@@ -3346,7 +2975,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289869?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289870",
@@ -3362,7 +2992,8 @@
    "deadline": "2026-12-12",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289870?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-287752",
@@ -3378,7 +3009,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287752?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288715",
@@ -3394,7 +3026,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288715?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289352",
@@ -3405,12 +3038,13 @@
    "location": "FO Syria, Syria",
    "level": "",
    "level_group": "Other",
-   "category": "Inspection and Evaluation",
+   "category": "Public Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289352?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289655",
@@ -3426,23 +3060,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289655?language=en",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "un-careers-286251",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Data Analyst",
-   "organization": "Resident Coordinator System",
-   "location": "Bangkok, Thailand",
-   "level": "P-3",
-   "level_group": "Professional & Director",
-   "category": "Data Analytics and Management",
-   "posted": "2026-10-29",
-   "deadline": "2026-12-13",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/286251?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-286258",
@@ -3458,7 +3077,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286258?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-286259",
@@ -3474,7 +3094,25 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286259?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
+   "id": "un-careers-286251",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Data Analyst",
+   "organization": "Resident Coordinator System",
+   "location": "Bangkok, Thailand",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Data Analytics and Management",
+   "posted": "2026-10-29",
+   "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/286251?language=en",
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-282126",
@@ -3490,7 +3128,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/282126?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289898",
@@ -3506,7 +3145,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289898?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289538",
@@ -3522,7 +3162,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289538?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287033",
@@ -3538,7 +3179,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287033?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288510",
@@ -3554,7 +3196,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288510?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289377",
@@ -3570,7 +3213,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289377?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289380",
@@ -3586,7 +3230,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289380?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289387",
@@ -3602,7 +3247,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289387?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289153",
@@ -3618,7 +3264,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289153?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288254",
@@ -3634,7 +3281,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288254?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-286165",
@@ -3650,7 +3298,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286165?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-283433",
@@ -3666,7 +3315,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283433?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289843",
@@ -3682,7 +3332,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289843?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289909",
@@ -3698,7 +3349,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289909?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289357",
@@ -3714,7 +3366,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289357?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289719",
@@ -3730,7 +3383,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289719?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289839",
@@ -3746,7 +3400,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289839?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289246",
@@ -3762,7 +3417,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289246?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288580",
@@ -3778,7 +3434,25 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288580?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
+  },
+  {
+   "id": "un-careers-289952",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Senior Communications Officer",
+   "organization": "Resident Coordinator System",
+   "location": "New York, United States",
+   "level": "P-5",
+   "level_group": "Professional & Director",
+   "category": "Public Information",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289952?language=en",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288699",
@@ -3794,7 +3468,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288699?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289093",
@@ -3810,7 +3485,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289093?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289088",
@@ -3826,7 +3502,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289088?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289943",
@@ -3842,7 +3519,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289943?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289834",
@@ -3858,7 +3536,8 @@
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289834?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289244",
@@ -3874,7 +3553,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289244?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289552",
@@ -3890,7 +3570,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289552?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289089",
@@ -3906,7 +3587,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289089?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-285061",
@@ -3922,7 +3604,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285061?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289840",
@@ -3938,7 +3621,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289840?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289379",
@@ -3954,7 +3638,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289379?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289426",
@@ -3970,7 +3655,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289426?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289415",
@@ -3986,7 +3672,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289415?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289259",
@@ -4002,7 +3689,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289259?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289489",
@@ -4018,7 +3706,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289489?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289658",
@@ -4034,7 +3723,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289658?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289526",
@@ -4050,7 +3740,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289526?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289283",
@@ -4066,7 +3757,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289283?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289663",
@@ -4082,7 +3774,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289663?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-269154",
@@ -4098,7 +3791,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/269154?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-287379",
@@ -4114,7 +3808,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287379?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-289537",
@@ -4130,7 +3825,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289537?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-287750",
@@ -4146,7 +3842,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287750?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288661",
@@ -4162,7 +3859,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288661?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289509",
@@ -4178,7 +3876,25 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289509?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
+  },
+  {
+   "id": "un-careers-288900",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Political Affairs Intern",
+   "organization": "Office for Disarmament Affairs",
+   "location": "Kathmandu",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "Political Affairs",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288900?language=en",
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289368",
@@ -4194,7 +3910,25 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289368?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "un-careers-289944",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PROGRAMME MANAGEMENT OFFICER",
+   "organization": "Office of Counter-Terrorism",
+   "location": "Brussels, Belgium",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Programme Management",
+   "posted": "2026-12-07",
+   "deadline": "2026-12-14",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289944?language=en",
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-262140",
@@ -4210,7 +3944,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/262140?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288986",
@@ -4226,7 +3961,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288986?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-287148",
@@ -4242,7 +3978,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287148?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289634",
@@ -4258,7 +3995,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289634?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-287488",
@@ -4274,7 +4012,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287488?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287727",
@@ -4290,7 +4029,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287727?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288556",
@@ -4306,7 +4046,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288556?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289420",
@@ -4322,7 +4063,8 @@
    "deadline": "2026-12-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289420?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289819",
@@ -4338,7 +4080,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289819?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289780",
@@ -4354,7 +4097,25 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289780?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
+  },
+  {
+   "id": "un-careers-289140",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "GEF 8 Great Green Wall Initiative Programme Management Associate",
+   "organization": "United Nations Environment Programme",
+   "location": "Nairobi, Kenya",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Programme Management",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289140?language=en",
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-286827",
@@ -4370,7 +4131,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286827?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289497",
@@ -4386,23 +4148,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289497?language=en",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "un-careers-289606",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Intern",
-   "organization": "UNRWA - Programme Relief & Social Services - Headquarters Amman",
-   "location": "Amman, Jordan",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-06",
-   "deadline": "2026-12-15",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289606?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-289230",
@@ -4418,7 +4165,25 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289230?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
+  },
+  {
+   "id": "un-careers-289606",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Intern",
+   "organization": "UNRWA - Programme Relief & Social Services - Headquarters Amman",
+   "location": "Amman, Jordan",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-06",
+   "deadline": "2026-12-15",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289606?language=en",
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-286815",
@@ -4434,7 +4199,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286815?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289590",
@@ -4450,7 +4216,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289590?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289397",
@@ -4466,7 +4233,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289397?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289398",
@@ -4482,7 +4250,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289398?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-289862",
@@ -4498,7 +4267,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289862?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289861",
@@ -4514,7 +4284,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289861?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289725",
@@ -4530,7 +4301,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289725?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288296",
@@ -4546,7 +4318,8 @@
    "deadline": "2026-12-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288296?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289592",
@@ -4562,7 +4335,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289592?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289237",
@@ -4578,7 +4352,25 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289237?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "un-careers-289915",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Consultant (GLOZ99/Anti-Corruption)",
+   "organization": "United Nations Office on Drugs and Crime",
+   "location": "Vienna, Austria",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Drug Control and Crime Prevention",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-16",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289915?language=en",
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288957",
@@ -4594,7 +4386,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288957?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-288191",
@@ -4610,7 +4403,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288191?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288196",
@@ -4626,7 +4420,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288196?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289796",
@@ -4642,7 +4437,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289796?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288854",
@@ -4658,7 +4454,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288854?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289607",
@@ -4674,7 +4471,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289607?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288590",
@@ -4690,7 +4488,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288590?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289681",
@@ -4706,7 +4505,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289681?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289680",
@@ -4722,7 +4522,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289680?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289939",
@@ -4738,7 +4539,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289939?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
    "id": "un-careers-289194",
@@ -4754,7 +4556,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289194?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289872",
@@ -4770,7 +4573,8 @@
    "deadline": "2026-12-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289872?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289455",
@@ -4786,7 +4590,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289455?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289216",
@@ -4802,7 +4607,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289216?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-287730",
@@ -4818,7 +4624,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287730?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288975",
@@ -4834,7 +4641,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288975?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-286388",
@@ -4850,7 +4658,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286388?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289279",
@@ -4866,7 +4675,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289279?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-288964",
@@ -4882,7 +4692,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288964?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289731",
@@ -4898,7 +4709,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289731?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289405",
@@ -4914,7 +4726,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289405?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289743",
@@ -4930,7 +4743,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289743?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288154",
@@ -4946,7 +4760,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288154?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289427",
@@ -4962,7 +4777,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289427?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-286063",
@@ -4978,7 +4794,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286063?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289661",
@@ -4994,7 +4811,8 @@
    "deadline": "2026-12-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289661?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289760",
@@ -5010,7 +4828,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289760?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-287105",
@@ -5026,7 +4845,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287105?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287472",
@@ -5042,23 +4862,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287472?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-288596",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "INFORMATION ANALYST, POLITICAL AFFAIRS",
-   "organization": "INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR",
-   "location": "Geneva, Switzerland",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Political Affairs",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-18",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/288596?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288601",
@@ -5074,7 +4879,25 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288601?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "un-careers-288596",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "INFORMATION ANALYST, POLITICAL AFFAIRS",
+   "organization": "INDEPENDENT INVESTIGATIVE MECHANISM FOR MYANMAR",
+   "location": "Geneva, Switzerland",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Political Affairs",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288596?language=en",
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289085",
@@ -5090,7 +4913,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289085?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289074",
@@ -5106,7 +4930,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289074?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287486",
@@ -5122,7 +4947,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287486?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289512",
@@ -5138,7 +4964,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289512?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289009",
@@ -5154,7 +4981,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289009?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287974",
@@ -5170,7 +4998,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287974?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-284644",
@@ -5186,7 +5015,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284644?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289774",
@@ -5202,23 +5032,8 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289774?language=en",
-   "contract_type": "Staff"
-  },
-  {
-   "id": "un-careers-289449",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "TRAVEL ASSISTANT",
-   "organization": "Department of Operational Support",
-   "location": "New York, United States",
-   "level": "G-5",
-   "level_group": "General Service",
-   "category": "Administration",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-18",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289449?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288693",
@@ -5234,7 +5049,25 @@
    "deadline": "2026-12-18",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288693?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "un-careers-289449",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "TRAVEL ASSISTANT",
+   "organization": "Department of Operational Support",
+   "location": "New York, United States",
+   "level": "G-5",
+   "level_group": "General Service",
+   "category": "Administration",
+   "posted": "2026-12-04",
+   "deadline": "2026-12-18",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289449?language=en",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287680",
@@ -5250,7 +5083,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287680?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-285317",
@@ -5266,7 +5100,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285317?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-287275",
@@ -5282,7 +5117,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287275?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-284442",
@@ -5298,7 +5134,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284442?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-269175",
@@ -5314,7 +5151,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/269175?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288018",
@@ -5330,7 +5168,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288018?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Health & nutrition"
   },
   {
    "id": "un-careers-286649",
@@ -5346,7 +5185,8 @@
    "deadline": "2026-12-19",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286649?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-286292",
@@ -5362,7 +5202,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286292?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-289874",
@@ -5378,7 +5219,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289874?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289330",
@@ -5394,7 +5236,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289330?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289480",
@@ -5410,7 +5253,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289480?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289445",
@@ -5426,7 +5270,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289445?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289626",
@@ -5442,7 +5287,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289626?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289754",
@@ -5458,7 +5304,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289754?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289549",
@@ -5474,7 +5321,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289549?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287223",
@@ -5490,7 +5338,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287223?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-285247",
@@ -5506,7 +5355,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285247?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289367",
@@ -5522,7 +5372,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289367?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289491",
@@ -5538,7 +5389,8 @@
    "deadline": "2026-12-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289491?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288538",
@@ -5554,7 +5406,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288538?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289086",
@@ -5570,7 +5423,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289086?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289926",
@@ -5586,7 +5440,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289926?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289621",
@@ -5602,7 +5457,25 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289621?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Environment & climate"
+  },
+  {
+   "id": "un-careers-289600",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Environment and Social Officer-Limited Duration Contract (LDC)- Area  Office Jerusalem- For Internal & External  Candidates- Grade",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "Ramallah, Palestine",
+   "level": "",
+   "level_group": "Other",
+   "category": "Engineering",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289600?language=en",
+   "contract_type": "Not stated",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-289873",
@@ -5618,7 +5491,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289873?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289821",
@@ -5634,7 +5508,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289821?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-287900",
@@ -5650,7 +5525,8 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287900?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289969",
@@ -5666,7 +5542,59 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289969?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "un-careers-289453",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Protection Social Worker-LDC-FO West Bank - For internal & External candidates",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "FO West Bank, Palestine",
+   "level": "",
+   "level_group": "Other",
+   "category": "Human Resources",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289453?language=en",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "un-careers-289450",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Protection Social Worker-LDC-Nablus -For internal & external candidates",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "Nablus",
+   "level": "",
+   "level_group": "Other",
+   "category": "Human Resources",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289450?language=en",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "un-careers-289347",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Senior Functional Expert (for internal and external candidates)",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "HQ Amman, Jordan",
+   "level": "",
+   "level_group": "Other",
+   "category": "Information Management Systems and Technology",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-21",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289347?language=en",
+   "contract_type": "Not stated",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-267981",
@@ -5682,7 +5610,25 @@
    "deadline": "2026-12-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/267981?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
+   "id": "un-careers-289688",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "ADMINISTRATIVE ASSISTANT",
+   "organization": "Department of Global Communications",
+   "location": "New Delhi, India",
+   "level": "G-6",
+   "level_group": "General Service",
+   "category": "Administration",
+   "posted": "2026-12-08",
+   "deadline": "2026-12-22",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289688?language=en",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289691",
@@ -5698,7 +5644,8 @@
    "deadline": "2026-12-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289691?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-287059",
@@ -5714,7 +5661,8 @@
    "deadline": "2026-12-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287059?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289749",
@@ -5730,7 +5678,8 @@
    "deadline": "2026-12-23",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289749?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-289052",
@@ -5746,7 +5695,8 @@
    "deadline": "2026-12-23",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289052?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288043",
@@ -5762,7 +5712,8 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288043?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-285604",
@@ -5778,7 +5729,8 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285604?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-289428",
@@ -5794,7 +5746,8 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289428?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
   },
   {
    "id": "un-careers-287983",
@@ -5810,7 +5763,8 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287983?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288406",
@@ -5826,7 +5780,8 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288406?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289106",
@@ -5842,7 +5797,8 @@
    "deadline": "2026-12-25",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289106?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288416",
@@ -5858,7 +5814,8 @@
    "deadline": "2026-12-25",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288416?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288185",
@@ -5874,7 +5831,8 @@
    "deadline": "2026-12-25",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288185?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-287134",
@@ -5890,7 +5848,8 @@
    "deadline": "2026-12-26",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287134?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288152",
@@ -5906,7 +5865,8 @@
    "deadline": "2026-12-26",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288152?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-283933",
@@ -5922,7 +5882,8 @@
    "deadline": "2026-12-26",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283933?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-286817",
@@ -5938,7 +5899,8 @@
    "deadline": "2026-12-26",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286817?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288906",
@@ -5954,7 +5916,8 @@
    "deadline": "2026-12-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288906?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288959",
@@ -5970,7 +5933,8 @@
    "deadline": "2026-12-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288959?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-289242",
@@ -5986,7 +5950,8 @@
    "deadline": "2026-12-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289242?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287574",
@@ -6002,7 +5967,8 @@
    "deadline": "2026-12-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287574?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288065",
@@ -6018,7 +5984,8 @@
    "deadline": "2026-12-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288065?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-287625",
@@ -6034,7 +6001,8 @@
    "deadline": "2026-12-28",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287625?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-287901",
@@ -6050,7 +6018,8 @@
    "deadline": "2026-12-28",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287901?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-288117",
@@ -6066,7 +6035,8 @@
    "deadline": "2026-12-30",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288117?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289532",
@@ -6082,7 +6052,8 @@
    "deadline": "2026-12-30",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289532?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288846",
@@ -6098,7 +6069,8 @@
    "deadline": "2026-12-30",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288846?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-287792",
@@ -6114,7 +6086,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287792?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-286814",
@@ -6130,7 +6103,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286814?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289117",
@@ -6146,7 +6120,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289117?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-288608",
@@ -6162,7 +6137,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288608?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-288458",
@@ -6178,7 +6154,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288458?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-271235",
@@ -6194,7 +6171,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/271235?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-279794",
@@ -6210,7 +6188,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/279794?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-283364",
@@ -6226,7 +6205,8 @@
    "deadline": "2026-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283364?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289478",
@@ -6242,7 +6222,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289478?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289463",
@@ -6258,7 +6239,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289463?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-287058",
@@ -6274,7 +6256,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287058?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289065",
@@ -6290,7 +6273,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289065?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-289481",
@@ -6306,7 +6290,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287216",
@@ -6322,7 +6307,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287216?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287747",
@@ -6338,7 +6324,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287747?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-289201",
@@ -6354,7 +6341,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289201?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-259036",
@@ -6370,7 +6358,8 @@
    "deadline": "2027-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/259036?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288602",
@@ -6386,7 +6375,8 @@
    "deadline": "2027-01-02",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288602?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289267",
@@ -6402,7 +6392,8 @@
    "deadline": "2027-01-02",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289267?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-288931",
@@ -6418,7 +6409,8 @@
    "deadline": "2027-01-02",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288931?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-280477",
@@ -6434,7 +6426,8 @@
    "deadline": "2027-01-02",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/280477?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-284061",
@@ -6450,7 +6443,8 @@
    "deadline": "2027-01-02",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/284061?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288058",
@@ -6466,7 +6460,8 @@
    "deadline": "2027-01-03",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288058?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288019",
@@ -6482,7 +6477,8 @@
    "deadline": "2027-01-03",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288019?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289640",
@@ -6498,7 +6494,8 @@
    "deadline": "2027-01-03",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289640?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288039",
@@ -6514,7 +6511,8 @@
    "deadline": "2027-01-04",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288039?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-287343",
@@ -6530,7 +6528,8 @@
    "deadline": "2027-01-04",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287343?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288763",
@@ -6546,7 +6545,8 @@
    "deadline": "2027-01-04",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288763?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-287899",
@@ -6562,7 +6562,8 @@
    "deadline": "2027-01-07",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287899?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-270034",
@@ -6578,7 +6579,8 @@
    "deadline": "2027-01-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/270034?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-287990",
@@ -6594,7 +6596,8 @@
    "deadline": "2027-01-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287990?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-285746",
@@ -6610,7 +6613,8 @@
    "deadline": "2027-01-08",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285746?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289035",
@@ -6626,7 +6630,8 @@
    "deadline": "2027-01-09",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289035?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-289017",
@@ -6642,7 +6647,8 @@
    "deadline": "2027-01-10",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289017?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289003",
@@ -6658,7 +6664,8 @@
    "deadline": "2027-01-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289003?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289236",
@@ -6674,7 +6681,8 @@
    "deadline": "2027-01-11",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289236?language=en",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-286852",
@@ -6690,7 +6698,8 @@
    "deadline": "2027-01-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286852?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-288950",
@@ -6706,7 +6715,8 @@
    "deadline": "2027-01-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288950?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-288773",
@@ -6722,7 +6732,8 @@
    "deadline": "2027-01-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288773?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288315",
@@ -6738,7 +6749,8 @@
    "deadline": "2027-01-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288315?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-288617",
@@ -6754,7 +6766,8 @@
    "deadline": "2027-01-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288617?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-287468",
@@ -6770,7 +6783,8 @@
    "deadline": "2027-01-14",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287468?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-285451",
@@ -6786,7 +6800,8 @@
    "deadline": "2027-01-15",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285451?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-286559",
@@ -6802,7 +6817,8 @@
    "deadline": "2027-01-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286559?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "un-careers-287439",
@@ -6818,7 +6834,8 @@
    "deadline": "2027-01-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287439?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-288604",
@@ -6834,7 +6851,8 @@
    "deadline": "2027-01-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288604?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-286951",
@@ -6850,7 +6868,8 @@
    "deadline": "2027-01-16",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/286951?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289534",
@@ -6866,7 +6885,8 @@
    "deadline": "2027-01-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289534?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289205",
@@ -6882,7 +6902,8 @@
    "deadline": "2027-01-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289205?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-289569",
@@ -6898,7 +6919,8 @@
    "deadline": "2027-01-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289569?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287787",
@@ -6914,7 +6936,25 @@
    "deadline": "2027-01-17",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287787?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
+   "id": "un-careers-289755",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Data Analyst",
+   "organization": "Resident Coordinator System",
+   "location": "Amman, Jordan",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Data Analytics and Management",
+   "posted": "2026-12-07",
+   "deadline": "2027-01-20",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289755?language=en",
+   "contract_type": "Staff",
+   "field": "IT & data"
   },
   {
    "id": "un-careers-287916",
@@ -6930,7 +6970,8 @@
    "deadline": "2027-01-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/287916?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-285165",
@@ -6946,7 +6987,8 @@
    "deadline": "2027-01-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/285165?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-281381",
@@ -6962,7 +7004,8 @@
    "deadline": "2027-01-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/281381?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-281536",
@@ -6978,7 +7021,8 @@
    "deadline": "2027-01-23",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/281536?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-289143",
@@ -6994,7 +7038,8 @@
    "deadline": "2027-01-27",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289143?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288790",
@@ -7010,7 +7055,8 @@
    "deadline": "2027-01-28",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288790?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-288792",
@@ -7026,7 +7072,8 @@
    "deadline": "2027-01-28",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288792?language=en",
-   "contract_type": "Staff"
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-273246",
@@ -7042,7 +7089,8 @@
    "deadline": "2027-03-05",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/273246?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-272640",
@@ -7058,7 +7106,8 @@
    "deadline": "2027-03-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/272640?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Other"
   },
   {
    "id": "un-careers-276487",
@@ -7074,7 +7123,8 @@
    "deadline": "2027-05-07",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/276487?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-277810",
@@ -7090,7 +7140,8 @@
    "deadline": "2027-05-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277810?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-277998",
@@ -7106,7 +7157,8 @@
    "deadline": "2027-05-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277998?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-278001",
@@ -7122,7 +7174,8 @@
    "deadline": "2027-05-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/278001?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-278000",
@@ -7138,7 +7191,8 @@
    "deadline": "2027-05-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/278000?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-277994",
@@ -7154,7 +7208,8 @@
    "deadline": "2027-05-22",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/277994?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-283456",
@@ -7170,7 +7225,8 @@
    "deadline": "2027-08-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/283456?language=en",
-   "contract_type": "Internship"
+   "contract_type": "Internship",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-289067",
@@ -7186,7 +7242,8 @@
    "deadline": "2027-12-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289067?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-289932",
@@ -7202,7 +7259,8 @@
    "deadline": "2027-12-06",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289932?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Engineering & facilities"
   },
   {
    "id": "un-careers-235518",
@@ -7218,7 +7276,8 @@
    "deadline": "2027-12-31",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/235518?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "un-careers-191928",
@@ -7234,82 +7293,184 @@
    "deadline": "2029-01-01",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/191928?language=en",
-   "contract_type": "Consultant"
+   "contract_type": "Consultant",
+   "field": "Administration & HR"
   },
   {
-   "id": "unvacancies-apoyo-tecnico-al-centro-de-servicios-digitales-cesdi-21274654",
+   "id": "unvacancies-admin-finance-associate-g7-djibouti-co-PA-38473",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Apoyo técnico al Centro de Servicios Digitales (CESDI)",
-   "organization": "UNV",
+   "title": "Admin/Finance Associate – UNFPA Djibouti",
+   "organization": "UNFPA",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/apoyo-tecnico-al-centro-de-servicios-digitales-cesdi-21274654",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/admin-finance-associate-g7-djibouti-co-PA-38473",
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
   },
   {
-   "id": "unvacancies-associate-project-officer-project-and-pmo-administration--26-NY-2",
+   "id": "unvacancies-administrative-assistant-and-commissariat-operator-adb-AO-36996",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Administrative Assistant and Commissariat Operator",
+   "organization": "ICAO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/administrative-assistant-and-commissariat-operator-adb-AO-36996",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "unvacancies-administrative-coordinator-senior-administrative-coordinator-mcdda-6-R10104",
    "source": "UNvacancies",
    "org_type": "NGO / other",
-   "title": "Associate Project Officer (Project and PMO Administration)",
-   "organization": "UNICC",
+   "title": "Administrative Coordinator – IMF MCDDA",
+   "organization": "IMF",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
    "posted": "2026-12-07",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/associate-project-officer-project-and-pmo-administration--26-NY-2",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/administrative-coordinator-senior-administrative-coordinator-mcdda-6-R10104",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
-   "id": "unvacancies-chief-education-p-4-ft-139369-dushanbe-tajikistan-F-597367",
+   "id": "unvacancies-administrative-support-associate-OPS-5395",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Chief Education (P-4), FT, #139369, Dushanbe, Tajikistan",
-   "organization": "UNICEF",
+   "title": "Administrative Support Associate",
+   "organization": "UNOPS",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/chief-education-p-4-ft-139369-dushanbe-tajikistan-F-597367",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/administrative-support-associate-OPS-5395",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
   },
   {
-   "id": "unvacancies-chief-supply-chain-management-p-5-fixed-term-2-years-MO-38399",
+   "id": "unvacancies-associate-inter-agency-coordination-officer-R2669988",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Chief, Supply Chain Management",
-   "organization": "WMO",
+   "title": "Associate Inter-Agency Coordination Officer",
+   "organization": "UNHCR",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/chief-supply-chain-management-p-5-fixed-term-2-years-MO-38399",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/associate-inter-agency-coordination-officer-R2669988",
+   "contract_type": "Not stated",
+   "field": "Other"
   },
   {
-   "id": "unvacancies-directeur-trice-regional-e-bureau-regional-de-l-uit-pour-les-etats-arabes-79901655",
+   "id": "unvacancies-call-for-applications-internship-2027-OM-24411",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Directeur régional, UIT États arabes",
-   "organization": "ITU",
+   "title": "Call for Applications - Internship 2027",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/call-for-applications-internship-2027-OM-24411",
+   "contract_type": "Internship",
+   "field": "Other"
+  },
+  {
+   "id": "unvacancies-consultant-climate-mobility-programme-support-eu-intpa-OM-24399",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Climate Mobility Programme Support Consultant",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultant-climate-mobility-programme-support-eu-intpa-OM-24399",
+   "contract_type": "Consultant",
+   "field": "Environment & climate"
+  },
+  {
+   "id": "unvacancies-communication-and-information-management-officer-LO-13987",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Communication and Information Management Officer",
+   "organization": "ILO",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/directeur-trice-regional-e-bureau-regional-de-l-uit-pour-les-etats-arabes-79901655",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/communication-and-information-management-officer-LO-13987",
+   "contract_type": "Not stated",
+   "field": "IT & data"
+  },
+  {
+   "id": "unvacancies-communications-multimedia-content-and-strategy-43186931",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Communications – Multimedia Content and Strategy",
+   "organization": "WFP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/communications-multimedia-content-and-strategy-43186931",
+   "contract_type": "Not stated",
+   "field": "Communications & languages"
+  },
+  {
+   "id": "unvacancies-consultant-strengthening-laboratory-biosafety-and-biosecurity-legislation-policies-and-frameworks-ba--2605375",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Consultant -Strengthening laboratory biosafety and biosecurity legislation, policies and frameworks. Band level B.",
+   "organization": "WHO",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/consultant-strengthening-laboratory-biosafety-and-biosecurity-legislation-policies-and-frameworks-ba--2605375",
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "unvacancies-data-digital-innovation-analyst-open-to-tier-0-1-2-applicants-DP-38156",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Data & Digital Innovation Analyst",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/data-digital-innovation-analyst-open-to-tier-0-1-2-applicants-DP-38156",
+   "contract_type": "Not stated",
+   "field": "IT & data"
   },
   {
    "id": "unvacancies-director-multi-country-office-OPS-5455",
@@ -7324,52 +7485,40 @@
    "posted": "2026-12-08",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/director-multi-country-office-OPS-5455",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Other"
   },
   {
-   "id": "unvacancies-e-t-consultant-infrastructure-upstream-advisory-lac-region-WB-39729",
+   "id": "unvacancies-e-t-consultant-WB-39635",
    "source": "UNvacancies",
    "org_type": "NGO / other",
-   "title": "E T Consultant, Infrastructure Upstream & Advisory, LAC Region",
+   "title": "E T Consultant",
    "organization": "World Bank",
    "location": "",
    "level": "",
    "level_group": "Consultant",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/e-t-consultant-infrastructure-upstream-advisory-lac-region-WB-39729",
-   "contract_type": "Consultant"
+   "url": "https://unvacancies.org/jobs/e-t-consultant-WB-39635",
+   "contract_type": "Consultant",
+   "field": "Other"
   },
   {
-   "id": "unvacancies-education-specialist-no-3-ta-00139137-364-days-ranchi-india-apr-open-for-nationals-of-india-only-F-597404",
+   "id": "unvacancies-finance-and-administrative-assistant-LO-13967",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Education Specialist (NO-3), TA, #00139137, 364 days, Ranchi, India, APR (Open for nationals of India only)",
-   "organization": "UNICEF",
+   "title": "Finance and Administrative Assistant",
+   "organization": "ILO",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/education-specialist-no-3-ta-00139137-364-days-ranchi-india-apr-open-for-nationals-of-india-only-F-597404",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-emergency-resilience-programme-coordinator--2602482",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Emergency & Resilience Programme Coordinator",
-   "organization": "FAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/emergency-resilience-programme-coordinator--2602482",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/finance-and-administrative-assistant-LO-13967",
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
   },
   {
    "id": "unvacancies-global-events-logistics-manager-AO-38484",
@@ -7384,88 +7533,94 @@
    "posted": "2026-12-08",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/global-events-logistics-manager-AO-38484",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Logistics & supply chain"
   },
   {
-   "id": "unvacancies-hr-intern-OPS-5427",
+   "id": "unvacancies-human-resources-officer-noa-61702185",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "HR Intern",
-   "organization": "UNOPS",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/hr-intern-OPS-5427",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "unvacancies-human-resources-assistant-national-two-positions-OM-24484",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Human Resources Assistant (national) (two positions)",
-   "organization": "IOM",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/human-resources-assistant-national-two-positions-OM-24484",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-information-management-and-data-analysis-officer-79475457",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Information Management and Data Analysis Officer",
-   "organization": "UNESCO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/information-management-and-data-analysis-officer-79475457",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-internship-on-labour-law-and-international-labour-standards-ils-LO-13997",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Labour Law and ILS Internship",
-   "organization": "ILO",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/internship-on-labour-law-and-international-labour-standards-ils-LO-13997",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "unvacancies-monitoring-assistant-auxiliar-de-seguimiento-75335899",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Monitoring Assistant / Auxiliar de Seguimiento",
+   "title": "Human Resources Officer NOA",
    "organization": "WFP",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/monitoring-assistant-auxiliar-de-seguimiento-75335899",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/human-resources-officer-noa-61702185",
+   "contract_type": "Not stated",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "unvacancies-intern-programme-support-and-coordination-OM-24402",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Intern - Programme support and coordination",
+   "organization": "IOM",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/intern-programme-support-and-coordination-OM-24402",
+   "contract_type": "Internship",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "unvacancies-legal-officer-finance-and-impact-investments-re-advertisement-AD-39722",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Legal Officer (Finance and Impact Investments) (Re-advertisement)",
+   "organization": "IFAD",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/legal-officer-finance-and-impact-investments-re-advertisement-AD-39722",
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
+  },
+  {
+   "id": "unvacancies-logistics-associate-contracting-service-contract-level-6-28527676",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Logistics Associate (Contracting), Service Contract - Level 6",
+   "organization": "WFP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/logistics-associate-contracting-service-contract-level-6-28527676",
+   "contract_type": "Not stated",
+   "field": "Logistics & supply chain"
+  },
+  {
+   "id": "unvacancies-national-consultant-professional-editing-and-finalization-of-the-conference-proceedings-publication-F-597412",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "National Consultant – Conference Proceedings Editor",
+   "organization": "UNICEF",
+   "location": "",
+   "level": "",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/national-consultant-professional-editing-and-finalization-of-the-conference-proceedings-publication-F-597412",
+   "contract_type": "Consultant",
+   "field": "Communications & languages"
   },
   {
    "id": "unvacancies-national-project-officer-labour-migration-and-social-inclusion-lmi-21274611",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "National Project Officer, Labour Migration and Social Inclusion (LMI)",
+   "title": "National Project Officer, Labour Migration and Social",
    "organization": "UNV",
    "location": "",
    "level": "",
@@ -7474,97 +7629,120 @@
    "posted": "2026-12-07",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/national-project-officer-labour-migration-and-social-inclusion-lmi-21274611",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Humanitarian & human rights"
   },
   {
-   "id": "unvacancies-partnerships-and-innovations-intern-R2670120",
+   "id": "unvacancies-national-technical-officer-ppm-childhood-tb--2605357",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Partnerships and Innovations Intern",
-   "organization": "UNHCR",
-   "location": "",
-   "level": "",
-   "level_group": "Internship",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/partnerships-and-innovations-intern-R2670120",
-   "contract_type": "Internship"
-  },
-  {
-   "id": "unvacancies-portfolio-analyst-WB-39730",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Portfolio Analyst",
-   "organization": "World Bank",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/portfolio-analyst-WB-39730",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-principal-project-assistant-IMO-1099",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Principal Project Assistant",
-   "organization": "IMO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/principal-project-assistant-IMO-1099",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-programme-officer-fao-pandemic-fund-coordinator--2602481",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Programme Officer, FAO Pandemic Fund Coordinator",
-   "organization": "FAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/programme-officer-fao-pandemic-fund-coordinator--2602481",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-radiotherapy-medical-physicist-p4-(018563)",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Radiotherapy Medical Physicist",
-   "organization": "IAEA",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/radiotherapy-medical-physicist-p4-(018563)",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-regional-adviser--2605254",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Regional Adviser, Mental Health",
+   "title": "National Technical Officer (PPM, Childhood TB)",
    "organization": "WHO",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/regional-adviser--2605254",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/national-technical-officer-ppm-childhood-tb--2605357",
+   "contract_type": "Not stated",
+   "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "unvacancies-un-women-programme-analyst-ending-violence-against-women-evaw-seoul-republic-of-korea-n-ppsa8-EN-38475",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Analyst, EVAW",
+   "organization": "UN Women",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/un-women-programme-analyst-ending-violence-against-women-evaw-seoul-republic-of-korea-n-ppsa8-EN-38475",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "unvacancies-un-women-programme-analyst-women-s-economic-empowerment-wee-seoul-republic-of-korea-n-ppsa8-EN-38471",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Analyst, Women’s Economic Empowerment",
+   "organization": "UN Women",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/un-women-programme-analyst-women-s-economic-empowerment-wee-seoul-republic-of-korea-n-ppsa8-EN-38471",
+   "contract_type": "Not stated",
+   "field": "Economics & development"
+  },
+  {
+   "id": "unvacancies-programme-coordination-and-partnerships-specialist-21274578",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Coordination and Partnerships Specialist",
+   "organization": "UNV",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/programme-coordination-and-partnerships-specialist-21274578",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "unvacancies-programme-research-and-partnership-intern-DP-38494",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Programme Research and Partnership Intern",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/programme-research-and-partnership-intern-DP-38494",
+   "contract_type": "Internship",
+   "field": "Economics & development"
+  },
+  {
+   "id": "unvacancies-project-associate-unipod-madagascar-DP-37902",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Project Associate, UniPod Madagascar",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/project-associate-unipod-madagascar-DP-37902",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "unvacancies-project-officer-peace-building-21274648",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Project Officer (Peace Building)",
+   "organization": "UNV",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/project-officer-peace-building-21274648",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
   },
   {
    "id": "unvacancies-reintegration-assistant-OM-24394",
@@ -7579,58 +7757,30 @@
    "posted": "2026-12-08",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/reintegration-assistant-OM-24394",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Other"
   },
   {
-   "id": "unvacancies-reporting-and-communications-officer-csti--7631378",
+   "id": "unvacancies-security-officer-sc8-cox-s-bazar-67646271",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Reporting and Communications Officer",
+   "title": "Security Officer, SC8, Cox's Bazar",
    "organization": "WFP",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/reporting-and-communications-officer-csti--7631378",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-resident-advisor-on-central-bank-operations-at-the-central-bank-of-bolivia-mcmta-6-R10100",
-   "source": "UNvacancies",
-   "org_type": "NGO / other",
-   "title": "Resident Advisor, Central Bank Operations",
-   "organization": "IMF",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/resident-advisor-on-central-bank-operations-at-the-central-bank-of-bolivia-mcmta-6-R10100",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-school-service-coordinator-open-to-all-applicants-DP-38477",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "School Service Coordinator",
-   "organization": "UNDP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/school-service-coordinator-open-to-all-applicants-DP-38477",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/security-officer-sc8-cox-s-bazar-67646271",
+   "contract_type": "Not stated",
+   "field": "Legal, political & security"
   },
   {
    "id": "unvacancies-senior-admin-finance-associate-national-OM-24485",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Senior Admin & Finance Associate (National)",
+   "title": "Senior Admin & Finance Associate – IOM Chuuk",
    "organization": "IOM",
    "location": "",
    "level": "",
@@ -7639,112 +7789,104 @@
    "posted": "2026-12-07",
    "deadline": null,
    "url": "https://unvacancies.org/jobs/senior-admin-finance-associate-national-OM-24485",
-   "contract_type": "Not stated"
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
   },
   {
-   "id": "unvacancies-unfpa-lbn-2026-13-senior-driver-for-representative-PA-38463",
+   "id": "unvacancies-senior-legal-associate-R2670174",
    "source": "UNvacancies",
    "org_type": "UN system",
-   "title": "Senior Driver for Representative",
-   "organization": "UNFPA",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/unfpa-lbn-2026-13-senior-driver-for-representative-PA-38463",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-senior-driver-clerk-AO-38481",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Senior Driver/Clerk",
-   "organization": "ICAO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-driver-clerk-AO-38481",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-senior-programme-coordinator-79476757",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Senior Programme Coordinator",
-   "organization": "UNESCO",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/senior-programme-coordinator-79476757",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-sustainable-finance-and-social-impact-fellow-DP-38480",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "Sustainable Finance and Social Impact Fellow",
-   "organization": "UNDP",
-   "location": "",
-   "level": "",
-   "level_group": "Other",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/sustainable-finance-and-social-impact-fellow-DP-38480",
-   "contract_type": "Not stated"
-  },
-  {
-   "id": "unvacancies-un-women-data-visualisation-and-social-media-consultant-home-based-EN-38482",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "UN Women - Data Visualisation and Social Media Consultant - Home-Based",
-   "organization": "UN Women",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/un-women-data-visualisation-and-social-media-consultant-home-based-EN-38482",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "unvacancies-un-women-elearning-campus-consultant-home-based-EN-38358",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "UN Women: eLearning Campus Consultant, Home-Based",
-   "organization": "UN Women",
-   "location": "",
-   "level": "",
-   "level_group": "Consultant",
-   "category": "",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "url": "https://unvacancies.org/jobs/un-women-elearning-campus-consultant-home-based-EN-38358",
-   "contract_type": "Consultant"
-  },
-  {
-   "id": "unvacancies-unops-protection-assistant-R2670133",
-   "source": "UNvacancies",
-   "org_type": "UN system",
-   "title": "UNOPS Protection Assistant",
+   "title": "Senior Legal Associate",
    "organization": "UNHCR",
    "location": "",
    "level": "",
    "level_group": "Other",
    "category": "",
-   "posted": "2026-12-07",
+   "posted": "2026-12-08",
    "deadline": null,
-   "url": "https://unvacancies.org/jobs/unops-protection-assistant-R2670133",
-   "contract_type": "Not stated"
+   "url": "https://unvacancies.org/jobs/senior-legal-associate-R2670174",
+   "contract_type": "Not stated",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "unvacancies-site-engineer-civil-OPS-5340",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Site Engineer (Civil)",
+   "organization": "UNOPS",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/site-engineer-civil-OPS-5340",
+   "contract_type": "Not stated",
+   "field": "Engineering & facilities"
+  },
+  {
+   "id": "unvacancies-social-media-management-graphic-design-and-digital-communications-support-21274625",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Social Media Management, Graphic Design and Digital Communications Support",
+   "organization": "UNV",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/social-media-management-graphic-design-and-digital-communications-support-21274625",
+   "contract_type": "Not stated",
+   "field": "IT & data"
+  },
+  {
+   "id": "unvacancies-stage-dappui-a-lanalyse-de-donnees-a-la-cartographie-et-a-la-documentation-des-projets-deducation-3m-F-597376",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Stage d’appui à l’analyse de données éducatives",
+   "organization": "UNICEF",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/stage-dappui-a-lanalyse-de-donnees-a-la-cartographie-et-a-la-documentation-des-projets-deducation-3m-F-597376",
+   "contract_type": "Not stated",
+   "field": "Other"
+  },
+  {
+   "id": "unvacancies-technical-officer-project-coordinator-parental-leave-replacement-p3-LO-13974",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "Technical Officer - Project Coordinator - Parental leave replacement- P3",
+   "organization": "ILO",
+   "location": "",
+   "level": "",
+   "level_group": "Other",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/technical-officer-project-coordinator-parental-leave-replacement-p3-LO-13974",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "unvacancies-international-intern-yees-project-performance-review-strategic-positioning-DP-38488",
+   "source": "UNvacancies",
+   "org_type": "UN system",
+   "title": "YEES Project Performance Review Intern",
+   "organization": "UNDP",
+   "location": "",
+   "level": "",
+   "level_group": "Internship",
+   "category": "",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "url": "https://unvacancies.org/jobs/international-intern-yees-project-performance-review-strategic-positioning-DP-38488",
+   "contract_type": "Internship",
+   "field": "Programme & project management"
   }
  ]
 }
