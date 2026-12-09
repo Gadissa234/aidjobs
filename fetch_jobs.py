@@ -495,9 +495,7 @@ def run():
         cfg = config.get(key, {})
         name = label[key]
         if not cfg.get("enabled", True):
-            status[name] = {"ok": None, "note": "disabled"}
-            collected += [j for j in previous if j["source"] == name]
-            continue
+            continue  # a disabled source is not fetched, not listed and its old jobs are dropped
         try:
             jobs = fn(cfg)
             collected += jobs

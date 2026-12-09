@@ -5,7 +5,7 @@
     "feed_url": "https://careers.un.org/jobfeed"
   },
   "unvacancies": {
-    "enabled": true,
+    "enabled": false,
     "feed_url": "https://unvacancies.org/feed.xml"
   },
   "reliefweb": {
