@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T05:11:34+00:00",
+  "generated_at": "2026-12-12T21:38:20+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 430,
-    "updated": "2026-12-12T05:11:34+00:00"
+    "count": 432,
+    "updated": "2026-12-12T21:38:20+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 976,
-    "updated": "2026-12-12T05:11:34+00:00"
+    "count": 981,
+    "updated": "2026-12-12T21:38:20+00:00"
    }
   },
-  "total": 1406
+  "total": 1413
  },
  "jobs": [
   {
@@ -1023,13 +1023,13 @@
    "location": "FO Syria, Syria",
    "level": "",
    "level_group": "Other",
-   "category": "Inspection and Evaluation",
+   "category": "Public Administration",
    "posted": "2026-11-30",
    "deadline": "2026-12-13",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289352?language=en",
    "contract_type": "Not stated",
-   "field": "Programme & project management"
+   "field": "Administration & HR"
   },
   {
    "id": "reliefweb-4240442",
@@ -7319,6 +7319,23 @@
    "field": "Programme & project management"
   },
   {
+   "id": "un-careers-290060",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "RATIONS ASSISTANT",
+   "organization": "UN Support Office in Haiti",
+   "location": "Port-Au-Prince, Haiti",
+   "level": "G-6",
+   "level_group": "General Service",
+   "category": "Logistics and Supply Chain",
+   "posted": "2026-12-11",
+   "deadline": "2026-12-17",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290060?language=en",
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
+  },
+  {
    "id": "reliefweb-4240281",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -12661,6 +12678,23 @@
    "field": "Economics & development"
   },
   {
+   "id": "un-careers-290208",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "FIXED ASSET MANAGEMENT OFFICER",
+   "organization": "United Nations Interim Force in Lebanon",
+   "location": "Naqoura",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Property and Asset Management",
+   "posted": "2026-12-12",
+   "deadline": "2026-12-26",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290208?language=en",
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
+  },
+  {
    "id": "un-careers-283933",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -14907,22 +14941,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4234920",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Intensive Case Management Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-10-20",
-   "deadline": "2026-12-31",
-   "url": "https://reliefweb.int/node/4234920",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4236285",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -14935,6 +14953,22 @@
    "posted": "2026-10-29",
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4236285",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4234920",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Intensive Case Management Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-10-20",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4234920",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -19514,6 +19548,22 @@
    "field": "Legal, political & security"
   },
   {
+   "id": "reliefweb-4242447",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Malawi Case Investigation & Compliance Specialist (Fixed-Term)",
+   "organization": "OAF",
+   "location": "Malawi",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Legal/Compliance",
+   "posted": "2026-12-12",
+   "deadline": "2027-01-22",
+   "url": "https://reliefweb.int/node/4242447",
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
+  },
+  {
    "id": "un-careers-289687",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -20114,22 +20164,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239322",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239322",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239160",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -20142,6 +20176,22 @@
    "posted": "2026-11-30",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239160",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239322",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239322",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -21474,6 +21524,22 @@
    "field": "Administration & HR"
   },
   {
+   "id": "reliefweb-4242448",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Tupande Warehouse Inventory & Dispatch Senior Supervisor (Fixed-Term)",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Logistics/Procurement",
+   "posted": "2026-12-12",
+   "deadline": "2027-02-23",
+   "url": "https://reliefweb.int/node/4242448",
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
+  },
+  {
    "id": "reliefweb-4239913",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21486,6 +21552,38 @@
    "posted": "2026-11-25",
    "deadline": "2027-02-23",
    "url": "https://reliefweb.int/node/4239913",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4242449",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Tupande Zone Supervisor - Rift Region",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-12",
+   "deadline": "2027-02-23",
+   "url": "https://reliefweb.int/node/4242449",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4242450",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Rwanda Agricultural Soil Junior Scientist (Fixed-Term)",
+   "organization": "OAF",
+   "location": "Rwanda",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-12",
+   "deadline": "2027-02-24",
+   "url": "https://reliefweb.int/node/4242450",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -21952,6 +22050,22 @@
    "url": "https://reliefweb.int/node/4234090",
    "contract_type": "Staff",
    "field": "Health & nutrition"
+  },
+  {
+   "id": "reliefweb-4242451",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Learning and Development Intern",
+   "organization": "OAF",
+   "location": "Kenya, Rwanda",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-12",
+   "deadline": "2027-03-01",
+   "url": "https://reliefweb.int/node/4242451",
+   "contract_type": "Staff",
+   "field": "Education"
   },
   {
    "id": "un-careers-273246",
