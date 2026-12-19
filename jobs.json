@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T16:34:00+00:00",
+  "generated_at": "2026-12-19T20:54:17+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 473,
-    "updated": "2026-12-19T16:34:00+00:00"
+    "count": 475,
+    "updated": "2026-12-19T20:54:17+00:00"
    },
    "ReliefWeb": {
     "ok": true,
     "count": 1089,
-    "updated": "2026-12-19T16:34:00+00:00"
+    "updated": "2026-12-19T20:54:17+00:00"
    }
   },
-  "total": 1553
+  "total": 1557
  },
  "jobs": [
   {
@@ -4468,22 +4468,6 @@
    "field": "Finance & audit"
   },
   {
-   "id": "reliefweb-4243178",
-   "source": "ReliefWeb",
-   "org_type": "UN system",
-   "title": "Senior Legal Aid Advisor at the Ministry of Justice in Lebanon",
-   "organization": "UNDP",
-   "location": "Lebanon",
-   "level": "10+ years",
-   "level_group": "Consultant",
-   "category": "Legal/Compliance",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-23",
-   "url": "https://reliefweb.int/node/4243178",
-   "contract_type": "Consultant",
-   "field": "Legal, political & security"
-  },
-  {
    "id": "reliefweb-4243023",
    "source": "ReliefWeb",
    "org_type": "UN system",
@@ -4496,6 +4480,22 @@
    "posted": "2026-12-16",
    "deadline": "2026-12-23",
    "url": "https://reliefweb.int/node/4243023",
+   "contract_type": "Consultant",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "reliefweb-4243178",
+   "source": "ReliefWeb",
+   "org_type": "UN system",
+   "title": "Senior Legal Aid Advisor at the Ministry of Justice in Lebanon",
+   "organization": "UNDP",
+   "location": "Lebanon",
+   "level": "10+ years",
+   "level_group": "Consultant",
+   "category": "Legal/Compliance",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-23",
+   "url": "https://reliefweb.int/node/4243178",
    "contract_type": "Consultant",
    "field": "Legal, political & security"
   },
@@ -5666,22 +5666,6 @@
    "field": "Logistics & supply chain"
   },
   {
-   "id": "reliefweb-4240036",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Deputy Country Director - Operations",
-   "organization": "ACF",
-   "location": "Aden, Yemen",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-11-25",
-   "deadline": "2026-12-25",
-   "url": "https://reliefweb.int/node/4240036",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4240071",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -5694,6 +5678,22 @@
    "posted": "2026-11-26",
    "deadline": "2026-12-25",
    "url": "https://reliefweb.int/node/4240071",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240036",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Deputy Country Director - Operations",
+   "organization": "ACF",
+   "location": "Aden, Yemen",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-11-25",
+   "deadline": "2026-12-25",
+   "url": "https://reliefweb.int/node/4240036",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -6053,6 +6053,23 @@
    "posted": "2026-11-25",
    "deadline": "2026-12-25",
    "url": "https://reliefweb.int/node/4239943",
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
+  },
+  {
+   "id": "un-careers-290825",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PRINCIPAL POLITICAL AFFAIRS OFFICER",
+   "organization": "Independent Institution on Missing Persons in the Syrian Arab Republic (IIMP)",
+   "location": "Geneva, Switzerland",
+   "level": "D-1",
+   "level_group": "Professional & Director",
+   "category": "Political Affairs",
+   "posted": "2026-12-19",
+   "deadline": "2026-12-25",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290825?language=en",
    "contract_type": "Staff",
    "field": "Legal, political & security"
   },
@@ -22956,6 +22973,23 @@
    "field": "Other"
   },
   {
+   "id": "un-careers-290827",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "INFORMATION MANAGEMENT OFFICER",
+   "organization": "Independent Institution on Missing Persons in the Syrian Arab Republic (IIMP)",
+   "location": "Geneva, Switzerland",
+   "level": "P-3",
+   "level_group": "Professional & Director",
+   "category": "Information Management Systems and Technology",
+   "posted": "2026-12-19",
+   "deadline": "2027-02-01",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290827?language=en",
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
    "id": "reliefweb-4237265",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23612,22 +23646,6 @@
    "field": "Administration & HR"
   },
   {
-   "id": "reliefweb-4221743",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "ADMINSTRATIVE COORDINATOR PAKISTAN M/F",
-   "organization": "SIF",
-   "location": "Pakistan",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-07-17",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4221743",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4242798",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23660,52 +23678,36 @@
    "field": "IT & data"
   },
   {
-   "id": "reliefweb-4241193",
+   "id": "reliefweb-4241253",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
-   "title": "Assessment Officer - DSIU (National applicants only)",
-   "organization": "ACTED",
-   "location": "Ukraine",
-   "level": "0-2 years",
+   "title": "Applied AI Engineer, Programs",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "3-4 years",
    "level_group": "Staff / Other",
-   "category": "Program/Project Management",
+   "category": "Information and Communications Technology",
    "posted": "2026-12-03",
    "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241193",
+   "url": "https://reliefweb.int/node/4241253",
    "contract_type": "Staff",
-   "field": "Other"
+   "field": "Engineering & facilities"
   },
   {
-   "id": "reliefweb-4241191",
+   "id": "reliefweb-4230044",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
-   "title": "Assessment Officer - ET (National applicants only)",
-   "organization": "ACTED",
+   "title": "AV Driver (HH)",
+   "organization": "CTG",
    "location": "Ukraine",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-03",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Logistics/Procurement",
+   "posted": "2026-09-16",
    "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241191",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241189",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Assessment Officer - HNMU (National applicants only)",
-   "organization": "ACTED",
-   "location": "Ukraine",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-03",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241189",
-   "contract_type": "Staff",
-   "field": "Other"
+   "url": "https://reliefweb.int/node/4230044",
+   "contract_type": "Consultant",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "reliefweb-4240799",
@@ -23754,6 +23756,22 @@
    "url": "https://reliefweb.int/node/4242287",
    "contract_type": "Staff",
    "field": "Other"
+  },
+  {
+   "id": "reliefweb-4241114",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Chief of Party, USDA Food for Peace Non-Emergency Program",
+   "organization": "World Vision",
+   "location": "Angola",
+   "level": "10+ years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-03",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241114",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
   },
   {
    "id": "reliefweb-4241195",
@@ -23836,22 +23854,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4241469",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Facilities Administrative Specialist",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-08",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241469",
-   "contract_type": "Staff",
-   "field": "Administration & HR"
-  },
-  {
    "id": "reliefweb-4243624",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23900,6 +23902,22 @@
    "field": "Other"
   },
   {
+   "id": "reliefweb-4241019",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Health Access and Public Benefits Coordinator",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-02",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241019",
+   "contract_type": "Staff",
+   "field": "Health & nutrition"
+  },
+  {
    "id": "reliefweb-4074154",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23914,22 +23932,6 @@
    "url": "https://reliefweb.int/node/4074154",
    "contract_type": "Staff",
    "field": "Logistics & supply chain"
-  },
-  {
-   "id": "reliefweb-4241810",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Manager, Major Giving West",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-08",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241810",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "reliefweb-4242630",
@@ -23996,22 +23998,6 @@
    "field": "Health & nutrition"
   },
   {
-   "id": "reliefweb-4241472",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Officer, Major Giving East",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-08",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241472",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239561",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24044,6 +24030,22 @@
    "field": "Other"
   },
   {
+   "id": "reliefweb-4222792",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "PROGRAM COORDINATOR YEMEN M/F",
+   "organization": "SIF",
+   "location": "Yemen",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-07-23",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4222792",
+   "contract_type": "Staff",
+   "field": "Programme & project management"
+  },
+  {
    "id": "reliefweb-4243348",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24060,6 +24062,54 @@
    "field": "Education"
   },
   {
+   "id": "reliefweb-4241476",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Roving Family Support Specialist",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-04",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241476",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4241473",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Roving Family Support Specialist",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-04",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241473",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4241480",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Roving Family Support Supervisor",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-04",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241480",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4241248",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24074,6 +24124,22 @@
    "url": "https://reliefweb.int/node/4241248",
    "contract_type": "Staff",
    "field": "Communications & languages"
+  },
+  {
+   "id": "reliefweb-4234090",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Senior Nutrition Advisor",
+   "organization": "All Hands and Hearts",
+   "location": "occupied Palestinian territory",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-10-15",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4234090",
+   "contract_type": "Staff",
+   "field": "Health & nutrition"
   },
   {
    "id": "reliefweb-4242451",
