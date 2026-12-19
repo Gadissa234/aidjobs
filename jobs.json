@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T11:32:00+00:00",
+  "generated_at": "2026-12-19T16:34:00+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 473,
-    "updated": "2026-12-19T11:32:00+00:00"
+    "updated": "2026-12-19T16:34:00+00:00"
    },
    "ReliefWeb": {
     "ok": true,
     "count": 1089,
-    "updated": "2026-12-19T11:32:00+00:00"
+    "updated": "2026-12-19T16:34:00+00:00"
    }
   },
-  "total": 1562
+  "total": 1553
  },
  "jobs": [
   {
@@ -23660,22 +23660,6 @@
    "field": "IT & data"
   },
   {
-   "id": "reliefweb-4241253",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Applied AI Engineer, Programs",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Information and Communications Technology",
-   "posted": "2026-12-03",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241253",
-   "contract_type": "Staff",
-   "field": "Engineering & facilities"
-  },
-  {
    "id": "reliefweb-4241193",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23724,22 +23708,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4230044",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "AV Driver (HH)",
-   "organization": "CTG",
-   "location": "Ukraine",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Logistics/Procurement",
-   "posted": "2026-09-16",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4230044",
-   "contract_type": "Consultant",
-   "field": "Logistics & supply chain"
-  },
-  {
    "id": "reliefweb-4240799",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23786,22 +23754,6 @@
    "url": "https://reliefweb.int/node/4242287",
    "contract_type": "Staff",
    "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241114",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Chief of Party, USDA Food for Peace Non-Emergency Program",
-   "organization": "World Vision",
-   "location": "Angola",
-   "level": "10+ years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-03",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241114",
-   "contract_type": "Staff",
-   "field": "Humanitarian & human rights"
   },
   {
    "id": "reliefweb-4241195",
@@ -23948,22 +23900,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4241019",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Health Access and Public Benefits Coordinator",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-02",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241019",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
-  },
-  {
    "id": "reliefweb-4074154",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24108,22 +24044,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4222792",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "PROGRAM COORDINATOR YEMEN M/F",
-   "organization": "SIF",
-   "location": "Yemen",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-07-23",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4222792",
-   "contract_type": "Staff",
-   "field": "Programme & project management"
-  },
-  {
    "id": "reliefweb-4243348",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24140,54 +24060,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4241476",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Roving Family Support Specialist",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-04",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241476",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241473",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Roving Family Support Specialist",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-04",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241473",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241480",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Roving Family Support Supervisor",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-04",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241480",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4241248",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24202,22 +24074,6 @@
    "url": "https://reliefweb.int/node/4241248",
    "contract_type": "Staff",
    "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4234090",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Senior Nutrition Advisor",
-   "organization": "All Hands and Hearts",
-   "location": "occupied Palestinian territory",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-10-15",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4234090",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
   },
   {
    "id": "reliefweb-4242451",
