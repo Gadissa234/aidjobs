@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T11:41:29+00:00",
+  "generated_at": "2026-12-20T16:52:41+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 469,
-    "updated": "2026-12-20T11:41:29+00:00"
+    "updated": "2026-12-20T16:52:41+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 1072,
-    "updated": "2026-12-20T11:41:29+00:00"
+    "count": 1075,
+    "updated": "2026-12-20T16:52:41+00:00"
    }
   },
-  "total": 1538
+  "total": 1543
  },
  "jobs": [
   {
@@ -5958,6 +5958,22 @@
    "field": "Administration & HR"
   },
   {
+   "id": "reliefweb-4243665",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Cleaner/ مستخدم(ة)",
+   "organization": "ACTED",
+   "location": "Syrian Arab Republic",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-20",
+   "deadline": "2026-12-26",
+   "url": "https://reliefweb.int/node/4243665",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
    "id": "un-careers-288152",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -10682,22 +10698,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4236285",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Intensive Case Management Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-10-29",
-   "deadline": "2026-12-31",
-   "url": "https://reliefweb.int/node/4236285",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4234920",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -10710,6 +10710,22 @@
    "posted": "2026-10-20",
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4234920",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4236285",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Intensive Case Management Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-10-29",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4236285",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -14730,6 +14746,22 @@
    "url": "https://reliefweb.int/node/4243474",
    "contract_type": "Internship",
    "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "reliefweb-4243662",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Reporting, Compliance & Budgeting Coordinator - Damascus, Head Office",
+   "organization": "Oxfam",
+   "location": "Syrian Arab Republic",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-20",
+   "deadline": "2027-01-04",
+   "url": "https://reliefweb.int/node/4243662",
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "reliefweb-4242180",
@@ -19090,6 +19122,22 @@
    "field": "Administration & HR"
   },
   {
+   "id": "reliefweb-4243666",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "ICLA Digital Transformation Coordinator",
+   "organization": "NRC",
+   "location": "",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Information and Communications Technology",
+   "posted": "2026-12-20",
+   "deadline": "2027-01-15",
+   "url": "https://reliefweb.int/node/4243666",
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
    "id": "reliefweb-4242624",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21300,22 +21348,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4240609",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
-   "organization": "OAF",
-   "location": "Kenya",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4240609",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4241308",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21328,6 +21360,22 @@
    "posted": "2026-12-04",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4241308",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240609",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4240609",
    "contract_type": "Consultant",
    "field": "Other"
   },
@@ -21412,22 +21460,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239160",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-11-30",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239160",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239322",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21440,6 +21472,22 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239322",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239160",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Donor Relations/Grants Management",
+   "posted": "2026-11-30",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239160",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -23464,6 +23512,22 @@
    "field": "Humanitarian & human rights"
   },
   {
+   "id": "reliefweb-4241195",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "COORDINATEUR ADMINISTRATIF, FINANCIER ET RH TCHAD H/F",
+   "organization": "SIF",
+   "location": "Chad",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-03",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4241195",
+   "contract_type": "Staff",
+   "field": "Finance & audit"
+  },
+  {
    "id": "reliefweb-4243120",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -23638,6 +23702,22 @@
    "url": "https://reliefweb.int/node/4241810",
    "contract_type": "Staff",
    "field": "Other"
+  },
+  {
+   "id": "reliefweb-4242630",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Medical Doctor (volunteer)",
+   "organization": "Med'EqualiTeam",
+   "location": "Thessaloniki, Greece",
+   "level": "0-2 years",
+   "level_group": "Internship",
+   "category": "Medical/Clinical",
+   "posted": "2026-12-14",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4242630",
+   "contract_type": "Internship",
+   "field": "Health & nutrition"
   },
   {
    "id": "reliefweb-4242707",
