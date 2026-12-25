@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T13:07:08+00:00",
+  "generated_at": "2026-12-25T22:30:12+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 490,
-    "updated": "2026-12-25T13:07:08+00:00"
+    "updated": "2026-12-25T22:30:12+00:00"
    },
    "ReliefWeb": {
     "ok": true,
     "count": 1179,
-    "updated": "2026-12-25T13:07:08+00:00"
+    "updated": "2026-12-25T22:30:12+00:00"
    }
   },
   "total": 1669
@@ -178,22 +178,6 @@
    "field": "Logistics & supply chain"
   },
   {
-   "id": "reliefweb-4240071",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Deputy Country Director - Operations",
-   "organization": "ACF",
-   "location": "Aden, Yemen",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-11-26",
-   "deadline": "2026-12-25",
-   "url": "https://reliefweb.int/node/4240071",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4240036",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -206,6 +190,22 @@
    "posted": "2026-11-25",
    "deadline": "2026-12-25",
    "url": "https://reliefweb.int/node/4240036",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240071",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Deputy Country Director - Operations",
+   "organization": "ACF",
+   "location": "Aden, Yemen",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-11-26",
+   "deadline": "2026-12-25",
+   "url": "https://reliefweb.int/node/4240071",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -7119,22 +7119,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4234920",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Intensive Case Management Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-10-20",
-   "deadline": "2026-12-31",
-   "url": "https://reliefweb.int/node/4234920",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4236285",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -7147,6 +7131,22 @@
    "posted": "2026-10-29",
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4236285",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4234920",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Intensive Case Management Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-10-20",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4234920",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -19413,22 +19413,6 @@
    "field": "Engineering & facilities"
   },
   {
-   "id": "reliefweb-4243514",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country Director - Ethiopia",
-   "organization": "DRC",
-   "location": "Ethiopia",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-15",
-   "url": "https://reliefweb.int/node/4243514",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4244007",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -19441,6 +19425,22 @@
    "posted": "2026-12-22",
    "deadline": "2027-01-15",
    "url": "https://reliefweb.int/node/4244007",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4243514",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Country Director - Ethiopia",
+   "organization": "DRC",
+   "location": "Ethiopia",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-15",
+   "url": "https://reliefweb.int/node/4243514",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -22747,22 +22747,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4241308",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
-   "organization": "OAF",
-   "location": "Kenya",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-04",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4241308",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4240609",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -22775,6 +22759,22 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4240609",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4241308",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Program/Project Management",
+   "posted": "2026-12-04",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4241308",
    "contract_type": "Consultant",
    "field": "Other"
   },
@@ -22859,22 +22859,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239322",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239322",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239160",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -22887,6 +22871,22 @@
    "posted": "2026-11-30",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239160",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239322",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239322",
    "contract_type": "Staff",
    "field": "Other"
   },
