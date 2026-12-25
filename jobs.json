@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-24T22:31:13+00:00",
+  "generated_at": "2026-12-25T04:47:02+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 522,
-    "updated": "2026-12-24T22:31:13+00:00"
+    "count": 525,
+    "updated": "2026-12-25T04:47:02+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 1193,
-    "updated": "2026-12-24T22:31:13+00:00"
+    "count": 1178,
+    "updated": "2026-12-25T04:47:02+00:00"
    }
   },
-  "total": 1715
+  "total": 1703
  },
  "jobs": [
   {
@@ -51,22 +51,6 @@
    "field": "Health & nutrition"
   },
   {
-   "id": "reliefweb-4240949",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Area Manager South Sudan-Open for all nationalities",
-   "organization": "NRC",
-   "location": "South Sudan",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4240949",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-290715",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -82,22 +66,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290715?language=en",
    "contract_type": "Staff",
    "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4242736",
-   "source": "ReliefWeb",
-   "org_type": "UN system",
-   "title": "Associate Programme Officer – Irregular Migration and Regional Priorities",
-   "organization": "IOM",
-   "location": "Thailand",
-   "level": "0-2 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-15",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4242736",
-   "contract_type": "Consultant",
-   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-288043",
@@ -151,22 +119,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4242835",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Consultant for Trend Analysis, Forecasting, and Scenario Planning Methodologies",
-   "organization": "IFRC",
-   "location": "Türkiye",
-   "level": "10+ years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-15",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4242835",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-281568",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -199,38 +151,6 @@
    "url": "https://careers.un.org/jobSearchDescription/281569?language=en",
    "contract_type": "Consultant",
    "field": "Environment & climate"
-  },
-  {
-   "id": "reliefweb-4242480",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country director Dhaka, Bangladesh",
-   "organization": "Educo",
-   "location": "Bangladesh",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-14",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4242480",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4243644",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "CP Case Worker - Afrin",
-   "organization": "IYD",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-19",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243644",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-290697",
@@ -297,22 +217,6 @@
    "deadline": "2026-12-24",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289558?language=en",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
-   "id": "reliefweb-4243025",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Finance Officer",
-   "organization": "CARE",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243025",
    "contract_type": "Staff",
    "field": "Finance & audit"
   },
@@ -487,22 +391,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4243500",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Logistics and Security Coordinator",
-   "organization": "MENTOR",
-   "location": "South Sudan",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Logistics/Procurement",
-   "posted": "2026-12-18",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243500",
-   "contract_type": "Staff",
-   "field": "Logistics & supply chain"
-  },
-  {
    "id": "un-careers-290163",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -518,38 +406,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290163?language=en",
    "contract_type": "Staff",
    "field": "Logistics & supply chain"
-  },
-  {
-   "id": "reliefweb-4243640",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Media Designer",
-   "organization": "Ataa Relief",
-   "location": "Syrian Arab Republic",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-19",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243640",
-   "contract_type": "Staff",
-   "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4243639",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Media Officer",
-   "organization": "Ataa Relief",
-   "location": "Syrian Arab Republic",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-19",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243639",
-   "contract_type": "Staff",
-   "field": "Communications & languages"
   },
   {
    "id": "un-careers-290188",
@@ -637,22 +493,6 @@
    "field": "Programme & project management"
   },
   {
-   "id": "reliefweb-4241724",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Project Manager Senegal",
-   "organization": "Croix-Rouge de Belgique",
-   "location": "Senegal",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-08",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4241724",
-   "contract_type": "Staff",
-   "field": "Programme & project management"
-  },
-  {
    "id": "un-careers-289351",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -685,54 +525,6 @@
    "url": "https://careers.un.org/jobSearchDescription/289317?language=en",
    "contract_type": "Internship",
    "field": "Environment & climate"
-  },
-  {
-   "id": "reliefweb-4241151",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Quality Assurance and Quality Control Officer - Ukraine",
-   "organization": "HI",
-   "location": "Ukraine",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-03",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4241151",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4242185",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Request for proposals – Yemen Economic Analysis Services",
-   "organization": "ACAPS",
-   "location": "",
-   "level": "5-9 years",
-   "level_group": "Other",
-   "category": "Other",
-   "posted": "2026-12-10",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4242185",
-   "contract_type": "Not stated",
-   "field": "Economics & development"
-  },
-  {
-   "id": "reliefweb-4242233",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "RESPONSABLE COMPTABLE",
-   "organization": "ALIMA",
-   "location": "Democratic Republic of the Congo",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-10",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4242233",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-290777",
@@ -769,22 +561,6 @@
    "field": "Humanitarian & human rights"
   },
   {
-   "id": "reliefweb-4239728",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Senior Humanitarian Access, Safety & Security Manager",
-   "organization": "IRC",
-   "location": "Ukraine",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-11-24",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4239728",
-   "contract_type": "Staff",
-   "field": "Legal, political & security"
-  },
-  {
    "id": "un-careers-290779",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -817,22 +593,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290719?language=en",
    "contract_type": "Staff",
    "field": "Economics & development"
-  },
-  {
-   "id": "reliefweb-4243096",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Social and Behavior Change educator (Syria - Hama )",
-   "organization": "MedGlobal",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-24",
-   "url": "https://reliefweb.int/node/4243096",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-290796",
@@ -15699,6 +15459,23 @@
    "field": "Administration & HR"
   },
   {
+   "id": "un-careers-291065",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Human Resources Assistant",
+   "organization": "Department of Operational Support",
+   "location": "New York, United States",
+   "level": "G-5",
+   "level_group": "General Service",
+   "category": "Human Resources",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291065?language=en",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
+  },
+  {
    "id": "reliefweb-4243061",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -15730,6 +15507,23 @@
    "url": "https://careers.un.org/jobSearchDescription/287899?language=en",
    "contract_type": "Staff",
    "field": "Administration & HR"
+  },
+  {
+   "id": "un-careers-290809",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "INTERN - AUXILIAR DE COMUNICACIÓN DIGITAL GUATEMALA",
+   "organization": "Resident Coordinator System",
+   "location": "Guatemala City, Guatemala",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "Public Information",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290809?language=en",
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "un-careers-290803",
@@ -15812,6 +15606,23 @@
    "url": "https://reliefweb.int/node/4241754",
    "contract_type": "Staff",
    "field": "Programme & project management"
+  },
+  {
+   "id": "un-careers-291067",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "LOGISTICS OFFICER",
+   "organization": "UN Support Office in Haiti",
+   "location": "Port-Au-Prince, Haiti",
+   "level": "FS-6",
+   "level_group": "Field Service",
+   "category": "Logistics and Supply Chain",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291067?language=en",
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "reliefweb-4243173",
@@ -15992,6 +15803,23 @@
    "url": "https://reliefweb.int/node/4243499",
    "contract_type": "Staff",
    "field": "Other"
+  },
+  {
+   "id": "un-careers-290743",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "SENIOR BENEFITS ASSISTANT (2 positions)",
+   "organization": "United Nations Joint Staff Pension Fund - Pension Administration",
+   "location": "New York, United States",
+   "level": "G-7",
+   "level_group": "General Service",
+   "category": "Administration",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-07",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290743?language=en",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
   },
   {
    "id": "un-careers-290843",
@@ -20858,23 +20686,6 @@
    "url": "https://careers.un.org/jobSearchDescription/287730?language=en",
    "contract_type": "Staff",
    "field": "Administration & HR"
-  },
-  {
-   "id": "un-careers-289778",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "ENGINEER",
-   "organization": "Engineering Unit",
-   "location": "Bogota, Colombia",
-   "level": "NO-C",
-   "level_group": "National Officer",
-   "category": "Engineering",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-16",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289778?language=en",
-   "contract_type": "Staff",
-   "field": "Engineering & facilities"
   },
   {
    "id": "reliefweb-4243511",
