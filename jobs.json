@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T12:42:52+00:00",
+  "generated_at": "2026-12-27T21:54:29+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 469,
-    "updated": "2026-12-27T12:42:52+00:00"
+    "count": 468,
+    "updated": "2026-12-27T21:54:29+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 1125,
-    "updated": "2026-12-27T12:42:52+00:00"
+    "count": 1130,
+    "updated": "2026-12-27T21:54:29+00:00"
    }
   },
-  "total": 1594
+  "total": 1598
  },
  "jobs": [
   {
@@ -5041,6 +5041,22 @@
    "field": "Other"
   },
   {
+   "id": "reliefweb-4244462",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Deputy Team Leaders / Survey Coordinators – Myanmar",
+   "organization": "SoCha",
+   "location": "Myanmar",
+   "level": "5-9 years",
+   "level_group": "Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4244462",
+   "contract_type": "Not stated",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4232241",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -7346,6 +7362,22 @@
    "field": "Engineering & facilities"
   },
   {
+   "id": "reliefweb-4244461",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Team Leader / Survey Specialist – Myanmar",
+   "organization": "SoCha",
+   "location": "Myanmar",
+   "level": "10+ years",
+   "level_group": "Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4244461",
+   "contract_type": "Not stated",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4235604",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -7471,6 +7503,38 @@
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4233580",
    "contract_type": "Consultant",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "reliefweb-4244464",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Third Party Monitoring (TPM) Monitors / Enumerators - Myanmar",
+   "organization": "SoCha",
+   "location": "Myanmar",
+   "level": "3-4 years",
+   "level_group": "Other",
+   "category": "Monitoring and Evaluation",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4244464",
+   "contract_type": "Not stated",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "reliefweb-4244463",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Third-Party Monitoring (TPM) Field Supervisors – Myanmar",
+   "organization": "SoCha",
+   "location": "Myanmar",
+   "level": "5-9 years",
+   "level_group": "Other",
+   "category": "Monitoring and Evaluation",
+   "posted": "2026-12-27",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4244463",
+   "contract_type": "Not stated",
    "field": "Programme & project management"
   },
   {
@@ -12230,23 +12294,6 @@
    "field": "Humanitarian & human rights"
   },
   {
-   "id": "un-careers-289103",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Humanitarian Affairs Officer (Pooled Fund Manager)",
-   "organization": "Office for the Coordination of Humanitarian Affairs",
-   "location": "Beirut, Lebanon",
-   "level": "P-4",
-   "level_group": "Professional & Director",
-   "category": "Humanitarian Affairs",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-05",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/289103?language=en",
-   "contract_type": "Staff",
-   "field": "Humanitarian & human rights"
-  },
-  {
    "id": "un-careers-290759",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -16691,6 +16738,22 @@
    "url": "https://reliefweb.int/node/4240882",
    "contract_type": "Consultant",
    "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244458",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "PARTNERSHIP,CASH,ACCOUNTE, FINANCE COORDINATOR - Nationals Only",
+   "organization": "Oxfam GB",
+   "location": "Syrian Arab Republic",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-27",
+   "deadline": "2027-01-11",
+   "url": "https://reliefweb.int/node/4244458",
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "reliefweb-4242252",
