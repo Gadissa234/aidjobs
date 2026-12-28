@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T21:54:29+00:00",
+  "generated_at": "2026-12-28T04:55:20+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 468,
-    "updated": "2026-12-27T21:54:29+00:00"
+    "updated": "2026-12-28T04:55:20+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 1130,
-    "updated": "2026-12-27T21:54:29+00:00"
+    "count": 1109,
+    "updated": "2026-12-28T04:55:20+00:00"
    }
   },
-  "total": 1598
+  "total": 1574
  },
  "jobs": [
   {
@@ -51,70 +51,6 @@
    "field": "Economics & development"
   },
   {
-   "id": "reliefweb-4241914",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "CDDU - AFGHANISTAN - Program Coordinator",
-   "organization": "La Chaîne de l'Espoir",
-   "location": "Afghanistan",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241914",
-   "contract_type": "Staff",
-   "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4241920",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "CDDU - SYRIA - Administrative finance and HR Coordinator",
-   "organization": "La Chaîne de l'Espoir",
-   "location": "Syrian Arab Republic",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241920",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
-   "id": "reliefweb-4241921",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "CDDU - SYRIA - Medical coordinator",
-   "organization": "La Chaîne de l'Espoir",
-   "location": "Syrian Arab Republic",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241921",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
-  },
-  {
-   "id": "reliefweb-4242574",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Chief of Emergency Medicine",
-   "organization": "VHW",
-   "location": "Burundi",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Medical/Clinical",
-   "posted": "2026-12-14",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4242574",
-   "contract_type": "Staff",
-   "field": "Humanitarian & human rights"
-  },
-  {
    "id": "un-careers-290493",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -130,38 +66,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290493?language=en",
    "contract_type": "Consultant",
    "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4235891",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Community Volunteer",
-   "organization": "UOSSM",
-   "location": "Jordan",
-   "level": "0-2 years",
-   "level_group": "Internship",
-   "category": "Program/Project Management",
-   "posted": "2026-10-27",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4235891",
-   "contract_type": "Internship",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4243672",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Compliance and Control Officer",
-   "organization": "The Day After",
-   "location": "Syrian Arab Republic",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Legal/Compliance",
-   "posted": "2026-12-20",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243672",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-290850",
@@ -195,38 +99,6 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/289824?language=en",
    "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4243285",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Coordinateur des Partenariats",
-   "organization": "DCA",
-   "location": "Democratic Republic of the Congo",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243285",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4242426",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Coordinateur.rice formations métiers",
-   "organization": "Bioforce",
-   "location": "Senegal",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-16",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4242426",
-   "contract_type": "Staff",
    "field": "Other"
   },
   {
@@ -281,22 +153,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4243750",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Field Finance Officer",
-   "organization": "Ataa Relief",
-   "location": "Syrian Arab Republic",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-21",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243750",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
    "id": "un-careers-288906",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -329,54 +185,6 @@
    "url": "https://careers.un.org/jobSearchDescription/288959?language=en",
    "contract_type": "Staff",
    "field": "Legal, political & security"
-  },
-  {
-   "id": "reliefweb-4243303",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Gerente de Protección - Edo. Sucre.",
-   "organization": "DRC",
-   "location": "Venezuela (Bolivarian Republic of)",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243303",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241407",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Grants Manager Ethiopia Addis Ababa",
-   "organization": "NRC",
-   "location": "Ethiopia",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241407",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4243204",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Health Assistant - Raqqa",
-   "organization": "World Vision",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243204",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
   },
   {
    "id": "un-careers-290314",
@@ -617,22 +425,6 @@
    "field": "Legal, political & security"
   },
   {
-   "id": "reliefweb-4243803",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Measurement, Evaluation, Technology, Accountability & Learning (METAL) Unit Coordinator - Damascus",
-   "organization": "IRC",
-   "location": "Syrian Arab Republic",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Monitoring and Evaluation",
-   "posted": "2026-12-21",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243803",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
    "id": "un-careers-290466",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -718,54 +510,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4243791",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Project Manager – Health and Integrated Protection (Internal Only)",
-   "organization": "IRC",
-   "location": "Syrian Arab Republic",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-21",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243791",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
-  },
-  {
-   "id": "reliefweb-4243578",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "PV Declaration D'infructuosite - Ref. PF274_ABY_ABY_2026_0180 Evaluation de la campagne régionale de sensibilisation Ready 360",
-   "organization": "Croix-Rouge Française",
-   "location": "",
-   "level": "N/A",
-   "level_group": "Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-18",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243578",
-   "contract_type": "Not stated",
-   "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4243202",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Reporting Officer - Damascus",
-   "organization": "World Vision",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243202",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-290849",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -815,54 +559,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290845?language=en",
    "contract_type": "Staff",
    "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241927",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "SIEGE – Chargé de collecte – H/F",
-   "organization": "La Chaîne de l'Espoir",
-   "location": "France",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-09",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241927",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241379",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Staff Surgeon",
-   "organization": "VHW",
-   "location": "Burundi",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Medical/Clinical",
-   "posted": "2026-12-04",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4241379",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4240962",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Surge Humanitarian Advisor (Generalist)",
-   "organization": "Palladium",
-   "location": "United Kingdom of Great Britain and Northern Ireland",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4240962",
-   "contract_type": "Staff",
-   "field": "Humanitarian & human rights"
   },
   {
    "id": "un-careers-288065",
@@ -931,38 +627,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290230?language=en",
    "contract_type": "Consultant",
    "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4243651",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "VA26P205V01 MRC Senior Counsellor (M2)",
-   "organization": "ICMPD",
-   "location": "Pakistan",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-20",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243651",
-   "contract_type": "Staff",
-   "field": "Legal, political & security"
-  },
-  {
-   "id": "reliefweb-4243205",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus",
-   "organization": "World Vision",
-   "location": "Syrian Arab Republic",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-27",
-   "url": "https://reliefweb.int/node/4243205",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
   },
   {
    "id": "reliefweb-4243912",
@@ -5845,22 +5509,6 @@
    "field": "Environment & climate"
   },
   {
-   "id": "reliefweb-4236285",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Intensive Case Management Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-10-29",
-   "deadline": "2026-12-31",
-   "url": "https://reliefweb.int/node/4236285",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4234920",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -5873,6 +5521,22 @@
    "posted": "2026-10-20",
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4234920",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4236285",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Intensive Case Management Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-10-29",
+   "deadline": "2026-12-31",
+   "url": "https://reliefweb.int/node/4236285",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -18238,22 +17902,6 @@
    "field": "Engineering & facilities"
   },
   {
-   "id": "reliefweb-4244007",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country Director - Ethiopia",
-   "organization": "GOAL",
-   "location": "Ethiopia",
-   "level": "10+ years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-15",
-   "url": "https://reliefweb.int/node/4244007",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4243514",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -18266,6 +17914,22 @@
    "posted": "2026-12-18",
    "deadline": "2027-01-15",
    "url": "https://reliefweb.int/node/4243514",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244007",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Country Director - Ethiopia",
+   "organization": "GOAL",
+   "location": "Ethiopia",
+   "level": "10+ years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-15",
+   "url": "https://reliefweb.int/node/4244007",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -21572,22 +21236,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4240609",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
-   "organization": "OAF",
-   "location": "Kenya",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4240609",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4241308",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21600,6 +21248,22 @@
    "posted": "2026-12-04",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4241308",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240609",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4240609",
    "contract_type": "Consultant",
    "field": "Other"
   },
@@ -21684,22 +21348,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239160",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-11-30",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239160",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239322",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21712,6 +21360,22 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239322",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239160",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Donor Relations/Grants Management",
+   "posted": "2026-11-30",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239160",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -24246,22 +23910,6 @@
    "field": "Health & nutrition"
   },
   {
-   "id": "reliefweb-4074154",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "LOGISTICS MANAGER YEMEN M/F",
-   "organization": "SIF",
-   "location": "Aden, Yemen",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Logistics/Procurement",
-   "posted": "2024-07-02",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4074154",
-   "contract_type": "Staff",
-   "field": "Logistics & supply chain"
-  },
-  {
    "id": "reliefweb-4241810",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24358,22 +24006,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239561",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Paediatric Orthopaedic Surgeon – Gaza Paediatric Injury Programme (GPIP)",
-   "organization": "UK-Med",
-   "location": "occupied Palestinian territory",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Medical/Clinical",
-   "posted": "2026-11-23",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4239561",
-   "contract_type": "Staff",
-   "field": "Programme & project management"
-  },
-  {
    "id": "reliefweb-4242664",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -24468,22 +24100,6 @@
    "url": "https://reliefweb.int/node/4241480",
    "contract_type": "Staff",
    "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241248",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Senior Communications Manager (Maternity cover)",
-   "organization": "IRC",
-   "location": "Belgium",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-03",
-   "deadline": "2027-02-28",
-   "url": "https://reliefweb.int/node/4241248",
-   "contract_type": "Staff",
-   "field": "Communications & languages"
   },
   {
    "id": "reliefweb-4234090",
