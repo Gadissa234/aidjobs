@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T05:08:51+00:00",
+  "generated_at": "2026-12-31T13:56:10+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 399,
-    "updated": "2026-12-31T05:08:51+00:00"
+    "count": 413,
+    "updated": "2026-12-31T13:56:10+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 1146,
-    "updated": "2026-12-31T05:08:51+00:00"
+    "count": 1162,
+    "updated": "2026-12-31T13:56:10+00:00"
    }
   },
-  "total": 1545
+  "total": 1574
  },
  "jobs": [
   {
@@ -855,22 +855,6 @@
    "posted": "2026-12-03",
    "deadline": "2026-12-31",
    "url": "https://reliefweb.int/node/4241130",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
-   "id": "reliefweb-4240934",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "COORDINATRICE OU CORDINATEUR DES AUDITS BAILLEURS PUBLICS - FRANCE",
-   "organization": "ACF",
-   "location": "Montreuil, France",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Information Management",
-   "posted": "2026-12-02",
-   "deadline": "2026-12-31",
-   "url": "https://reliefweb.int/node/4240934",
    "contract_type": "Staff",
    "field": "Finance & audit"
   },
@@ -7193,23 +7177,6 @@
    "field": "Programme & project management"
   },
   {
-   "id": "un-careers-290361",
-   "source": "UN Careers",
-   "org_type": "UN system",
-   "title": "Intern – Public Information: Communications & Social Media (National)",
-   "organization": "Resident Coordinator System",
-   "location": "Tirana",
-   "level": "I-1",
-   "level_group": "Internship",
-   "category": "Public Information",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-04",
-   "deadline_time": "23:59 New York time",
-   "url": "https://careers.un.org/jobSearchDescription/290361?language=en",
-   "contract_type": "Internship",
-   "field": "Communications & languages"
-  },
-  {
    "id": "reliefweb-4242469",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -8489,6 +8456,22 @@
    "field": "Humanitarian & human rights"
   },
   {
+   "id": "reliefweb-4244890",
+   "source": "ReliefWeb",
+   "org_type": "UN system",
+   "title": "Humanitarian Affairs Officer, P3",
+   "organization": "OCHA",
+   "location": "Haiti",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-05",
+   "url": "https://reliefweb.int/node/4244890",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
+  },
+  {
    "id": "un-careers-290842",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -9600,6 +9583,23 @@
    "url": "https://reliefweb.int/node/4236086",
    "contract_type": "Staff",
    "field": "Finance & audit"
+  },
+  {
+   "id": "un-careers-288665",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Reports Assistant--Fixed Term Contract -planning-For internal candidates only -FO West bank-Grade",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "FO West Bank, Palestine",
+   "level": "",
+   "level_group": "Other",
+   "category": "Statistics",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-06",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/288665?language=en",
+   "contract_type": "Not stated",
+   "field": "Economics & development"
   },
   {
    "id": "un-careers-290440",
@@ -13221,6 +13221,70 @@
    "field": "Communications & languages"
   },
   {
+   "id": "reliefweb-4244865",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "إعلان فرصة تطوعية: مساعد/ة الحماية والعنف القائم على النوع الاجتماعي (Protection & GBV Assistant)",
+   "organization": "MRD",
+   "location": "Syrian Arab Republic",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Other",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-10",
+   "url": "https://reliefweb.int/node/4244865",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "reliefweb-4244864",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "إعلان فرصة تطوعية: مساعد/ة الصحة النفسية والدعم النفسي الاجتماعي (MHPSS Assistant)",
+   "organization": "MRD",
+   "location": "Syrian Arab Republic",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-10",
+   "url": "https://reliefweb.int/node/4244864",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244866",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "إعلان فرصة تطوعية: مساعد/ة المتابعة والتقييم والمساءلة والتعلم (MEAL Assistant)",
+   "organization": "MRD",
+   "location": "Syrian Arab Republic",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Monitoring and Evaluation",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-10",
+   "url": "https://reliefweb.int/node/4244866",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244867",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "مساعد/ة إعلام (Media Assistant)",
+   "organization": "MRD",
+   "location": "Syrian Arab Republic",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Advocacy/Communications",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-10",
+   "url": "https://reliefweb.int/node/4244867",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
+  },
+  {
    "id": "un-careers-289825",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -13350,6 +13414,23 @@
    "url": "https://reliefweb.int/node/4244619",
    "contract_type": "Consultant",
    "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "un-careers-291194",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Corporate Reporting Assistant",
+   "organization": "United Nations Environment Programme",
+   "location": "Nairobi, Kenya",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Programme Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-11",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291194?language=en",
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
   },
   {
    "id": "reliefweb-4243520",
@@ -14170,6 +14251,23 @@
    "field": "Other"
   },
   {
+   "id": "un-careers-291215",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Umoja Strategic Management Application - Programme of Work Integration Assistant",
+   "organization": "United Nations Environment Programme",
+   "location": "Nairobi, Kenya",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Programme Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-11",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291215?language=en",
+   "contract_type": "Consultant",
+   "field": "Programme & project management"
+  },
+  {
    "id": "un-careers-290024",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -14201,6 +14299,23 @@
    "url": "https://reliefweb.int/node/4244644",
    "contract_type": "Consultant",
    "field": "Other"
+  },
+  {
+   "id": "un-careers-290071",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Chef TC - Siblin Training Center (Internally for UNRWA Staff Only)",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "Sidon",
+   "level": "",
+   "level_group": "Other",
+   "category": "Education",
+   "posted": "2026-12-16",
+   "deadline": "2027-01-12",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290071?language=en",
+   "contract_type": "Not stated",
+   "field": "Education"
   },
   {
    "id": "un-careers-290349",
@@ -14569,6 +14684,22 @@
    "field": "Other"
   },
   {
+   "id": "reliefweb-4244876",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Area Manager",
+   "organization": "DRC",
+   "location": "Sudan",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "url": "https://reliefweb.int/node/4244876",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4242604",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -14684,6 +14815,23 @@
    "field": "Finance & audit"
   },
   {
+   "id": "un-careers-290823",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Investigations Officer (Open to internal and external applicants for roster establishment)",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "HQ Amman, Jordan",
+   "level": "",
+   "level_group": "Other",
+   "category": "Audit",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290823?language=en",
+   "contract_type": "Not stated",
+   "field": "Finance & audit"
+  },
+  {
    "id": "un-careers-290382",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -14764,6 +14912,39 @@
    "url": "https://reliefweb.int/node/4242776",
    "contract_type": "Staff",
    "field": "Programme & project management"
+  },
+  {
+   "id": "reliefweb-4244869",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Project Officer-Resilience and Recovery",
+   "organization": "ACTED",
+   "location": "Syrian Arab Republic",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "url": "https://reliefweb.int/node/4244869",
+   "contract_type": "Staff",
+   "field": "Programme & project management"
+  },
+  {
+   "id": "un-careers-291281",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Property Management Assistant",
+   "organization": "United Nations Mission in the Republic of South Sudan - created by GA Resolution 1996 (2011)",
+   "location": "Juba, South Sudan",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "Property and Asset Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291281?language=en",
+   "contract_type": "Consultant",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-290075",
@@ -14862,6 +15043,23 @@
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/290687?language=en",
    "contract_type": "Consultant",
+   "field": "Engineering & facilities"
+  },
+  {
+   "id": "un-careers-291107",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Senior Renewable Energy Engineer (Previous applicants are encouraged to reapply)",
+   "organization": "United Nations Relief and Works Agency (UNRWA)",
+   "location": "HQ Amman, Jordan",
+   "level": "",
+   "level_group": "Other",
+   "category": "Engineering",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291107?language=en",
+   "contract_type": "Not stated",
    "field": "Engineering & facilities"
   },
   {
@@ -15370,6 +15568,23 @@
    "url": "https://careers.un.org/jobSearchDescription/287468?language=en",
    "contract_type": "Internship",
    "field": "Economics & development"
+  },
+  {
+   "id": "un-careers-291283",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PUBLIC INFORMATION OFFICER",
+   "organization": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "Kinshasa",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Public Information",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-14",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291283?language=en",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
   },
   {
    "id": "reliefweb-4244443",
@@ -16439,6 +16654,23 @@
    "field": "Administration & HR"
   },
   {
+   "id": "un-careers-291196",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Graphic Designer/Illustrator",
+   "organization": "Resident Coordinator System",
+   "location": "Skopje, North Macedonia",
+   "level": "CON",
+   "level_group": "Consultant",
+   "category": "",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-16",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291196?language=en",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4243511",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -17024,6 +17256,23 @@
    "url": "https://reliefweb.int/node/4239858",
    "contract_type": "Staff",
    "field": "IT & data"
+  },
+  {
+   "id": "un-careers-290361",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Intern – Public Information: Communications & Social Media (National)",
+   "organization": "Resident Coordinator System",
+   "location": "Tirana",
+   "level": "I-1",
+   "level_group": "Internship",
+   "category": "Public Information",
+   "posted": "2026-12-15",
+   "deadline": "2027-01-17",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290361?language=en",
+   "contract_type": "Internship",
+   "field": "Communications & languages"
   },
   {
    "id": "reliefweb-4237009",
@@ -17646,6 +17895,22 @@
    "field": "Humanitarian & human rights"
   },
   {
+   "id": "reliefweb-4244891",
+   "source": "ReliefWeb",
+   "org_type": "UN system",
+   "title": "HUMANITARIAN AFFAIRS OFFICER, P3",
+   "organization": "OCHA",
+   "location": "Switzerland",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-20",
+   "url": "https://reliefweb.int/node/4244891",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
+  },
+  {
    "id": "un-careers-290864",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -17659,6 +17924,22 @@
    "deadline": "2027-01-20",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/290864?language=en",
+   "contract_type": "Staff",
+   "field": "Humanitarian & human rights"
+  },
+  {
+   "id": "reliefweb-4244892",
+   "source": "ReliefWeb",
+   "org_type": "UN system",
+   "title": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team, P3",
+   "organization": "OCHA",
+   "location": "Cuba",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-20",
+   "url": "https://reliefweb.int/node/4244892",
    "contract_type": "Staff",
    "field": "Humanitarian & human rights"
   },
@@ -17928,22 +18209,6 @@
    "field": "Administration & HR"
   },
   {
-   "id": "reliefweb-4244042",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Grants and Reporting Manager - Afghanistan",
-   "organization": "Tdh",
-   "location": "Afghanistan",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-21",
-   "url": "https://reliefweb.int/node/4244042",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-289857",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -18036,13 +18301,13 @@
    "location": "FO Syria, Syria",
    "level": "P-3",
    "level_group": "Professional & Director",
-   "category": "Inspection and Evaluation",
+   "category": "Management and Analysis",
    "posted": "2026-11-12",
    "deadline": "2027-01-21",
    "deadline_time": "23:59 New York time",
    "url": "https://careers.un.org/jobSearchDescription/288233?language=en",
    "contract_type": "Staff",
-   "field": "Programme & project management"
+   "field": "Other"
   },
   {
    "id": "un-careers-288958",
@@ -19489,6 +19754,23 @@
    "field": "Finance & audit"
   },
   {
+   "id": "un-careers-291097",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "HUMAN RESOURCES ASSISTANT (Multiple positions)",
+   "organization": "United Nations Office at Nairobi",
+   "location": "Nairobi, Kenya",
+   "level": "G-5",
+   "level_group": "General Service",
+   "category": "Human Resources",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-29",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291097?language=en",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
+  },
+  {
    "id": "reliefweb-4243385",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -19520,6 +19802,23 @@
    "url": "https://careers.un.org/jobSearchDescription/288772?language=en",
    "contract_type": "Staff",
    "field": "Health & nutrition"
+  },
+  {
+   "id": "un-careers-291210",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "PROPERTY MANAGEMENT ASSISTANT",
+   "organization": "United Nations Logistic Base",
+   "location": "Brindisi, Italy",
+   "level": "G-5",
+   "level_group": "General Service",
+   "category": "Property and Asset Management",
+   "posted": "2026-12-31",
+   "deadline": "2027-01-29",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/291210?language=en",
+   "contract_type": "Staff",
+   "field": "Logistics & supply chain"
   },
   {
    "id": "reliefweb-4242261",
@@ -21483,6 +21782,22 @@
    "field": "Economics & development"
   },
   {
+   "id": "reliefweb-4244802",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "IT Applications Analyst (Bolton)",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Information and Communications Technology",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244802",
+   "contract_type": "Staff",
+   "field": "IT & data"
+  },
+  {
    "id": "reliefweb-4244780",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21497,6 +21812,22 @@
    "url": "https://reliefweb.int/node/4244780",
    "contract_type": "Staff",
    "field": "IT & data"
+  },
+  {
+   "id": "reliefweb-4244800",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Paralegal and Islamic Wills Case Officer",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Legal/Compliance",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244800",
+   "contract_type": "Staff",
+   "field": "Legal, political & security"
   },
   {
    "id": "un-careers-284061",
@@ -21516,6 +21847,22 @@
    "field": "Programme & project management"
   },
   {
+   "id": "reliefweb-4244797",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Public Relations Representative (Cardiff and Wales)",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Advocacy/Communications",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244797",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
    "id": "reliefweb-4244783",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -21528,6 +21875,38 @@
    "posted": "2026-12-30",
    "deadline": "2027-02-01",
    "url": "https://reliefweb.int/node/4244783",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244798",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Public Relations Representative (London, Ramadan 2027)",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Advocacy/Communications",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244798",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244799",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Public Relations Representative (Luton, Ramadan 2027)",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Advocacy/Communications",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244799",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -21594,6 +21973,22 @@
    "url": "https://reliefweb.int/node/4244102",
    "contract_type": "Not stated",
    "field": "Health & nutrition"
+  },
+  {
+   "id": "reliefweb-4244803",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Regional Programmes Assistant",
+   "organization": "UWT",
+   "location": "United Kingdom of Great Britain and Northern Ireland",
+   "level": "N/A",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-01",
+   "url": "https://reliefweb.int/node/4244803",
+   "contract_type": "Staff",
+   "field": "Programme & project management"
   },
   {
    "id": "reliefweb-4243758",
@@ -22273,6 +22668,57 @@
    "field": "Legal, political & security"
   },
   {
+   "id": "un-careers-290704",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "LINGUIST, ARABIC (Documentation)",
+   "organization": "United Nations Office at Geneva",
+   "location": "Geneva, Switzerland",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Language",
+   "posted": "2026-12-31",
+   "deadline": "2027-02-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290704?language=en",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
+  },
+  {
+   "id": "un-careers-290398",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "LINGUIST, FRENCH (Documentation)",
+   "organization": "United Nations Office at Geneva",
+   "location": "Geneva, Switzerland",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Language",
+   "posted": "2026-12-31",
+   "deadline": "2027-02-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290398?language=en",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
+  },
+  {
+   "id": "un-careers-290709",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "LINGUIST, RUSSIAN (Documentation)",
+   "organization": "United Nations Office at Geneva",
+   "location": "Geneva, Switzerland",
+   "level": "P-4",
+   "level_group": "Professional & Director",
+   "category": "Language",
+   "posted": "2026-12-31",
+   "deadline": "2027-02-13",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/290709?language=en",
+   "contract_type": "Staff",
+   "field": "Communications & languages"
+  },
+  {
    "id": "reliefweb-4240832",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -22319,22 +22765,6 @@
    "url": "https://reliefweb.int/node/4240830",
    "contract_type": "Staff",
    "field": "Administration & HR"
-  },
-  {
-   "id": "reliefweb-4240825",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Ethiopia TREE - Agroforestry Training Senior Officer (Fixed-Term)",
-   "organization": "OAF",
-   "location": "Ethiopia",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-02",
-   "deadline": "2027-02-15",
-   "url": "https://reliefweb.int/node/4240825",
-   "contract_type": "Staff",
-   "field": "Environment & climate"
   },
   {
    "id": "reliefweb-4240833",
@@ -22637,6 +23067,38 @@
    "posted": "2026-12-02",
    "deadline": "2027-02-25",
    "url": "https://reliefweb.int/node/4240921",
+   "contract_type": "Staff",
+   "field": "Administration & HR"
+  },
+  {
+   "id": "reliefweb-4244811",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Administrateur.trice Financier.ère – RDC – basé à Goma",
+   "organization": "Première Urgence Internationale",
+   "location": "Congo",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4244811",
+   "contract_type": "Staff",
+   "field": "Finance & audit"
+  },
+  {
+   "id": "reliefweb-4244809",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Administrateur.trice – République démocratique du Congo – basé à RDC-Uvira",
+   "organization": "Première Urgence Internationale",
+   "location": "Democratic Republic of the Congo",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Administration/Finance",
+   "posted": "2026-12-30",
+   "deadline": "2027-02-28",
+   "url": "https://reliefweb.int/node/4244809",
    "contract_type": "Staff",
    "field": "Administration & HR"
   },
@@ -23471,6 +23933,22 @@
    "url": "https://reliefweb.int/node/4244612",
    "contract_type": "Staff",
    "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240934",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "COORDINATRICE OU CORDINATEUR DES AUDITS BAILLEURS PUBLICS - FRANCE",
+   "organization": "ACF",
+   "location": "Montreuil, France",
+   "level": "3-4 years",
+   "level_group": "Staff / Other",
+   "category": "Information Management",
+   "posted": "2026-12-02",
+   "deadline": "2027-03-01",
+   "url": "https://reliefweb.int/node/4240934",
+   "contract_type": "Staff",
+   "field": "Finance & audit"
   },
   {
    "id": "reliefweb-4242451",
