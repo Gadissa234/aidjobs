@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T14:33:20+00:00",
+  "generated_at": "2027-01-01T23:16:12+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
-    "count": 396,
-    "updated": "2027-01-01T14:33:20+00:00"
+    "count": 397,
+    "updated": "2027-01-01T23:16:12+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 960,
-    "updated": "2027-01-01T14:33:20+00:00"
+    "count": 959,
+    "updated": "2027-01-01T23:16:12+00:00"
    }
   },
   "total": 1356
@@ -9631,22 +9631,6 @@
    "field": "Humanitarian & human rights"
   },
   {
-   "id": "reliefweb-4244619",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Consultancy Opportunity – Noncommunicable Diseases (NCDs): Learning Platform Launch and Humanitarian Diplomacy",
-   "organization": "Danish Red Cross",
-   "location": "",
-   "level": "N/A",
-   "level_group": "Consultant",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-28",
-   "deadline": "2027-01-11",
-   "url": "https://reliefweb.int/node/4244619",
-   "contract_type": "Consultant",
-   "field": "Humanitarian & human rights"
-  },
-  {
    "id": "un-careers-291194",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -12274,22 +12258,6 @@
    "field": "Engineering & facilities"
   },
   {
-   "id": "reliefweb-4243514",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country Director - Ethiopia",
-   "organization": "DRC",
-   "location": "Ethiopia",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-15",
-   "url": "https://reliefweb.int/node/4243514",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4244007",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -12302,6 +12270,22 @@
    "posted": "2026-12-22",
    "deadline": "2027-01-15",
    "url": "https://reliefweb.int/node/4244007",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4243514",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Country Director - Ethiopia",
+   "organization": "DRC",
+   "location": "Ethiopia",
+   "level": "5-9 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-18",
+   "deadline": "2027-01-15",
+   "url": "https://reliefweb.int/node/4243514",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -16298,6 +16282,23 @@
    "field": "Humanitarian & human rights"
   },
   {
+   "id": "un-careers-289668",
+   "source": "UN Careers",
+   "org_type": "UN system",
+   "title": "Chief of Section, Outreach and Projects Unit, CITES Secretariat.",
+   "organization": "United Nations Environment Programme",
+   "location": "Geneva, Switzerland",
+   "level": "P-5",
+   "level_group": "Professional & Director",
+   "category": "Programme Management",
+   "posted": "2027-01-01",
+   "deadline": "2027-01-30",
+   "deadline_time": "23:59 New York time",
+   "url": "https://careers.un.org/jobSearchDescription/289668?language=en",
+   "contract_type": "Staff",
+   "field": "Programme & project management"
+  },
+  {
    "id": "un-careers-290359",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -16413,22 +16414,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4241308",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
-   "organization": "OAF",
-   "location": "Kenya",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-04",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4241308",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4240609",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -16441,6 +16426,22 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4240609",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4241308",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Program/Project Management",
+   "posted": "2026-12-04",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4241308",
    "contract_type": "Consultant",
    "field": "Other"
   },
@@ -16525,22 +16526,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239322",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239322",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239160",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -16553,6 +16538,22 @@
    "posted": "2026-11-30",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239160",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239322",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239322",
    "contract_type": "Staff",
    "field": "Other"
   },
