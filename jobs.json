@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T23:16:12+00:00",
+  "generated_at": "2027-01-02T04:57:58+00:00",
   "sources": {
    "UN Careers": {
     "ok": true,
     "count": 397,
-    "updated": "2027-01-01T23:16:12+00:00"
+    "updated": "2027-01-02T04:57:58+00:00"
    },
    "ReliefWeb": {
     "ok": true,
-    "count": 959,
-    "updated": "2027-01-01T23:16:12+00:00"
+    "count": 941,
+    "updated": "2027-01-02T04:57:58+00:00"
    }
   },
-  "total": 1356
+  "total": 1338
  },
  "jobs": [
   {
@@ -49,22 +49,6 @@
    "url": "https://careers.un.org/jobSearchDescription/289463?language=en",
    "contract_type": "Internship",
    "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4242998",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agri-Business Specialist",
-   "organization": "Philippine Red Cross",
-   "location": "Philippines",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-16",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4242998",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-290373",
@@ -118,38 +102,6 @@
    "field": "Legal, political & security"
   },
   {
-   "id": "reliefweb-4243671",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country Director, DR Congo",
-   "organization": "NRC",
-   "location": "Democratic Republic of the Congo",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-20",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243671",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4241246",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Data Coordinator",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Information Management",
-   "posted": "2026-12-03",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4241246",
-   "contract_type": "Staff",
-   "field": "IT & data"
-  },
-  {
    "id": "un-careers-287058",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -165,22 +117,6 @@
    "url": "https://careers.un.org/jobSearchDescription/287058?language=en",
    "contract_type": "Staff",
    "field": "Economics & development"
-  },
-  {
-   "id": "reliefweb-4207011",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Field Volunteer at Educational NGO",
-   "organization": "Intiwawa",
-   "location": "Arequipa, Peru",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-04-13",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4207011",
-   "contract_type": "Staff",
-   "field": "Education"
   },
   {
    "id": "un-careers-289065",
@@ -200,38 +136,6 @@
    "field": "Finance & audit"
   },
   {
-   "id": "reliefweb-4241637",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "General Volunteers",
-   "organization": "Samos Volunteers",
-   "location": "Greece",
-   "level": "0-2 years",
-   "level_group": "Internship",
-   "category": "Program/Project Management",
-   "posted": "2026-12-07",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4241637",
-   "contract_type": "Internship",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4242369",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "HR Officer",
-   "organization": "DRC",
-   "location": "Tunisia",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Human Resources",
-   "posted": "2026-12-11",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4242369",
-   "contract_type": "Staff",
-   "field": "Administration & HR"
-  },
-  {
    "id": "un-careers-290012",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -249,38 +153,6 @@
    "field": "Legal, political & security"
   },
   {
-   "id": "reliefweb-4242876",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "IT Service Desk Analyst II",
-   "organization": "Habitat for Humanity",
-   "location": "United States of America",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Information and Communications Technology",
-   "posted": "2026-12-16",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4242876",
-   "contract_type": "Staff",
-   "field": "IT & data"
-  },
-  {
-   "id": "reliefweb-4243541",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Janitor",
-   "organization": "SHOFCO",
-   "location": "Kenya",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Other",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243541",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-290858",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -296,54 +168,6 @@
    "url": "https://careers.un.org/jobSearchDescription/290858?language=en",
    "contract_type": "Consultant",
    "field": "Environment & climate"
-  },
-  {
-   "id": "reliefweb-4244182",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "MEAL OFFICER - KAKUMA",
-   "organization": "PRDP",
-   "location": "Kenya",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Monitoring and Evaluation",
-   "posted": "2026-12-23",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4244182",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
-   "id": "reliefweb-4243337",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Mental Health and PsychoSocial Support Manager - Emergency Roster position",
-   "organization": "Croix-Rouge Française",
-   "location": "",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-23",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243337",
-   "contract_type": "Staff",
-   "field": "Health & nutrition"
-  },
-  {
-   "id": "reliefweb-4243039",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Mid-Term Evaluation Armenia",
-   "organization": "Sign of Hope",
-   "location": "Armenia",
-   "level": "5-9 years",
-   "level_group": "Consultant",
-   "category": "Monitoring and Evaluation",
-   "posted": "2026-12-16",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243039",
-   "contract_type": "Consultant",
-   "field": "Programme & project management"
   },
   {
    "id": "un-careers-289481",
@@ -465,38 +289,6 @@
    "field": "Administration & HR"
   },
   {
-   "id": "reliefweb-4243537",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Senior Communications Manager",
-   "organization": "SHOFCO",
-   "location": "Kenya",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Advocacy/Communications",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243537",
-   "contract_type": "Staff",
-   "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4242441",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Senior Director - Global Village",
-   "organization": "Habitat for Humanity",
-   "location": "United States of America",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-15",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4242441",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "un-careers-291007",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -512,54 +304,6 @@
    "url": "https://careers.un.org/jobSearchDescription/291007?language=en",
    "contract_type": "Consultant",
    "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4243203",
-   "source": "ReliefWeb",
-   "org_type": "UN system",
-   "title": "Senior Project Associate",
-   "organization": "IOM",
-   "location": "Philippines",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-17",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243203",
-   "contract_type": "Staff",
-   "field": "Programme & project management"
-  },
-  {
-   "id": "reliefweb-4243543",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Shelter & Settlements and Infrastructure Advisor",
-   "organization": "DRC",
-   "location": "",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243543",
-   "contract_type": "Staff",
-   "field": "Engineering & facilities"
-  },
-  {
-   "id": "reliefweb-4243539",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Site Supervisor",
-   "organization": "SHOFCO",
-   "location": "Kenya",
-   "level": "N/A",
-   "level_group": "Staff / Other",
-   "category": "Logistics/Procurement",
-   "posted": "2026-12-18",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4243539",
-   "contract_type": "Staff",
-   "field": "Other"
   },
   {
    "id": "un-careers-289201",
@@ -579,22 +323,6 @@
    "field": "Administration & HR"
   },
   {
-   "id": "reliefweb-4244543",
-   "source": "ReliefWeb",
-   "org_type": "UN system",
-   "title": "Sr. Finance Associate (Budget Monitoring and Reporting)",
-   "organization": "IOM",
-   "location": "Philippines",
-   "level": "5-9 years",
-   "level_group": "Staff / Other",
-   "category": "Administration/Finance",
-   "posted": "2026-12-28",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4244543",
-   "contract_type": "Staff",
-   "field": "Finance & audit"
-  },
-  {
    "id": "un-careers-259036",
    "source": "UN Careers",
    "org_type": "UN system",
@@ -610,22 +338,6 @@
    "url": "https://careers.un.org/jobSearchDescription/259036?language=en",
    "contract_type": "Staff",
    "field": "Communications & languages"
-  },
-  {
-   "id": "reliefweb-4242370",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Supply Chain Officer",
-   "organization": "DRC",
-   "location": "Tunisia",
-   "level": "3-4 years",
-   "level_group": "Staff / Other",
-   "category": "Logistics/Procurement",
-   "posted": "2026-12-11",
-   "deadline": "2027-01-01",
-   "url": "https://reliefweb.int/node/4242370",
-   "contract_type": "Staff",
-   "field": "Logistics & supply chain"
   },
   {
    "id": "un-careers-288693",
@@ -12258,22 +11970,6 @@
    "field": "Engineering & facilities"
   },
   {
-   "id": "reliefweb-4244007",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Country Director - Ethiopia",
-   "organization": "GOAL",
-   "location": "Ethiopia",
-   "level": "10+ years",
-   "level_group": "Staff / Other",
-   "category": "Program/Project Management",
-   "posted": "2026-12-22",
-   "deadline": "2027-01-15",
-   "url": "https://reliefweb.int/node/4244007",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4243514",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -12286,6 +11982,22 @@
    "posted": "2026-12-18",
    "deadline": "2027-01-15",
    "url": "https://reliefweb.int/node/4243514",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4244007",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Country Director - Ethiopia",
+   "organization": "GOAL",
+   "location": "Ethiopia",
+   "level": "10+ years",
+   "level_group": "Staff / Other",
+   "category": "Program/Project Management",
+   "posted": "2026-12-22",
+   "deadline": "2027-01-15",
+   "url": "https://reliefweb.int/node/4244007",
    "contract_type": "Staff",
    "field": "Other"
   },
@@ -16414,22 +16126,6 @@
    "field": "Education"
   },
   {
-   "id": "reliefweb-4240609",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
-   "organization": "OAF",
-   "location": "Kenya",
-   "level": "3-4 years",
-   "level_group": "Consultant",
-   "category": "Program/Project Management",
-   "posted": "2026-12-01",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4240609",
-   "contract_type": "Consultant",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4241308",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -16442,6 +16138,22 @@
    "posted": "2026-12-04",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4241308",
+   "contract_type": "Consultant",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4240609",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Agronomist Consultant, High Value Crop (HVC) Production",
+   "organization": "OAF",
+   "location": "Kenya",
+   "level": "3-4 years",
+   "level_group": "Consultant",
+   "category": "Program/Project Management",
+   "posted": "2026-12-01",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4240609",
    "contract_type": "Consultant",
    "field": "Other"
   },
@@ -16526,22 +16238,6 @@
    "field": "Other"
   },
   {
-   "id": "reliefweb-4239160",
-   "source": "ReliefWeb",
-   "org_type": "NGO / other",
-   "title": "Caseworker",
-   "organization": "IRC",
-   "location": "United States of America",
-   "level": "0-2 years",
-   "level_group": "Staff / Other",
-   "category": "Donor Relations/Grants Management",
-   "posted": "2026-11-30",
-   "deadline": "2027-01-31",
-   "url": "https://reliefweb.int/node/4239160",
-   "contract_type": "Staff",
-   "field": "Other"
-  },
-  {
    "id": "reliefweb-4239322",
    "source": "ReliefWeb",
    "org_type": "NGO / other",
@@ -16554,6 +16250,22 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "url": "https://reliefweb.int/node/4239322",
+   "contract_type": "Staff",
+   "field": "Other"
+  },
+  {
+   "id": "reliefweb-4239160",
+   "source": "ReliefWeb",
+   "org_type": "NGO / other",
+   "title": "Caseworker",
+   "organization": "IRC",
+   "location": "United States of America",
+   "level": "0-2 years",
+   "level_group": "Staff / Other",
+   "category": "Donor Relations/Grants Management",
+   "posted": "2026-11-30",
+   "deadline": "2027-01-31",
+   "url": "https://reliefweb.int/node/4239160",
    "contract_type": "Staff",
    "field": "Other"
   },
